@@ -16,7 +16,7 @@
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
 	"FlatPortrait": 6914200,
-	"Priority": 1
+	"Priority": 10
 },
 {
 	"Replacement": "184_12-0 - 69142_1-0",
@@ -35,7 +35,7 @@
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
 	"FlatPortrait": 6914201,
-	"Priority": 1
+	"Priority": 10
 },
 {
 	"Replacement": "184_18-0 - 69142_2-0",
@@ -54,6 +54,6 @@
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
 	"FlatPortrait": 6914202,
-	"Priority": 1
+	"Priority": 10
 }
 ]

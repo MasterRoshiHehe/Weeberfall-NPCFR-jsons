@@ -16,13 +16,13 @@
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
 	"FlatPortrait": 6909200,
-	"Priority": 1
+	"Priority": 10
 },
 {
 	"Replacement": "182_59-0 - 69092_1-0",
 	"Category": "Armorers",
 	"Description": "Female Orc Blacksmith",
-	"Regions": [-1],
+	"Regions": [05,16,33,34,35,37,38,57],
 	"FactionId": -1,
 	"BuildingType": -1,
 	"QualityMin": 1,
@@ -35,6 +35,25 @@
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
 	"FlatPortrait": 6909201,
-	"Priority": 1
+	"Priority": 10
+},
+{
+		"Replacement": "182_59-0 - 69092_1-0",
+		"Category": "Armorers",
+		"Description": "Female Orc Blacksmith",
+		"Regions": [26],
+		"FactionId": -1,
+		"BuildingType": -1,
+		"QualityMin": 1,
+		"QualityMax": 9,
+		"NameBank": 2,
+		"TextureArchive": 182,
+		"TextureRecord": 59,
+		"ReplaceTextureArchive": 69092,
+		"ReplaceTextureRecord": 1,
+		"FlatTextureName": "-1",
+		"UseExactDimensions": false,
+		"FlatPortrait": 6909201,
+		"Priority": 20
 }
 ]

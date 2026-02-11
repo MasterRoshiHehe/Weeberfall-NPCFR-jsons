@@ -3,11 +3,11 @@
 	"Replacement": "184_4-0 - 69104_0-0",
 	"Category": "General Stores",
 	"Description": "Old Orc",
-	"Regions": [-1],
+	"Regions": [05,16,33,34,35,37,38,57],
 	"FactionId": -1,
 	"BuildingType": 5,
 	"QualityMin": 1,
-	"QualityMax": 20,
+	"QualityMax": 10,
 	"NameBank": 2,
 	"TextureArchive": 184,
 	"TextureRecord": 4,
@@ -16,6 +16,25 @@
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
 	"FlatPortrait": 6910400,
-	"Priority": 1
+	"Priority": 10
+},
+{
+		"Replacement": "184_4-0 - 69104_0-0",
+		"Category": "General Stores",
+		"Description": "Old Orc",
+		"Regions": [26],
+		"FactionId": -1,
+		"BuildingType": -1,
+		"QualityMin": 1,
+		"QualityMax": 20,
+		"NameBank": 2,
+		"TextureArchive": 184,
+		"TextureRecord": 4,
+		"ReplaceTextureArchive": 69104,
+		"ReplaceTextureRecord": 0,
+		"FlatTextureName": "-1",
+		"UseExactDimensions": false,
+		"FlatPortrait": 6910400,
+		"Priority": 20
 }
 ]

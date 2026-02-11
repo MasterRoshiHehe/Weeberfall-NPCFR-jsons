@@ -7,7 +7,7 @@
 	"FactionId": -1,
 	"BuildingType": -1,
 	"QualityMin": 1,
-	"QualityMax": 20,
+	"QualityMax": 10,
 	"NameBank": 2,
 	"TextureArchive": 184,
 	"TextureRecord": 8,
@@ -16,7 +16,26 @@
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
 	"FlatPortrait": 6913400,
-	"Priority": 1
+	"Priority": 10
+},
+{
+		"Replacement": " - 69136_0-0",
+		"Category": "Mages",
+		"Description": "Old Orc Male with Wooden Staff",
+		"Regions": [26],
+		"FactionId": -1,
+		"BuildingType": -1,
+		"QualityMin": 1,
+		"QualityMax": 20,
+		"NameBank": 2,
+		"TextureArchive": 184,
+		"TextureRecord": 8,
+		"ReplaceTextureArchive": 69136,
+		"ReplaceTextureRecord": 0,
+		"FlatTextureName": "-1",
+		"UseExactDimensions": false,
+		"FlatPortrait": 6913400,
+		"Priority": 20
 },
 {
 	"Replacement": "184_22-0 - 69136_1-0",
@@ -26,7 +45,7 @@
 	"FactionId": -1,
 	"BuildingType": -1,
 	"QualityMin": 1,
-	"QualityMax": 20,
+	"QualityMax": 10,
 	"NameBank": 2,
 	"TextureArchive": 184,
 	"TextureRecord": 22,
@@ -35,7 +54,26 @@
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
 	"FlatPortrait": 6913601,
-	"Priority": 1
+	"Priority": 10
+},
+{
+		"Replacement": "184_22-0 - 69136_1-0",
+		"Category": "Mages",
+		"Description": "Orc Girl Blue Adventurer With Staff",
+		"Regions": [26],
+		"FactionId": -1,
+		"BuildingType": -1,
+		"QualityMin": 1,
+		"QualityMax": 20,
+		"NameBank": 2,
+		"TextureArchive": 184,
+		"TextureRecord": 22,
+		"ReplaceTextureArchive": 69136,
+		"ReplaceTextureRecord": 1,
+		"FlatTextureName": "-1",
+		"UseExactDimensions": false,
+		"FlatPortrait": 6913601,
+		"Priority": 20
 },
 {
 	"Replacement": "181_4-0 - 69136_2-0",
@@ -45,7 +83,7 @@
 	"FactionId": -1,
 	"BuildingType": -1,
 	"QualityMin": 1,
-	"QualityMax": 20,
+	"QualityMax": 10,
 	"NameBank": 2,
 	"TextureArchive": 181,
 	"TextureRecord": 4,
@@ -54,7 +92,26 @@
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
 	"FlatPortrait": 6913602,
-	"Priority": 1
+	"Priority": 10
+},
+{
+		"Replacement": "181_4-0 - 69136_2-0",
+		"Category": "Mages",
+		"Description": "Staff wielding Temple Orc Girl",
+		"Regions": [26],
+		"FactionId": -1,
+		"BuildingType": -1,
+		"QualityMin": 1,
+		"QualityMax": 20,
+		"NameBank": 2,
+		"TextureArchive": 181,
+		"TextureRecord": 4,
+		"ReplaceTextureArchive": 69136,
+		"ReplaceTextureRecord": 2,
+		"FlatTextureName": "-1",
+		"UseExactDimensions": false,
+		"FlatPortrait": 6913602,
+		"Priority": 20
 },
 {
 	"Replacement": "184_1-0 - 69136_3-0",
@@ -64,7 +121,7 @@
 	"FactionId": -1,
 	"BuildingType": -1,
 	"QualityMin": 1,
-	"QualityMax": 20,
+	"QualityMax": 10,
 	"NameBank": 2,
 	"TextureArchive": 184,
 	"TextureRecord": 1,
@@ -73,7 +130,26 @@
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
 	"FlatPortrait": 6913603,
-	"Priority": 1
+	"Priority": 10
+},
+{
+		"Replacement": "184_1-0 - 69136_3-0",
+		"Category": "Mages",
+		"Description": "Orc Girl Adventurer Brown Hood and Cloak",
+		"Regions": [26],
+		"FactionId": -1,
+		"BuildingType": -1,
+		"QualityMin": 1,
+		"QualityMax": 20,
+		"NameBank": 2,
+		"TextureArchive": 184,
+		"TextureRecord": 1,
+		"ReplaceTextureArchive": 69136,
+		"ReplaceTextureRecord": 3,
+		"FlatTextureName": "-1",
+		"UseExactDimensions": false,
+		"FlatPortrait": 6913603,
+		"Priority": 20
 },
 {
 	"Replacement": "182_23-0 - 69136_4-0",
@@ -83,7 +159,7 @@
 	"FactionId": -1,
 	"BuildingType": -1,
 	"QualityMin": 1,
-	"QualityMax": 20,
+	"QualityMax": 10,
 	"NameBank": 2,
 	"TextureArchive": 182,
 	"TextureRecord": 23,
@@ -92,6 +168,25 @@
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
 	"FlatPortrait": 6913604,
-	"Priority": 1
+	"Priority": 10
+},
+{
+		"Replacement": "182_23-0 - 69136_4-0",
+		"Category": "Mages",
+		"Description": "Jodzie Orc Girl With Brown Wizard Hat",
+		"Regions": [26],
+		"FactionId": -1,
+		"BuildingType": -1,
+		"QualityMin": 1,
+		"QualityMax": 20,
+		"NameBank": 2,
+		"TextureArchive": 182,
+		"TextureRecord": 23,
+		"ReplaceTextureArchive": 69136,
+		"ReplaceTextureRecord": 4,
+		"FlatTextureName": "-1",
+		"UseExactDimensions": false,
+		"FlatPortrait": 6913604,
+		"Priority": 20
 }
 ]
