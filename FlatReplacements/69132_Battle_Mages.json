@@ -1,0 +1,21 @@
+[
+{
+	"Replacement": "182_32-0 - 69132_0-0",
+	"Category": "Battle Mages",
+	"Description": "Ohmes girl in black",
+	"Regions": [-1],
+	"FactionId": -1,
+	"BuildingType": -1,
+	"QualityMin": 1,
+	"QualityMax": 9,
+	"NameBank": 6,
+	"TextureArchive": 182,
+	"TextureRecord": 32,
+	"ReplaceTextureArchive": 69132,
+	"ReplaceTextureRecord": 0,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"FlatPortrait": 6913200,
+	"Priority": 1
+}
+]
