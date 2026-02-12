@@ -630,6 +630,45 @@
     "FlatTextureName": "-1",
     "UseExactDimensions": false,
     "FlatPortrait": 6916934,
-    "Priority": 1000
+    "Priority": 69
+	},
+    {
+    "Replacement": "184_11-0 - 69169_35-0",
+    "Description": "Redguard Reverse Cow Girl",
+    "Regions": [-1],
+    "FactionId": 1300,
+    "LocationTypes": 1,
+    "BuildingType": -1,
+    "QualityMin": 1,
+    "QualityMax": 20,
+    "NameBank": 5,
+    "TextureArchive": 184,
+    "TextureRecord": 11,
+    "ReplaceTextureArchive": 69169,
+    "ReplaceTextureRecord": 35,
+    "FlatTextureName": "-1",
+    "UseExactDimensions": false,
+    "FlatPortrait": 6916935,
+    "Priority": 69
+	},
+	{
+    "Replacement": "182_32-0 - 69169_36-0",
+    "Category": "Red Lantern",
+    "Description": "Big Ass Redguard on Pink Pillows",
+    "Regions": [-1],
+    "FactionId": 1300,
+    "LocationTypes": 1,
+    "BuildingType": -1,
+    "QualityMin": 1,
+    "QualityMax": 20,
+    "NameBank": 1,
+    "TextureArchive": 182,
+    "TextureRecord": 32,
+    "ReplaceTextureArchive": 69169,
+    "ReplaceTextureRecord": 36,
+    "FlatTextureName": "-1",
+    "UseExactDimensions": false,
+    "FlatPortrait": 6916936,
+    "Priority": 69
 	}
 ]
