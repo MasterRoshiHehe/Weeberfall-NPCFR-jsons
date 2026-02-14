@@ -18,5 +18,25 @@
 	"UseExactDimensions": false,
 	"FlatPortrait": 6904000,
 	"Priority": 100
-}
+},
+{
+	"Replacement": "182_23-0 - 69040_1-0 - 6904001",
+	"Category": "Temple of Mara",
+	"Description": "Treasurer",
+	"Regions": [-1],
+	"FactionId": 24,
+	"LocationTypes": 1,
+	"BuildingType": 14,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 7,
+	"TextureArchive": 182,
+	"TextureRecord": 23,
+	"ReplaceTextureArchive": 69040,
+	"ReplaceTextureRecord": 1,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"FlatPortrait": 6904001,
+	"Priority": 200
+},
 ]
