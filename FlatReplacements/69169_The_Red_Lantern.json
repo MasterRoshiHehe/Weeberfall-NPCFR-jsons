@@ -670,5 +670,25 @@
     "UseExactDimensions": false,
     "FlatPortrait": 6916936,
     "Priority": 69
+	},
+	{
+    "Replacement": "182_57-0 - 69169_37-0",
+    "Category": "Red Lantern",
+    "Description": "Big Ass Redguard on Pink Pillows",
+    "Regions": [-1],
+    "FactionId": 1300,
+    "LocationTypes": 1,
+    "BuildingType": -1,
+    "QualityMin": 1,
+    "QualityMax": 20,
+    "NameBank": 7,
+    "TextureArchive": 182,
+    "TextureRecord": 57,
+    "ReplaceTextureArchive": 69169,
+    "ReplaceTextureRecord": 37,
+    "FlatTextureName": "-1",
+    "UseExactDimensions": false,
+    "FlatPortrait": 6916937,
+    "Priority": 69
 	}
 ]
