@@ -749,5 +749,24 @@
 	"UseExactDimensions": false,
 	"FlatPortrait": 6912620,
 	"Priority": 10
+},
+{
+	"Replacement": "184_28-0 - 69126_21-0",
+	"Category": "Commoners - Mid Income",
+	"Description": "Pregnant Redguard Girl",
+	"Regions": [0, 1, 11, 20, 22, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56],
+	"FactionId": -1,
+	"BuildingType": -1,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 1,
+	"TextureArchive": 184,
+	"TextureRecord": 28,
+	"ReplaceTextureArchive": 69126,
+	"ReplaceTextureRecord": 21,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"FlatPortrait": 6912621,
+	"Priority": 20
 }
 ]
