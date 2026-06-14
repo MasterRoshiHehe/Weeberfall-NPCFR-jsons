@@ -7,6 +7,7 @@
 	"FactionId": -1,
 	"BuildingType": -1,
 	"NameBank": 6,
+	"Gender": 1,
 	"QualityMin": 1,
 	"QualityMax": 20,
 	"TextureArchive": 184,
