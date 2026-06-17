@@ -16,7 +16,27 @@
 	"ReplaceTextureRecord": 0,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
-	"FlatPortrait": 69090,
+	"FlatPortrait": 6909000,
+	"Priority": 10
+},
+{
+	"Replacement": "182_23-0 - 69090_1-0",
+	"Category": "Alchemists",
+	"Description": "Female Nord Potion Seller",
+	"Regions": [-1],
+	"FactionId": -1,
+	"BuildingType": 0,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 2,
+	"Gender": 1,
+	"TextureArchive": 182,
+	"TextureRecord": 23,
+	"ReplaceTextureArchive": 69090,
+	"ReplaceTextureRecord": 1,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"FlatPortrait": 6909001,
 	"Priority": 10
 }
 ]
