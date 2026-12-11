@@ -23,7 +23,7 @@
 	"Replacement": "182_59-0 - 69092_1-0",
 	"Category": "Armorers",
 	"Description": "Female Orc Blacksmith",
-	"Regions": [05,16,33,34,35,37,38,57],
+	"Regions": [5,16,33,34,35,37,38,57],
 	"FactionId": -1,
 	"BuildingType": -1,
 	"QualityMin": 1,

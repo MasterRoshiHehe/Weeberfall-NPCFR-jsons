@@ -3,7 +3,7 @@
 	"Replacement": "184_4-0 - 69104_0-0",
 	"Category": "General Stores",
 	"Description": "Old Orc",
-	"Regions": [05,16,33,34,35,37,38,57],
+	"Regions": [5,16,33,34,35,37,38,57],
 	"FactionId": -1,
 	"BuildingType": 5,
 	"QualityMin": 1,
