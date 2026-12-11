@@ -3,7 +3,7 @@
 	"Replacement": "182_15-0 - 69096_0-0",
 	"Category": "Clothing Stores",
 	"Description": "Female Orc Clothier",
-	"Regions": [05,16,33,34,35,37,38,57],
+	"Regions": [5,16,33,34,35,37,38,57],
 	"FactionId": -1,
 	"BuildingType": 6,
 	"QualityMin": 1,
