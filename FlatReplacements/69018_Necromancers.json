@@ -6,7 +6,7 @@
 	"Regions": [-1],
 	"FactionId": -1,
 	"BuildingType": -1,
-	"NameBank": -1,
+	"NameBank": 5,
 	"Gender": 1,
 	"QualityMin": 1,
 	"QualityMax": 20,

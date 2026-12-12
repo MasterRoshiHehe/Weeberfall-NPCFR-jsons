@@ -89,6 +89,7 @@
 	"NameBank": 7,
 	"QualityMin": 1,
 	"QualityMax": 9,
+	"Gender": 1,
 	"TextureArchive": 184,
 	"TextureRecord": 28,
 	"ReplaceTextureArchive": 69124,

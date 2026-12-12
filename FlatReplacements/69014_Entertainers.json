@@ -388,6 +388,8 @@
 	"BuildingType": -1,
 	"QualityMin": 1,
 	"QualityMax": 9,
+	"NameBank": 6,
+	"Gender": 1,
 	"TextureArchive": 357,
 	"TextureRecord": 10,
 	"ReplaceTextureArchive": 69014,
