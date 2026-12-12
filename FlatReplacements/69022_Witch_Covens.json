@@ -1,6 +1,6 @@
 [
 {
-	"Replacement": "179_4-0 - 69022_1-0",
+	"Replacement": "179_4-0 - 69022_0-0",
 	"Category": "Witches Coven",
 	"Description": "Guard Girl with Spear",
 	"Regions": [-1],
@@ -13,7 +13,7 @@
 	"ReplaceTextureArchive": 69022,
 	"ReplaceTextureRecord": 0,
 	"FlatTextureName": "-1",
-	"UseExactDimensions": true,
+	"UseExactDimensions": false,
 	"FlatPortrait": 6902200,
 	"Priority": 10
 }
