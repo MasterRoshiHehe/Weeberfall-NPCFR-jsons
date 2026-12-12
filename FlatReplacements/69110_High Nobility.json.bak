@@ -1,0 +1,42 @@
+[
+{
+	"Replacement": "357_2-0 - 69110_0-0",
+	"Category": "High Nobility",
+	"Description": "Redguard Girl White Dress",
+	"Regions":  [-1],
+	"FactionId": -1,
+	"BuildingType": -1,
+	"NameBank": 2,
+	"Gender": 1,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"TextureArchive": 357,
+	"TextureRecord": 2,
+	"ReplaceTextureArchive": 69110,
+	"ReplaceTextureRecord": 0,
+	"FlatTextureName": "-1",	
+	"UseExactDimensions": false,
+	"FlatPortrait": 6911000,
+	"Priority": 10
+},
+{
+		"Replacement": "357_2-0 - 69110_0-0",
+		"Category": "High Nobility",
+		"Description": "Redguard Girl White Dress",
+		"Regions":  [0, 1, 11, 20, 22, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56],
+		"FactionId": -1,
+		"BuildingType": -1,
+		"NameBank": 2,
+		"Gender": 1,
+		"QualityMin": 1,
+		"QualityMax": 20,
+		"TextureArchive": 357,
+		"TextureRecord": 2,
+		"ReplaceTextureArchive": 69110,
+		"ReplaceTextureRecord": 0,
+		"FlatTextureName": "-1",	
+		"UseExactDimensions": false,
+		"FlatPortrait": 6911000,
+		"Priority": 20
+}
+]

@@ -1,6 +1,6 @@
 [
   {
-    "Replacement": "183_19-0 - 21869_18-0",
+    "Replacement": "183_19-0 - 69169_18-0",
     "Description": "Lore Accurate Gortwog",
     "Regions": [-1],
     "FactionId": -1,
@@ -17,7 +17,7 @@
     "FlatPortrait": 6916918,
     "Priority": 10000
   },
-    {
+  {
     "Replacement": "178_4-0 - 69169_29-0",
     "Description": "Queen of Weebs",
     "Regions": [-1],
