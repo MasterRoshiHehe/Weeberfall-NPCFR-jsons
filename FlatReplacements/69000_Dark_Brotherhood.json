@@ -1,8 +1,8 @@
 [
 {
-	"Replacement":	"182_25-0 - 69000_1-0",
-	"Category": 	"Dark Brotherhood",
-	"Description": 	"Venom Master",
+	"Replacement": "182_25-0 - 69000_1-0",
+	"Category": "Dark Brotherhood",
+	"Description": "Venom Master",
 	"Regions": [-1],
 	"FactionId": 108,
 	"BuildingType": -1,
@@ -16,6 +16,8 @@
 	"ReplaceTextureRecord": 1,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.609,
+	"Height": 1.95,
 	"FlatPortrait": 6900001,
 	"Priority": 10
 },
@@ -36,6 +38,8 @@
 	"ReplaceTextureRecord": 2,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.65,
+	"Height": 1.65,
 	"FlatPortrait": 6900002,
 	"Priority": 10
 },
@@ -56,6 +60,8 @@
 	"ReplaceTextureRecord": 3,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.058,
+	"Height": 2.075,
 	"FlatPortrait": 6900003,
 	"Priority": 10
 }
