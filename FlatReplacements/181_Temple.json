@@ -11,8 +11,10 @@
     "ReplaceTextureRecord": 0,
     "FlatTextureName": "-1",
     "UseExactDimensions": false,
+    "Width": 1.077,
+    "Height": 1.525,
     "FlatPortrait": 6918100,
-	"Priority": 10
+    "Priority": 10
   },
   {
     "Regions": [-1],
@@ -27,7 +29,7 @@
     "FlatTextureName": "-1",
     "UseExactDimensions": false,
     "FlatPortrait": 6918101,
-	"Priority": 10
+    "Priority": 10
   },
   {
     "Regions": [-1],
@@ -41,8 +43,10 @@
     "ReplaceTextureRecord": 2,
     "FlatTextureName": "-1",
     "UseExactDimensions": false,
+    "Width": 0.834,
+    "Height": 2.225,
     "FlatPortrait": 6918102,
-	"Priority": 10
+    "Priority": 10
   },
   {
     "Regions": [-1],
@@ -56,8 +60,10 @@
     "ReplaceTextureRecord": 3,
     "FlatTextureName": "-1",
     "UseExactDimensions": false,
+    "Width": 0.915,
+    "Height": 1.953,
     "FlatPortrait": 6918103,
-	"Priority": 10
+    "Priority": 10
   },
   {
     "Regions": [-1],
@@ -71,8 +77,10 @@
     "ReplaceTextureRecord": 4,
     "FlatTextureName": "-1",
     "UseExactDimensions": false,
+    "Width": 0.847,
+    "Height": 2.028,
     "FlatPortrait": 6918104,
-	"Priority": 10
+    "Priority": 10
   },
   {
     "Regions": [-1],
@@ -86,8 +94,10 @@
     "ReplaceTextureRecord": 5,
     "FlatTextureName": "-1",
     "UseExactDimensions": false,
+    "Width": 1.602,
+    "Height": 2.398,
     "FlatPortrait": 6918105,
-	"Priority": 10
+    "Priority": 10
   },
   {
     "Regions": [-1],
@@ -101,8 +111,10 @@
     "ReplaceTextureRecord": 6,
     "FlatTextureName": "-1",
     "UseExactDimensions": false,
+    "Width": 1.662,
+    "Height": 2.7,
     "FlatPortrait": 6918106,
-	"Priority": 10
+    "Priority": 10
   },
   {
     "Regions": [-1],
@@ -116,7 +128,9 @@
     "ReplaceTextureRecord": 7,
     "FlatTextureName": "-1",
     "UseExactDimensions": false,
+    "Width": 1.826,
+    "Height": 2.489,
     "FlatPortrait": 6918107,
-	"Priority": 10
+    "Priority": 10
   }
 ]

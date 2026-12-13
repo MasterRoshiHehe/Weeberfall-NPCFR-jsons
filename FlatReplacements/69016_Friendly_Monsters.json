@@ -3,7 +3,7 @@
 	"Replacement": "357_10-0 - 69016_0-0",
 	"Category": "Friendly Monsters",
 	"Description": "Ghost Girl",
-	"Regions":  [-1],
+	"Regions": [-1],
 	"FactionId": -1,
 	"BuildingType": 2,
 	"Gender": 1,
@@ -13,8 +13,10 @@
 	"TextureRecord": 10,
 	"ReplaceTextureArchive": 69016,
 	"ReplaceTextureRecord": 0,
-	"FlatTextureName": "-1",	
+	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.017,
+	"Height": 2.008,
 	"FlatPortrait": 6901600,
 	"Priority": 10
 },
@@ -34,6 +36,8 @@
 	"ReplaceTextureRecord": 1,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": true,
+	"Width": 1.452,
+	"Height": 1.728,
 	"FlatPortrait": 6901601,
 	"Priority": 10
 }

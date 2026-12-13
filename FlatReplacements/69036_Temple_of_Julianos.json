@@ -17,6 +17,8 @@
 	"ReplaceTextureRecord": 0,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.171,
+	"Height": 2.166,
 	"FlatPortrait": 6903600,
 	"Priority": 100
 },
@@ -38,6 +40,8 @@
 	"ReplaceTextureRecord": 1,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.652,
+	"Height": 1.95,
 	"FlatPortrait": 6903601,
 	"Priority": 100
 },
@@ -59,6 +63,8 @@
 	"ReplaceTextureRecord": 2,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.056,
+	"Height": 1.215,
 	"FlatPortrait": 6903602,
 	"Priority": 100
 },
@@ -80,6 +86,8 @@
 	"ReplaceTextureRecord": 3,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.209,
+	"Height": 1.935,
 	"FlatPortrait": 6903603,
 	"Priority": 100
 },
@@ -101,6 +109,8 @@
 	"ReplaceTextureRecord": 4,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.714,
+	"Height": 2.056,
 	"FlatPortrait": 6903604,
 	"Priority": 100
 },
@@ -122,6 +132,8 @@
 	"ReplaceTextureRecord": 5,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.018,
+	"Height": 1.95,
 	"FlatPortrait": 6903605,
 	"Priority": 100
 },
@@ -143,6 +155,8 @@
 	"ReplaceTextureRecord": 6,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.201,
+	"Height": 1.732,
 	"FlatPortrait": 6903606,
 	"Priority": 100
 },
@@ -164,6 +178,8 @@
 	"ReplaceTextureRecord": 7,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.797,
+	"Height": 1.393,
 	"FlatPortrait": 6903607,
 	"Priority": 100
 },
@@ -185,6 +201,8 @@
 	"ReplaceTextureRecord": 8,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.987,
+	"Height": 1.915,
 	"FlatPortrait": 6903608,
 	"Priority": 100
 }

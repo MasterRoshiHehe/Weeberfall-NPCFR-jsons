@@ -16,8 +16,8 @@
 	"ReplaceTextureRecord": 0,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
-	"Width": 1.47,
-	"Height": 1.992,
+	"Width": 1.371,
+	"Height": 1.858,
 	"FlatPortrait": 6901400,
 	"Priority": 10
 },
@@ -38,8 +38,8 @@
 	"ReplaceTextureRecord": 1,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
-	"Width": 0.957,
-	"Height": 1.95,
+	"Width": 1.002,
+	"Height": 2.041,
 	"FlatPortrait": 628,
 	"Priority": 10
 },
@@ -60,6 +60,8 @@
 	"ReplaceTextureRecord": 1,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.002,
+	"Height": 2.041,
 	"FlatPortrait": 628,
 	"Priority": 20
 },
@@ -80,6 +82,8 @@
 	"ReplaceTextureRecord": 2,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.997,
+	"Height": 1.443,
 	"FlatPortrait": 6901402,
 	"Priority": 10
 },
@@ -100,6 +104,8 @@
 	"ReplaceTextureRecord": 2,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.997,
+	"Height": 1.443,
 	"FlatPortrait": 6901402,
 	"Priority": 20
 },
@@ -120,6 +126,8 @@
 	"ReplaceTextureRecord": 3,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.256,
+	"Height": 1.31,
 	"FlatPortrait": 6901403,
 	"Priority": 10
 },
@@ -140,6 +148,8 @@
 	"ReplaceTextureRecord": 3,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.256,
+	"Height": 1.31,
 	"FlatPortrait": 6901403,
 	"Priority": 20
 },
@@ -160,6 +170,8 @@
 	"ReplaceTextureRecord": 4,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.133,
+	"Height": 2.145,
 	"FlatPortrait": 6901404,
 	"Priority": 10
 },
@@ -180,6 +192,8 @@
 	"ReplaceTextureRecord": 4,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.133,
+	"Height": 2.145,
 	"FlatPortrait": 6901404,
 	"Priority": 20
 },
@@ -200,6 +214,8 @@
 	"ReplaceTextureRecord": 5,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.815,
+	"Height": 2.054,
 	"FlatPortrait": 6901405,
 	"Priority": 10
 },
@@ -220,6 +236,8 @@
 	"ReplaceTextureRecord": 5,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.815,
+	"Height": 2.054,
 	"FlatPortrait": 6901405,
 	"Priority": 20
 },
@@ -240,6 +258,8 @@
 	"ReplaceTextureRecord": 6,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.228,
+	"Height": 1.511,
 	"FlatPortrait": 6901406,
 	"Priority": 10
 },
@@ -260,6 +280,8 @@
 	"ReplaceTextureRecord": 6,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.228,
+	"Height": 1.511,
 	"FlatPortrait": 6901406,
 	"Priority": 20
 },
@@ -280,6 +302,8 @@
 	"ReplaceTextureRecord": 7,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.331,
+	"Height": 1.885,
 	"FlatPortrait": 6901407,
 	"Priority": 10
 },
@@ -300,6 +324,8 @@
 	"ReplaceTextureRecord": 8,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.197,
+	"Height": 1.414,
 	"FlatPortrait": 6901408,
 	"Priority": 10
 },
@@ -320,6 +346,8 @@
 	"ReplaceTextureRecord": 9,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.998,
+	"Height": 1.935,
 	"FlatPortrait": 6901409,
 	"Priority": 10
 },
@@ -340,6 +368,8 @@
 	"ReplaceTextureRecord": 10,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.786,
+	"Height": 1.95,
 	"FlatPortrait": 6901410,
 	"Priority": 10
 },
@@ -360,6 +390,8 @@
 	"ReplaceTextureRecord": 11,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.113,
+	"Height": 1.277,
 	"FlatPortrait": 6901411,
 	"Priority": 10
 },
@@ -380,6 +412,8 @@
 	"ReplaceTextureRecord": 12,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.873,
+	"Height": 2.085,
 	"FlatPortrait": 6901412,
 	"Priority": 10
 },
@@ -400,6 +434,8 @@
 	"ReplaceTextureRecord": 13,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.983,
+	"Height": 1.93,
 	"FlatPortrait": 6901413,
 	"Priority": 10
 }
