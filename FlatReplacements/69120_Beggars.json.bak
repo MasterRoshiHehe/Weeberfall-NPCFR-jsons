@@ -1,0 +1,22 @@
+[
+{
+	"Replacement": "182_29-0 - 69120_0-0",
+	"Category": "Beggars",
+	"Description": "Skimpy Breton Girl",
+	"Regions": [-1],
+	"FactionId": -1,
+	"BuildingType": -1,
+	"QualityMin": 1,
+	"QualityMax": 10,
+	"NameBank": 1,
+	"Gender": 1,
+	"TextureArchive": 182,
+	"TextureRecord": 29,
+	"ReplaceTextureArchive": 69120,
+	"ReplaceTextureRecord": 0,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"FlatPortrait": 6912000,
+	"Priority": 10
+}
+]

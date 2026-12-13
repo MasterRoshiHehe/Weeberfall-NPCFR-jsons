@@ -16,6 +16,8 @@
 	"ReplaceTextureRecord": 0,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.898,
+	"Height": 2.067,
 	"FlatPortrait": 6909600,
 	"Priority": 10
 },
@@ -36,6 +38,8 @@
 	"ReplaceTextureRecord": 0,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.898,
+	"Height": 2.067,
 	"FlatPortrait": 6909600,
 	"Priority": 20
 }

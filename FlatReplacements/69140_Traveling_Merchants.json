@@ -3,7 +3,7 @@
 	"Replacement": "182_12-0 - 69140_0-0",
 	"Category": "Travelling Merchants",
 	"Description": "Travelling Breton Girl",
-	"Regions":  [-1],
+	"Regions": [-1],
 	"FactionId": -1,
 	"BuildingType": -1,
 	"QualityMin": 1,
@@ -16,6 +16,8 @@
 	"ReplaceTextureRecord": 0,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.929,
+	"Height": 1.817,
 	"FlatPortrait": 6914000,
 	"Priority": 10
 }

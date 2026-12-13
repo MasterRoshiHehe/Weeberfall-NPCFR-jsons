@@ -1,9 +1,9 @@
 [
 {
-	"Replacement": 	"183_3-0 - 69082_0-0",
-	"Category": 	"Orcs",
-	"Description": 	"Orc Male Guard With Spear",
-	"Locations":	"Ornisium",
+	"Replacement": "183_3-0 - 69082_0-0",
+	"Category": "Orcs",
+	"Description": "Orc Male Guard With Spear",
+	"Locations": "Ornisium",
 	"Regions": [26],
 	"FactionId": -1,
 	"BuildingType": -1,
@@ -15,8 +15,10 @@
 	"TextureRecord": 3,
 	"ReplaceTextureArchive": 69082,
 	"ReplaceTextureRecord": 0,
-	"FlatTextureName": "-1",	
+	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.572,
+	"Height": 2.245,
 	"FlatPortrait": 6908200,
 	"Priority": 20
 }
