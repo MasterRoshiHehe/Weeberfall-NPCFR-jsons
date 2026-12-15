@@ -16,9 +16,10 @@
 	"ReplaceTextureRecord": 0,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
-	"Width": 0.946,
-	"Height": 1.188,
+	"Width": 0.967,
+	"Height": 1.215,
 	"FlatPortrait": 6912000,
-	"Priority": 10
+	"Priority": 10,
+	"PortraitFocus": {"Upper": {"X": 0.3803, "Y": 0.3043, "Size": 0.6219, "Angle": "Level"}}
 }
 ]

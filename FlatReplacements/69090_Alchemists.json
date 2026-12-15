@@ -19,7 +19,8 @@
 	"Width": 0.834,
 	"Height": 1.744,
 	"FlatPortrait": 6909000,
-	"Priority": 10
+	"Priority": 10,
+	"PortraitFocus": {"Upper": {"X": 0.5134, "Y": 0.1973, "Size": 0.5008, "Angle": "Skew"}}
 },
 {
 	"Replacement": "182_23-0 - 69090_1-0",
@@ -41,6 +42,7 @@
 	"Width": 0.804,
 	"Height": 1.842,
 	"FlatPortrait": 6909001,
-	"Priority": 10
+	"Priority": 10,
+	"PortraitFocus": {"Upper": {"X": 0.5032, "Y": 0.219, "Size": 0.446, "Angle": "Skew"}}
 }
 ]

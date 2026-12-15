@@ -19,7 +19,8 @@
 	"Width": 0.878,
 	"Height": 1.911,
 	"FlatPortrait": 6918421,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4439, "Y": 0.169, "Size": 0.3885}, "Lower": {"X": 0.5, "Y": 0.55, "Size": 0.3}}
   },
   {
 	"Replacement": "182_2-0 - 69024_11-0",
@@ -41,7 +42,8 @@
 	"Width": 1.121,
 	"Height": 1.95,
 	"FlatPortrait": 6902411,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.6572, "Y": 0.2089, "Size": 0.4084, "Angle": "Skew"}, "Lower": {"X": 0.651, "Y": 0.2934, "Size": 0.2349, "Angle": "Level"}}
   },
   {
 	"Replacement": "184_11-0 - 69169_0-0",
@@ -63,7 +65,8 @@
 	"Width": 1.151,
 	"Height": 1.321,
 	"FlatPortrait": 6916900,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.6622, "Y": 0.3, "Size": 0.6043, "Angle": "Skew"}, "Lower": {"X": 0.5986, "Y": 0.4667, "Size": 0.5776, "Anchor": "Left"}}
   },
   {
 	"Replacement": "184_12-0 - 69169_1-0",
@@ -85,7 +88,8 @@
 	"Width": 1.016,
 	"Height": 1.069,
 	"FlatPortrait": 6916901,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4794, "Y": 0.2508, "Size": 0.5104}, "Lower": {"X": 0.4397, "Y": 0.5226, "Size": 0.5342}}
   },
   {
 	"Replacement": "182_51-0 - 69169_2-0",
@@ -107,7 +111,8 @@
 	"Width": 0.706,
 	"Height": 1.808,
 	"FlatPortrait": 6916902,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4986, "Y": 0.1987, "Size": 0.3848, "Angle": "Skew"}, "Lower": {"X": 0.5783, "Y": 0.4924, "Size": 0.3136, "Angle": "Level", "Anchor": "Left"}}
   },
   {
 	"Replacement": "182_49-0 - 69169_3-0",
@@ -130,7 +135,8 @@
 	"Width": 1.039,
 	"Height": 1.891,
 	"FlatPortrait": 6916903,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4911, "Y": 0.2399, "Size": 0.4652, "Angle": "Skew"}, "Lower": {"X": 0.5235, "Y": 0.3857, "Size": 0.2549, "Angle": "Level"}}
   },
   {
 	"Replacement": "182_58-0 - 69169_4-0",
@@ -152,7 +158,8 @@
 	"Width": 0.953,
 	"Height": 1.588,
 	"FlatPortrait": 6916904,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level"}, "Lower": {"X": 0.4678, "Y": 0.6581, "Size": 0.2923, "Angle": "Level"}}
   },
   {
 	"Replacement": "182_50-0 - 69169_5-0",
@@ -174,7 +181,8 @@
 	"Width": 0.72,
 	"Height": 2.038,
 	"FlatPortrait": 6916905,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.5111, "Y": 0.1813, "Size": 0.4019, "Angle": "Skew"}, "Lower": {"X": 0.5255, "Y": 0.3666, "Size": 0.3481, "Angle": "Level", "Anchor": "Left"}}
   },
   {
 	"Replacement": "184_31-0 - 69169_6-0",
@@ -196,7 +204,8 @@
 	"Width": 4.428,
 	"Height": 3.72,
 	"FlatPortrait": 6916906,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.6603, "Y": 0.5422, "Size": 0.3915, "Angle": "Skew"}}
   },
   {
 	"Replacement": "184_10-0 - 69169_7-0",
@@ -218,7 +227,8 @@
 	"Width": 1.49,
 	"Height": 1.494,
 	"FlatPortrait": 6916907,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.769, "Y": 0.2621, "Size": 0.5381, "Angle": "Skew"}}
   },
   {
 	"Replacement": "184_31-0 - 69169_8-0",
@@ -240,7 +250,8 @@
 	"Width": 1.235,
 	"Height": 1.326,
 	"FlatPortrait": 6916908,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4206, "Y": 0.1734, "Size": 0.7067, "Angle": "Level"}}
   },
   {
 	"Replacement": "184_31-0 - 69169_9-0",
@@ -262,7 +273,8 @@
 	"Width": 1.028,
 	"Height": 1.749,
 	"FlatPortrait": 6916909,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.5298, "Y": 0.208, "Size": 0.4612, "Angle": "Skew"}, "Lower": {"X": 0.5029, "Y": 0.2748, "Size": 0.2755, "Angle": "Level"}}
   },
   {
 	"Replacement": "184_32-0 - 69169_10-0",
@@ -284,7 +296,8 @@
 	"Width": 1.131,
 	"Height": 1.24,
 	"FlatPortrait": 6916910,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.7293, "Y": -0.4006, "Size": 0.5596, "Angle": "Level", "SlideIn": true}, "Lower": {"X": 0.6733, "Y": 0.2879, "Size": 0.5273, "Angle": "Level"}}
   },
   {
 	"Replacement": "182_48-0 - 69169_12-0",
@@ -306,7 +319,8 @@
 	"Width": 1.06,
 	"Height": 1.95,
 	"FlatPortrait": 6916912,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.6604, "Y": 0.4916, "Size": 0.3309, "Angle": "Level", "Anchor": "Right"}}
   },
   {
 	"Replacement": "182_45-0 - 69169_13-0",
@@ -328,7 +342,8 @@
 	"Width": 0.846,
 	"Height": 1.179,
 	"FlatPortrait": 6916913,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.5011, "Y": 0.3577, "Size": 0.7016, "Angle": "Skew"}, "Lower": {"X": 0.5547, "Y": 0.8291, "Size": 0.2844, "Angle": "Skew"}}
   },
   {
 	"Replacement": "182_46-0 - 69169_14-0",
@@ -347,10 +362,11 @@
 	"ReplaceTextureRecord": 14,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
-	"Width": 0.971,
-	"Height": 1.155,
+	"Width": 1.258,
+	"Height": 1.496,
 	"FlatPortrait": 6916914,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.6894, "Y": 0.3365, "Size": 0.5342, "Angle": "Level"}}
   },
   {
 	"Replacement": "182_48-0 - 69169_15-0",
@@ -372,7 +388,8 @@
 	"Width": 1.042,
 	"Height": 1.95,
 	"FlatPortrait": 6916915,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.665, "Y": 0.1786, "Size": 0.3847, "Angle": "Skew"}, "Lower": {"X": 0.4739, "Y": 0.5335, "Size": 0.4797, "Angle": "Skew"}}
   },
   {
 	"Replacement": "184_31-0 - 69169_16-0",
@@ -394,7 +411,8 @@
 	"Width": 1.178,
 	"Height": 1.256,
 	"FlatPortrait": 6916916,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4728, "Y": 0.3986, "Size": 0.5334, "Angle": "Skew"}, "Lower": {"X": 0.4584, "Y": 0.6623, "Size": 0.4952, "Angle": "Level"}}
   },
   {
 	"Replacement": "184_12-0 - 69169_17-0",
@@ -416,7 +434,8 @@
 	"Width": 1.382,
 	"Height": 0.697,
 	"FlatPortrait": 6916917,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.5235, "Y": -0.5, "Size": 1.051, "Angle": "Level", "SlideIn": true}}
   },
   {
 	"Replacement": "179_3-0 - 69169_19-0",
@@ -438,7 +457,8 @@
 	"Width": 1.037,
 	"Height": 6.866,
 	"FlatPortrait": 6916919,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4389, "Y": 0.758, "Size": 0.1323, "Angle": "Level"}}
   },
   {
 	"Replacement": "179_3-0 - 69169_20-0",
@@ -460,7 +480,8 @@
 	"Width": 0.795,
 	"Height": 5.894,
 	"FlatPortrait": 6916920,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4982, "Y": 0.6755, "Size": 0.1394, "Angle": "Level"}, "Lower": {"X": 0.4222, "Y": 0.7088, "Size": 0.0965, "Angle": "Level", "Anchor": "Right"}}
   },
   {
 	"Replacement": "179_3-0 - 69169_21-0",
@@ -482,7 +503,8 @@
 	"Width": 0.985,
 	"Height": 4.853,
 	"FlatPortrait": 6916921,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.5713, "Y": 0.8003, "Size": 0.173, "Angle": "Level"}, "Lower": {"X": 0.4378, "Y": 0.8871, "Size": 0.1246, "Angle": "Level"}}
   },
   {
 	"Replacement": "179_3-0 - 69169_22-0",
@@ -504,7 +526,8 @@
 	"Width": 1.052,
 	"Height": 4.303,
 	"FlatPortrait": 6916922,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.6373, "Y": 0.7911, "Size": 0.1632, "Angle": "Level"}}
   },
   {
 	"Replacement": "179_3-0 - 69169_23-0",
@@ -526,7 +549,8 @@
 	"Width": 1.033,
 	"Height": 5.437,
 	"FlatPortrait": 6916923,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.3851, "Y": 0.7909, "Size": 0.1451, "Angle": "Level"}}
   },
   {
 	"Replacement": "179_3-0 - 69169_24-0",
@@ -548,7 +572,8 @@
 	"Width": 0.918,
 	"Height": 7.265,
 	"FlatPortrait": 6916924,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.504, "Y": 0.7737, "Size": 0.1266, "Angle": "Level"}}
   },
   {
 	"Replacement": "179_3-0 - 69169_25-0",
@@ -570,7 +595,8 @@
 	"Width": 1.139,
 	"Height": 4.855,
 	"FlatPortrait": 6916925,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.5522, "Y": 0.9096, "Size": 0.1888, "Angle": "Skew"}}
   },
   {
 	"Replacement": "179_3-0 - 69169_26-0",
@@ -592,7 +618,8 @@
 	"Width": 1.265,
 	"Height": 6.396,
 	"FlatPortrait": 6916926,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4856, "Y": 0.7004, "Size": 0.1868, "Angle": "Skew"}}
   },
   {
 	"Replacement": "184_32-0 - 69169_27-0",
@@ -614,7 +641,8 @@
 	"Width": 0.741,
 	"Height": 1.911,
 	"FlatPortrait": 6916927,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4959, "Y": 0.2041, "Size": 0.3929, "Angle": "Skew"}, "Lower": {"X": 0.471, "Y": 0.4105, "Size": 0.3481, "Angle": "Skew"}}
   },
   {
 	"Replacement": "182_45-0 - 69169_28-0",
@@ -637,7 +665,8 @@
 	"Width": 1.923,
 	"Height": 1.965,
 	"FlatPortrait": 6916928,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.518, "Y": 0.2464, "Size": 0.5033, "Angle": "Level"}, "Lower": {"X": 0.5753, "Y": 0.3568, "Size": 0.4123, "Angle": "Skew", "Anchor": "Left"}}
   },
   {
 	"Replacement": "184_11-0 - 69169_30-0",
@@ -659,7 +688,8 @@
 	"Width": 1.564,
 	"Height": 1.461,
 	"FlatPortrait": 6916930,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.6228, "Y": 0.2481, "Size": 0.468, "Angle": "Skew"}, "Lower": {"X": 0.5681, "Y": 0.6452, "Size": 0.3254, "Angle": "Level"}}
   },
   {
 	"Replacement": "182_49-0 - 69169_31-0",
@@ -682,7 +712,8 @@
 	"Width": 3.257,
 	"Height": 2.828,
 	"FlatPortrait": 6916931,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.7562, "Y": 0.482, "Size": 0.3631, "Angle": "Skew"}}
   },
   {
 	"Replacement": "182_32-0 - 69169_32-0",
@@ -705,7 +736,8 @@
 	"Width": 1.644,
 	"Height": 1.124,
 	"FlatPortrait": 6916932,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.2695, "Y": 0.2892, "Size": 0.5802, "Angle": "Skew"}, "Lower": {"X": 0.2663, "Y": 0.686, "Size": 0.5473, "Angle": "Level"}}
   },
   {
 	"Replacement": "182_58-0 - 69169_33-0",
@@ -728,7 +760,8 @@
 	"Width": 1.224,
 	"Height": 1.132,
 	"FlatPortrait": 6916933,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.6722, "Y": 0.3375, "Size": 0.701, "Angle": "Skew"}}
   },
   {
 	"Replacement": "182_48-0 - 69169_34-0",
@@ -748,10 +781,11 @@
 	"ReplaceTextureRecord": 34,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
-	"Width": 1.088,
-	"Height": 1.196,
+	"Width": 1.234,
+	"Height": 1.357,
 	"FlatPortrait": 6916934,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4813, "Y": 0.3662, "Size": 0.7673, "Angle": "Level"}}
   },
   {
 	"Replacement": "184_11-0 - 69169_35-0",
@@ -773,7 +807,8 @@
 	"Width": 1.493,
 	"Height": 1.577,
 	"FlatPortrait": 6916935,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.349, "Y": 0.3269, "Size": 0.6552, "Angle": "Level"}}
   },
   {
 	"Replacement": "182_32-0 - 69169_36-0",
@@ -796,7 +831,8 @@
 	"Width": 1.32,
 	"Height": 1.269,
 	"FlatPortrait": 6916936,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.5908, "Y": 0.3434, "Size": 0.7013, "Angle": "Skew"}}
   },
   {
 	"Replacement": "182_57-0 - 69169_37-0",
@@ -819,7 +855,8 @@
 	"Width": 0.945,
 	"Height": 1.81,
 	"FlatPortrait": 6916937,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.4857, "Y": 0.2708, "Size": 0.5451, "Angle": "Level"}}
   },
   {
 	"Replacement": "182_57-0 - 69169_38-0",
@@ -842,6 +879,7 @@
 	"Width": 1.041,
 	"Height": 1.607,
 	"FlatPortrait": 6916938,
-	"Priority": 69
+	"Priority": 69,
+	"PortraitFocus": {"Upper": {"X": 0.3263, "Y": 0.2109, "Size": 0.4224, "Angle": "Level", "Anchor": "Right"}}
   }
 ]

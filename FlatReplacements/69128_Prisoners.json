@@ -19,7 +19,8 @@
 	"Width": 1.056,
 	"Height": 1.477,
 	"FlatPortrait": 6912800,
-	"Priority": 10
+	"Priority": 10,
+	"PortraitFocus": {"Upper": {"X": 0.4963, "Y": 0.193, "Size": 0.3889, "Angle": "Level"}}
 },
 {
 	"Replacement": "186_31-0 - 69128_1-0",
@@ -37,10 +38,11 @@
 	"ReplaceTextureRecord": 1,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
-	"Width": 2.779,
-	"Height": 4.078,
+	"Width": 1.051,
+	"Height": 1.542,
 	"FlatPortrait": 6912801,
-	"Priority": 10
+	"Priority": 10,
+	"PortraitFocus": {"Upper": {"X": 0.4583, "Y": 0.3121, "Size": 0.6211}}
 },
 {
 	"Replacement": "182_31-0 - 69128_2-0",
@@ -62,6 +64,7 @@
 	"Width": 0.74,
 	"Height": 1.611,
 	"FlatPortrait": 6912802,
-	"Priority": 10
+	"Priority": 10,
+	"PortraitFocus": {"Upper": {"X": 0.4456, "Y": 0.222, "Size": 0.3939}}
 }
 ]

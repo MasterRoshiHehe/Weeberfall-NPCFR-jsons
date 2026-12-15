@@ -184,7 +184,8 @@
   "Width": 1.348,
   "Height": 1.935,
   "FlatPortrait": 6934610,
-  "Priority": 10
+  "Priority": 10,
+  "PortraitFocus": {"Upper": {"X": 0.3395, "Y": 0.1601, "Size": 0.3295, "Angle": "Skew"}, "Lower": {"X": 0.2892, "Y": 0.2798, "Size": 0.258, "Angle": "Level"}}
 },
 {
   "Regions": [-1],

@@ -1,22 +1,25 @@
 [
 {
-	"Replacement": " - 69130_0-0",
+	"Replacement": "334_13-0 - 69130_0-0",
 	"Category": "Archers",
 	"Description": "Khajiit Girl in Leather Armour",
-	"Regions":  [-1],
+	"Regions": [-1],
 	"FactionId": -1,
 	"BuildingType": -1,
 	"QualityMin": 1,
 	"QualityMax": 20,
 	"NameBank": 6,
 	"Gender": 1,
-	"TextureArchive": ,
-	"TextureRecord": ,
+	"TextureArchive": 334,
+	"TextureRecord": 13,
 	"ReplaceTextureArchive": 69130,
 	"ReplaceTextureRecord": 0,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.192,
+	"Height": 1.843,
 	"FlatPortrait": 6913000,
-	"Priority": 10
+	"Priority": 10,
+	"PortraitFocus": {"Upper": {"X": 0.4268, "Y": 0.2164, "Size": 0.4311, "Angle": "Skew"}}
 }
 ]

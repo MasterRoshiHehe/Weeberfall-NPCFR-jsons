@@ -19,7 +19,8 @@
 	"Width": 1.856,
 	"Height": 1.863,
 	"FlatPortrait": 6908400,
-	"Priority": 20
+	"Priority": 20,
+	"PortraitFocus": {"Upper": {"X": 0.4379, "Y": 0.2503, "Size": 0.5053, "Angle": "Skew"}}
 },
 {
 	"Replacement": "357_15-0 - 69084_1-0",
@@ -41,7 +42,8 @@
 	"Width": 0.992,
 	"Height": 2.065,
 	"FlatPortrait": 6908401,
-	"Priority": 20
+	"Priority": 20,
+	"PortraitFocus": {"Upper": {"X": 0.5045, "Y": 0.2428, "Size": 0.482, "Angle": "Skew"}}
 },
 {
 	"Replacement": "357_15-0 - 69084_2-0",
@@ -63,7 +65,8 @@
 	"Width": 1.183,
 	"Height": 2.016,
 	"FlatPortrait": 6908402,
-	"Priority": 20
+	"Priority": 20,
+	"PortraitFocus": {"Upper": {"X": 0.4659, "Y": 0.2721, "Size": 0.553, "Angle": "Skew"}}
 },
 {
 	"Replacement": "346_20-0 - 69084_3-0",
@@ -82,9 +85,10 @@
 	"ReplaceTextureRecord": 3,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
-	"Width": 1.137,
-	"Height": 1.997,
+	"Width": 1.172,
+	"Height": 2.059,
 	"FlatPortrait": 6908403,
-	"Priority": 20
+	"Priority": 20,
+	"PortraitFocus": {"Upper": {"X": 0.4962, "Y": 0.2813, "Size": 0.5632, "Angle": "Skew"}}
 }
 ]
