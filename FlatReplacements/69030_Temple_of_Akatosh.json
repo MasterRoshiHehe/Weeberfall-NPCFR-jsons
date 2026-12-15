@@ -141,7 +141,7 @@
 	"Height": 1.904,
 	"FlatPortrait": 6903005,
 	"Priority": 100,
-	"PortraitFocus": {"Upper": {"X": 0.4259, "Y": 0.2065, "Size": 0.4375, "Angle": "Skew"}, "Lower": {"X": 0.4236, "Y": 0.3279, "Size": 0.3071, "Angle": "Skew"}}
+	"PortraitFocus": {"Upper": {"X": 0.4259, "Y": 0.2065, "Size": 0.4375, "Angle": "Skew"}, "Lower": {"X": 0.4236, "Y": 0.3279, "Size": 0.3071, "Angle": "Level"}}
 },
 {
 	"Replacement": "182_28-0 - 69030_6-0",

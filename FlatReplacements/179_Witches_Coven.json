@@ -14,7 +14,8 @@
     "Width": 1.193,
     "Height": 1.457,
     "FlatPortrait": 6917900,
-    "Priority": 10
+    "Priority": 10,
+    "PortraitFocus": {"Upper": {"X": 0.5112, "Y": 0.369, "Size": 0.5673, "Angle": "Skew"}}
   },
   {
     "Regions": [-1],
@@ -31,7 +32,8 @@
     "Width": 2.252,
     "Height": 2.529,
     "FlatPortrait": 6917901,
-    "Priority": 10
+    "Priority": 10,
+    "PortraitFocus": {"Upper": {"X": 0.4524, "Y": 0.3048, "Size": 0.2256, "Angle": "Skew"}}
   },
   {
     "Regions": [-1],
@@ -48,7 +50,8 @@
     "Width": 1.928,
     "Height": 2.625,
     "FlatPortrait": 6917902,
-    "Priority": 10
+    "Priority": 10,
+    "PortraitFocus": {"Upper": {"X": 0.522, "Y": 0.305, "Size": 0.2912, "Angle": "Skew"}}
   },
   {
     "Regions": [-1],
@@ -83,6 +86,7 @@
     "Width": 1.359,
     "Height": 2.175,
     "FlatPortrait": 6917904,
-    "Priority": 10
+    "Priority": 10,
+    "PortraitFocus": {"Upper": {"X": 0.2443, "Y": 0.1942, "Size": 0.3, "Angle": "Skew"}}
   }
 ]
