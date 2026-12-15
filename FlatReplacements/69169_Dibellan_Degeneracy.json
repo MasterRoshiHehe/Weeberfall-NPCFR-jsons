@@ -20,7 +20,7 @@
     "Height": 1.321,
     "FlatPortrait": 6916900,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.6622, "Y": 0.3, "Size": 0.6043, "Angle": "Skew"}, "Lower": {"X": 0.5986, "Y": 0.4667, "Size": 0.5776, "Anchor": "Left"}}
+    "PortraitFocus": {"Upper": {"X": 0.6622, "Y": 0.3, "Size": 0.6043, "Angle": "Skew"}, "Lower": {"X": 0.5986, "Y": 0.4667, "Size": 0.5776, "Anchor": "Left", "Viewpoint": "Above"}}
   },
   {
     "Replacement": "184_12-0 - 69169_1-0",
@@ -43,7 +43,7 @@
     "Height": 1.069,
     "FlatPortrait": 6916901,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.4794, "Y": 0.2508, "Size": 0.5104}, "Lower": {"X": 0.4397, "Y": 0.5226, "Size": 0.5342, "Anchor": "Top"}}
+    "PortraitFocus": {"Upper": {"X": 0.4794, "Y": 0.2508, "Size": 0.5104}, "Lower": {"X": 0.4397, "Y": 0.5226, "Size": 0.5342, "Anchor": "Dynamic", "Viewpoint": "Above"}}
   },
   {
     "Replacement": "182_51-0 - 69169_2-0",
@@ -90,7 +90,7 @@
     "Height": 1.891,
     "FlatPortrait": 6916903,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.4911, "Y": 0.2399, "Size": 0.4652, "Angle": "Skew"}, "Lower": {"X": 0.5235, "Y": 0.3857, "Size": 0.2549, "Angle": "Level", "Anchor": "Top"}}
+    "PortraitFocus": {"Upper": {"X": 0.4911, "Y": 0.2399, "Size": 0.4652, "Angle": "Skew"}, "Lower": {"X": 0.5235, "Y": 0.3857, "Size": 0.2549, "Angle": "Level", "Anchor": "Dynamic"}}
   },
   {
     "Replacement": "182_58-0 - 69169_4-0",
@@ -113,7 +113,7 @@
     "Height": 1.588,
     "FlatPortrait": 6916904,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level"}, "Lower": {"X": 0.4678, "Y": 0.6581, "Size": 0.2923, "Angle": "Level", "Anchor": "Top"}}
+    "PortraitFocus": {"Upper": {"X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level"}, "Lower": {"X": 0.4678, "Y": 0.6581, "Size": 0.2923, "Angle": "Level", "Anchor": "Dynamic"}}
   },
   {
     "Replacement": "181_4-0 - 69169_4-0",
@@ -136,7 +136,7 @@
     "Height": 1.598,
     "FlatPortrait": 6916904,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level"}, "Lower": {"X": 0.4678, "Y": 0.6581, "Size": 0.2923, "Angle": "Level", "Anchor": "Top"}}
+    "PortraitFocus": {"Upper": {"X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level"}, "Lower": {"X": 0.4678, "Y": 0.6581, "Size": 0.2923, "Angle": "Level", "Anchor": "Dynamic"}}
   },
   {
     "Replacement": "184_14-0 - 69169_4-0",
@@ -160,7 +160,7 @@
     "Height": 1.601,
     "FlatPortrait": 6916904,
     "Priority": 101,
-    "PortraitFocus": {"Upper": {"X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level"}, "Lower": {"X": 0.4678, "Y": 0.6581, "Size": 0.2923, "Angle": "Level", "Anchor": "Top"}}
+    "PortraitFocus": {"Upper": {"X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level"}, "Lower": {"X": 0.4678, "Y": 0.6581, "Size": 0.2923, "Angle": "Level", "Anchor": "Dynamic"}}
   },
   {
     "Replacement": "182_50-0 - 69169_5-0",
@@ -275,7 +275,7 @@
     "Height": 1.968,
     "FlatPortrait": 6916912,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.6604, "Y": 0.4916, "Size": 0.3309, "Angle": "Level", "Anchor": "Right"}}
+    "PortraitFocus": {"Upper": {"X": 0.5661, "Y": 0.4891, "Size": 0.3309, "Angle": "Level", "Anchor": "Right", "Viewpoint": "Right"}}
   },
   {
     "Replacement": "181_4-0 - 69169_12-0",
@@ -321,7 +321,7 @@
     "Height": 2.017,
     "FlatPortrait": 6916912,
     "Priority": 101,
-    "PortraitFocus": {"Upper": {"X": 0.6604, "Y": 0.4916, "Size": 0.3309, "Angle": "Level", "Anchor": "Right"}}
+    "PortraitFocus": {"Upper": {"X": 0.5661, "Y": 0.4891, "Size": 0.3309, "Angle": "Level", "Anchor": "Right", "Viewpoint": "Right"}}
   },
   {
     "Replacement": "182_45-0 - 69169_13-0",
@@ -344,7 +344,7 @@
     "Height": 1.179,
     "FlatPortrait": 6916913,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.5011, "Y": 0.3577, "Size": 0.7016, "Angle": "Skew"}, "Lower": {"X": 0.5547, "Y": 0.8291, "Size": 0.2844, "Angle": "Skew", "Anchor": "Bottom"}}
+    "PortraitFocus": {"Upper": {"X": 0.5011, "Y": 0.3577, "Size": 0.7016, "Angle": "Skew"}, "Lower": {"X": 0.5547, "Y": 0.8291, "Size": 0.2844, "Angle": "Skew", "Anchor": "Dynamic"}}
   },
   {
     "Replacement": "182_46-0 - 69169_14-0",
@@ -460,7 +460,7 @@
     "Height": 1.965,
     "FlatPortrait": 6916928,
     "Priority": 69,
-    "PortraitFocus": {"Upper": {"X": 0.518, "Y": 0.2464, "Size": 0.5033, "Angle": "Level"}, "Lower": {"X": 0.5753, "Y": 0.3568, "Size": 0.4123, "Angle": "Skew", "Anchor": "Left"}}
+    "PortraitFocus": {"Upper": {"X": 0.518, "Y": 0.2464, "Size": 0.5033, "Angle": "Level"}, "Lower": {"X": 0.5753, "Y": 0.3568, "Size": 0.4123, "Angle": "Skew", "Anchor": "Dynamic", "Viewpoint": "Above"}}
   },
   {
     "Replacement": "184_3-0 - 69169_19-0",
@@ -530,7 +530,7 @@
     "Height": 4.425,
     "FlatPortrait": 6916921,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.5713, "Y": 0.8003, "Size": 0.173, "Angle": "Level"}, "Lower": {"X": 0.4378, "Y": 0.8871, "Size": 0.1246, "Angle": "Level", "Anchor": "Bottom"}}
+    "PortraitFocus": {"Upper": {"X": 0.5713, "Y": 0.8003, "Size": 0.173, "Angle": "Level"}, "Lower": {"X": 0.4378, "Y": 0.8871, "Size": 0.1246, "Angle": "Level", "Anchor": "Dynamic"}}
   },
   {
     "Replacement": "184_3-0 - 69169_22-0",
@@ -691,7 +691,7 @@
     "Height": 1.461,
     "FlatPortrait": 6916930,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.6228, "Y": 0.2481, "Size": 0.468, "Angle": "Skew"}, "Lower": {"X": 0.5681, "Y": 0.6452, "Size": 0.3254, "Angle": "Level", "Anchor": "Bottom"}}
+    "PortraitFocus": {"Upper": {"X": 0.6228, "Y": 0.2481, "Size": 0.468, "Angle": "Skew"}, "Lower": {"X": 0.5681, "Y": 0.6452, "Size": 0.3254, "Angle": "Level", "Anchor": "Dynamic"}}
   },
   {
     "Replacement": "184_14-0 - 69169_30-0",
@@ -715,7 +715,7 @@
     "Height": 1.52,
     "FlatPortrait": 6916930,
     "Priority": 100,
-    "PortraitFocus": {"Upper": {"X": 0.6228, "Y": 0.2481, "Size": 0.468, "Angle": "Skew"}, "Lower": {"X": 0.5681, "Y": 0.6452, "Size": 0.3254, "Angle": "Level", "Anchor": "Bottom"}}
+    "PortraitFocus": {"Upper": {"X": 0.6228, "Y": 0.2481, "Size": 0.468, "Angle": "Skew"}, "Lower": {"X": 0.5681, "Y": 0.6452, "Size": 0.3254, "Angle": "Level", "Anchor": "Dynamic"}}
   },
   {
     "Replacement": "184_11-0 - 69169_35-0",

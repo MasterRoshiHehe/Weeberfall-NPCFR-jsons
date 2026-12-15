@@ -165,7 +165,7 @@
     "Height": 2.007,
     "FlatPortrait": 6904406,
     "Priority": 100,
-    "PortraitFocus": {"Upper": {"X": 0.5863, "Y": 0.2653, "Size": 0.5776, "Angle": "Skew"}, "Lower": {"X": 0.574, "Y": 0.2825, "Size": 0.2331, "Angle": "Level"}}
+    "PortraitFocus": {"Upper": {"X": 0.5863, "Y": 0.2653, "Size": 0.5776, "Angle": "Skew"}, "Lower": {"X": 0.574, "Y": 0.2825, "Size": 0.2331, "Angle": "Level", "Viewpoint": "Below"}}
 },
 {
     "Replacement": "182_28-0 - 69044_7-0",
@@ -189,7 +189,7 @@
     "Height": 1.182,
     "FlatPortrait": 6904407,
     "Priority": 100,
-    "PortraitFocus": {"Upper": {"X": 0.5301, "Y": -0.0995, "Size": 0.6864, "Angle": "Level", "SlideIn": true}, "Lower": {"X": 0.5156, "Y": 0.6142, "Size": 0.5077, "Angle": "Skew"}}
+    "PortraitFocus": {"Upper": {"X": 0.5301, "Y": -0.0995, "Size": 0.6864, "Angle": "Level", "SlideIn": true}, "Lower": {"X": 0.5156, "Y": 0.6142, "Size": 0.5077, "Angle": "Skew", "Viewpoint": "Above"}}
 },
 {
     "Replacement": "183_3-0 - 69044_8-0",
