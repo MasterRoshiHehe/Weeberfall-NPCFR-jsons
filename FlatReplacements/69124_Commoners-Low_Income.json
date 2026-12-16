@@ -319,7 +319,10 @@
 	"Height": 2.036,
 	"FlatPortrait": 6912408,
 	"Priority": 10,
-	"PortraitFocus": {"Upper": {"X": 0.5016, "Y": 0.1927, "Size": 0.3995}, "Lower": {"X": 0.5, "Y": 0.55, "Size": 0.3}}
+	"PortraitFocus": {
+		"Upper": { "X": 0.5016, "Y": 0.1927, "Size": 0.3995 },
+		"Lower": { "X": 0.5, "Y": 0.55, "Size": 0.3 }
+	}
 },
 {
 	"Replacement": "184_29-0 - 69124_8-0",
@@ -342,7 +345,10 @@
 	"Height": 2.036,
 	"FlatPortrait": 6912408,
 	"Priority": 20,
-	"PortraitFocus": {"Upper": {"X": 0.5016, "Y": 0.1927, "Size": 0.3995}, "Lower": {"X": 0.5, "Y": 0.55, "Size": 0.3}}
+	"PortraitFocus": {
+		"Upper": { "X": 0.5016, "Y": 0.1927, "Size": 0.3995 },
+		"Lower": { "X": 0.5, "Y": 0.55, "Size": 0.3 }
+	}
 },
 {
 	"Replacement": "182_14-0 - 69124_9-0",
@@ -390,6 +396,21 @@
 	"Height": 1.855,
 	"FlatPortrait": 6912410,
 	"Priority": 20,
-	"PortraitFocus": {"Upper": {"X": 0.4911, "Y": 0.205, "Size": 0.4201, "Angle": "Skew"}, "Lower": {"X": 0.3115, "Y": 0.3089, "Size": 0.1909, "Angle": "Level", "Anchor": "Right"}}
+	"PortraitFocus": {
+		"Upper": { "X": 0.4911, "Y": 0.205, "Size": 0.4201, "Angle": "Skew" },
+		"Lower": {
+			"X": 0.3115,
+			"Y": 0.3089,
+			"Size": 0.1909,
+			"Angle": "Level",
+			"Anchor": "Right"
+		}
+	},
+	"PortraitTags": {
+		"Neutral": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Clothed" }
+		}
+	}
 }
 ]

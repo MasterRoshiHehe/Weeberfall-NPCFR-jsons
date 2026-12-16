@@ -20,7 +20,8 @@
 	"Height": 1.465,
 	"FlatPortrait": 6901000,
 	"Priority": 10,
-	"PortraitFocus": {"Upper": {"X": 0.5386, "Y": 0.2293, "Size": 0.4717, "Angle": "Level"}, "Lower": {"X": 0.5242, "Y": 0.4323, "Size": 0.1961, "Angle": "Level"}}
+	"PortraitFocus": {"Upper": {"X": 0.5386, "Y": 0.2293, "Size": 0.4717, "Angle": "Level"}, "Lower": {"X": 0.5242, "Y": 0.4323, "Size": 0.1961, "Angle": "Level"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts"], "Clothing": "Clothed"}}
 },
 {
 	"Replacement": "184_1-0 - 69010_1-0",
