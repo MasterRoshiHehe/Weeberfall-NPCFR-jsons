@@ -43,7 +43,8 @@
 	"Height": 1.95,
 	"FlatPortrait": 6902411,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.6572, "Y": 0.2089, "Size": 0.4084, "Angle": "Skew"}, "Lower": {"X": 0.651, "Y": 0.2934, "Size": 0.2349, "Angle": "Level", "Anchor": "Dynamic"}}
+	"PortraitFocus": {"Upper": {"X": 0.6572, "Y": 0.2089, "Size": 0.4084, "Angle": "Skew"}, "Lower": {"X": 0.651, "Y": 0.2934, "Size": 0.2349, "Angle": "Level", "Anchor": "Dynamic"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts"], "Clothing": "Clothed"}}
   },
   {
 	"Replacement": "184_11-0 - 69169_0-0",
@@ -66,7 +67,8 @@
 	"Height": 1.321,
 	"FlatPortrait": 6916900,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.6622, "Y": 0.3, "Size": 0.6043, "Angle": "Skew"}, "Lower": {"X": 0.5986, "Y": 0.4667, "Size": 0.5776, "Anchor": "Left", "Viewpoint": "Above"}}
+	"PortraitFocus": {"Upper": {"X": 0.6622, "Y": 0.3, "Size": 0.6043, "Angle": "Skew"}, "Lower": {"X": 0.5986, "Y": 0.4667, "Size": 0.5776, "Anchor": "Left", "Viewpoint": "Above"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts", "Crotch"], "Clothing": "Not clothed"}, "Happy": {"Show": ["Breasts", "Crotch"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "184_12-0 - 69169_1-0",
@@ -89,7 +91,8 @@
 	"Height": 1.069,
 	"FlatPortrait": 6916901,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.4794, "Y": 0.2508, "Size": 0.5104}, "Lower": {"X": 0.4397, "Y": 0.5226, "Size": 0.5342, "Anchor": "Dynamic", "Viewpoint": "Above"}}
+	"PortraitFocus": {"Upper": {"X": 0.4794, "Y": 0.2508, "Size": 0.5104}, "Lower": {"X": 0.4397, "Y": 0.5226, "Size": 0.5342, "Anchor": "Dynamic", "Viewpoint": "Above"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts", "Crotch"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "182_51-0 - 69169_2-0",
@@ -112,7 +115,8 @@
 	"Height": 1.808,
 	"FlatPortrait": 6916902,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.4986, "Y": 0.1987, "Size": 0.3848, "Angle": "Skew"}, "Lower": {"X": 0.5783, "Y": 0.4924, "Size": 0.3136, "Angle": "Level", "Anchor": "Left"}}
+	"PortraitFocus": {"Upper": {"X": 0.4986, "Y": 0.1987, "Size": 0.3848, "Angle": "Skew"}, "Lower": {"X": 0.5783, "Y": 0.4924, "Size": 0.3136, "Angle": "Level", "Anchor": "Left"}},
+	"PortraitTags": {"Neutral": {"Show": ["Butt", "Crotch"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "182_49-0 - 69169_3-0",
@@ -136,7 +140,8 @@
 	"Height": 1.891,
 	"FlatPortrait": 6916903,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.4911, "Y": 0.2399, "Size": 0.4652, "Angle": "Skew"}, "Lower": {"X": 0.5235, "Y": 0.3857, "Size": 0.2549, "Angle": "Level", "Anchor": "Dynamic"}}
+	"PortraitFocus": {"Upper": {"X": 0.4911, "Y": 0.2399, "Size": 0.4652, "Angle": "Skew"}, "Lower": {"X": 0.5235, "Y": 0.3857, "Size": 0.2549, "Angle": "Level", "Anchor": "Dynamic"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts", "Crotch"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "182_58-0 - 69169_4-0",
@@ -159,7 +164,8 @@
 	"Height": 1.588,
 	"FlatPortrait": 6916904,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level"}, "Lower": {"X": 0.4678, "Y": 0.6581, "Size": 0.2923, "Angle": "Level", "Anchor": "Dynamic"}}
+	"PortraitFocus": {"Upper": {"X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level"}, "Lower": {"X": 0.4678, "Y": 0.6581, "Size": 0.2923, "Angle": "Level", "Anchor": "Dynamic"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "182_50-0 - 69169_5-0",
@@ -182,7 +188,8 @@
 	"Height": 2.038,
 	"FlatPortrait": 6916905,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.5111, "Y": 0.1813, "Size": 0.4019, "Angle": "Skew"}, "Lower": {"X": 0.5255, "Y": 0.3666, "Size": 0.3481, "Angle": "Level", "Anchor": "Left"}}
+	"PortraitFocus": {"Upper": {"X": 0.5111, "Y": 0.1813, "Size": 0.4019, "Angle": "Skew"}, "Lower": {"X": 0.5255, "Y": 0.3666, "Size": 0.3481, "Angle": "Level", "Anchor": "Left"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts", "Crotch"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "184_31-0 - 69169_6-0",
@@ -274,7 +281,8 @@
 	"Height": 1.749,
 	"FlatPortrait": 6916909,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.5298, "Y": 0.208, "Size": 0.4612, "Angle": "Skew"}, "Lower": {"X": 0.5029, "Y": 0.2748, "Size": 0.2755, "Angle": "Level"}}
+	"PortraitFocus": {"Upper": {"X": 0.5298, "Y": 0.208, "Size": 0.4612, "Angle": "Skew"}, "Lower": {"X": 0.5029, "Y": 0.2748, "Size": 0.2755, "Angle": "Level"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "184_32-0 - 69169_10-0",
@@ -297,7 +305,8 @@
 	"Height": 1.24,
 	"FlatPortrait": 6916910,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.7293, "Y": -0.4006, "Size": 0.5596, "Angle": "Level", "SlideIn": true}, "Lower": {"X": 0.6733, "Y": 0.2879, "Size": 0.5273, "Angle": "Level"}}
+	"PortraitFocus": {"Upper": {"X": 0.7293, "Y": -0.4006, "Size": 0.5596, "Angle": "Level", "SlideIn": true}, "Lower": {"X": 0.6733, "Y": 0.2879, "Size": 0.5273, "Angle": "Level"}},
+	"PortraitTags": {"Neutral": {"Show": ["Butt", "Crotch"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "182_48-0 - 69169_12-0",
@@ -343,7 +352,8 @@
 	"Height": 1.179,
 	"FlatPortrait": 6916913,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.5011, "Y": 0.3577, "Size": 0.7016, "Angle": "Skew"}, "Lower": {"X": 0.5547, "Y": 0.8291, "Size": 0.2844, "Angle": "Skew", "Anchor": "Dynamic"}}
+	"PortraitFocus": {"Upper": {"X": 0.5011, "Y": 0.3577, "Size": 0.7016, "Angle": "Skew"}, "Lower": {"X": 0.5547, "Y": 0.8291, "Size": 0.2844, "Angle": "Skew", "Anchor": "Dynamic"}},
+	"PortraitTags": {"Neutral": {"Show": ["Crotch"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "182_46-0 - 69169_14-0",
@@ -389,7 +399,8 @@
 	"Height": 1.95,
 	"FlatPortrait": 6916915,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.665, "Y": 0.1786, "Size": 0.3847, "Angle": "Skew"}, "Lower": {"X": 0.4739, "Y": 0.5335, "Size": 0.4797, "Angle": "Skew"}}
+	"PortraitFocus": {"Upper": {"X": 0.665, "Y": 0.1786, "Size": 0.3847, "Angle": "Skew"}, "Lower": {"X": 0.4739, "Y": 0.5335, "Size": 0.4797, "Angle": "Skew"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts", "Crotch"], "Clothing": "Not clothed"}, "Happy": {"Show": ["Breasts", "Crotch"], "Clothing": "Not clothed"}, "Angry": {"Show": ["Breasts", "Crotch"], "Clothing": "Covering"}}
   },
   {
 	"Replacement": "184_31-0 - 69169_16-0",
@@ -412,7 +423,8 @@
 	"Height": 1.256,
 	"FlatPortrait": 6916916,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.4728, "Y": 0.3986, "Size": 0.5334, "Angle": "Skew"}, "Lower": {"X": 0.4584, "Y": 0.6623, "Size": 0.4952, "Angle": "Level", "Anchor": "Dynamic"}}
+	"PortraitFocus": {"Upper": {"X": 0.4728, "Y": 0.3986, "Size": 0.5334, "Angle": "Skew"}, "Lower": {"X": 0.4584, "Y": 0.6623, "Size": 0.4952, "Angle": "Level", "Anchor": "Dynamic"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts", "Crotch"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "184_12-0 - 69169_17-0",
@@ -481,7 +493,8 @@
 	"Height": 5.894,
 	"FlatPortrait": 6916920,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.4982, "Y": 0.6755, "Size": 0.1394, "Angle": "Level"}, "Lower": {"X": 0.4222, "Y": 0.7088, "Size": 0.0965, "Angle": "Level", "Anchor": "Right"}}
+	"PortraitFocus": {"Upper": {"X": 0.4982, "Y": 0.6755, "Size": 0.1394, "Angle": "Level"}, "Lower": {"X": 0.4222, "Y": 0.7088, "Size": 0.0965, "Angle": "Level", "Anchor": "Right"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "179_3-0 - 69169_21-0",
@@ -504,7 +517,8 @@
 	"Height": 4.853,
 	"FlatPortrait": 6916921,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.5713, "Y": 0.8003, "Size": 0.173, "Angle": "Level"}, "Lower": {"X": 0.4378, "Y": 0.8871, "Size": 0.1246, "Angle": "Level", "Anchor": "Dynamic"}}
+	"PortraitFocus": {"Upper": {"X": 0.5713, "Y": 0.8003, "Size": 0.173, "Angle": "Level"}, "Lower": {"X": 0.4378, "Y": 0.8871, "Size": 0.1246, "Angle": "Level", "Anchor": "Dynamic"}},
+	"PortraitTags": {"Neutral": {"Show": ["Butt"], "Clothing": "Clothed"}}
   },
   {
 	"Replacement": "179_3-0 - 69169_22-0",
@@ -642,7 +656,8 @@
 	"Height": 1.911,
 	"FlatPortrait": 6916927,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.4959, "Y": 0.2041, "Size": 0.3929, "Angle": "Skew"}, "Lower": {"X": 0.471, "Y": 0.4105, "Size": 0.3481, "Angle": "Skew"}}
+	"PortraitFocus": {"Upper": {"X": 0.4959, "Y": 0.2041, "Size": 0.3929, "Angle": "Skew"}, "Lower": {"X": 0.471, "Y": 0.4105, "Size": 0.3481, "Angle": "Skew"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts", "Crotch"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "182_45-0 - 69169_28-0",
@@ -666,7 +681,8 @@
 	"Height": 1.965,
 	"FlatPortrait": 6916928,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.518, "Y": 0.2464, "Size": 0.5033, "Angle": "Level"}, "Lower": {"X": 0.5753, "Y": 0.3568, "Size": 0.4123, "Angle": "Skew", "Anchor": "Dynamic", "Viewpoint": "Above"}}
+	"PortraitFocus": {"Upper": {"X": 0.518, "Y": 0.2464, "Size": 0.5033, "Angle": "Level"}, "Lower": {"X": 0.5753, "Y": 0.3568, "Size": 0.4123, "Angle": "Skew", "Anchor": "Dynamic", "Viewpoint": "Above"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts", "Crotch"], "Clothing": "Not clothed"}, "Happy": {"Show": ["Breasts", "Crotch"], "Clothing": "Not clothed"}, "Angry": {"Show": ["Breasts", "Crotch"], "Clothing": "Covering"}}
   },
   {
 	"Replacement": "184_11-0 - 69169_30-0",
@@ -689,7 +705,8 @@
 	"Height": 1.461,
 	"FlatPortrait": 6916930,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.6228, "Y": 0.2481, "Size": 0.468, "Angle": "Skew"}, "Lower": {"X": 0.5681, "Y": 0.6452, "Size": 0.3254, "Angle": "Level", "Anchor": "Dynamic"}}
+	"PortraitFocus": {"Upper": {"X": 0.6228, "Y": 0.2481, "Size": 0.468, "Angle": "Skew"}, "Lower": {"X": 0.5681, "Y": 0.6452, "Size": 0.3254, "Angle": "Level", "Anchor": "Dynamic"}},
+	"PortraitTags": {"Neutral": {"Show": ["Crotch"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "182_49-0 - 69169_31-0",
@@ -737,7 +754,8 @@
 	"Height": 1.124,
 	"FlatPortrait": 6916932,
 	"Priority": 69,
-	"PortraitFocus": {"Upper": {"X": 0.2695, "Y": 0.2892, "Size": 0.5802, "Angle": "Skew"}, "Lower": {"X": 0.2663, "Y": 0.686, "Size": 0.5473, "Angle": "Level", "Anchor": "Dynamic"}}
+	"PortraitFocus": {"Upper": {"X": 0.2695, "Y": 0.2892, "Size": 0.5802, "Angle": "Skew"}, "Lower": {"X": 0.2663, "Y": 0.686, "Size": 0.5473, "Angle": "Level", "Anchor": "Dynamic"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts"], "Clothing": "Not clothed"}}
   },
   {
 	"Replacement": "182_58-0 - 69169_33-0",

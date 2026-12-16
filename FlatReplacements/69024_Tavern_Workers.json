@@ -430,6 +430,7 @@
 	"UseExactDimensions": false,
 	"FlatPortrait": 6902411,
 	"Priority": 10,
-	"PortraitFocus": {"Upper": {"X": 0.6572, "Y": 0.2089, "Size": 0.4084, "Angle": "Skew"}, "Lower": {"X": 0.651, "Y": 0.2934, "Size": 0.2349, "Angle": "Level", "Anchor": "Dynamic"}}
+	"PortraitFocus": {"Upper": {"X": 0.6572, "Y": 0.2089, "Size": 0.4084, "Angle": "Skew"}, "Lower": {"X": 0.651, "Y": 0.2934, "Size": 0.2349, "Angle": "Level", "Anchor": "Dynamic"}},
+	"PortraitTags": {"Neutral": {"Show": ["Breasts"], "Clothing": "Clothed"}}
 }
 ]
