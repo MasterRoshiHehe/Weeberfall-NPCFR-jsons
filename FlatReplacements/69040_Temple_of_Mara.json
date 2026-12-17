@@ -34,6 +34,13 @@
 			"Show": ["Breasts", "Crotch"],
 			"Clothing": { "Breasts": "Exposed", "Crotch": "Not clothed" }
 		}
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.4797, "Y": 0.4028, "Size": 0.0521 },
+			"Happy": { "X": 0.4746, "Y": 0.3977, "Size": 0.0759, "Rotation": 6.7 },
+			"Angry": { "X": 0.4797, "Y": 0.4062, "Size": 0.0521, "Rotation": -178.3 }
+		}
 	}
 },
 {
@@ -77,6 +84,17 @@
 			"Show": ["Breasts"],
 			"Clothing": "Exposed"
 		}
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.5644, "Y": 0.3723, "Size": 0.0521, "Rotation": 174.6 },
+			"Happy": { "X": 0.5712, "Y": 0.3689, "Size": 0.0725, "Rotation": -4.0 },
+			"Angry": { "X": 0.5644, "Y": 0.3723, "Size": 0.0521, "Rotation": 174.6 }
+		},
+		"Lower": {
+			"Neutral": { "X": 0.6934, "Y": -0.0214, "Size": 0.12 },
+			"Happy": { "X": 0.6934, "Y": -0.0214, "Size": 0.12 }
+		}
 	}
 },
 {
@@ -113,6 +131,17 @@
 		"Happy": {
 			"Show": ["Breasts"],
 			"Clothing": "Exposed"
+		}
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.4423, "Y": 0.3859, "Size": 0.0589, "Rotation": -171.4 },
+			"Happy": { "X": 0.4389, "Y": 0.3825, "Size": 0.0589, "Rotation": 6.4 },
+			"Angry": { "X": 0.4423, "Y": 0.3859, "Size": 0.0589, "Rotation": -171.4 }
+		},
+		"Lower": {
+			"Neutral": { "X": 0.276, "Y": 0.0262, "Size": 0.12, "Rotation": 17.5 },
+			"Happy": { "X": 0.276, "Y": 0.0262, "Size": 0.12, "Rotation": 17.5 }
 		}
 	}
 },
@@ -155,6 +184,13 @@
 			"Show": ["Breasts"],
 			"Clothing": "Clothed"
 		}
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.4288, "Y": 0.3621, "Size": 0.0657, "Rotation": -12.3 },
+			"Happy": { "X": 0.4305, "Y": 0.3638, "Size": 0.0827, "Rotation": -18.1 },
+			"Angry": { "X": 0.4254, "Y": 0.3689, "Size": 0.0657, "Rotation": 168.0 }
+		}
 	}
 },
 {
@@ -191,6 +227,17 @@
 		"Happy": {
 			"Show": ["Breasts"],
 			"Clothing": "Exposed"
+		}
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.456, "Y": 0.4232, "Size": 0.0793, "Rotation": -6.0 },
+			"Happy": { "X": 0.4543, "Y": 0.4181, "Size": 0.1098, "Rotation": -12.4 },
+			"Angry": { "X": 0.4526, "Y": 0.43, "Size": 0.0793, "Rotation": -176.9 }
+		},
+		"Lower": {
+			"Neutral": { "X": 0.3337, "Y": 0.0499, "Size": 0.1539, "Rotation": -20.8 },
+			"Happy": { "X": 0.3337, "Y": 0.0499, "Size": 0.1539, "Rotation": -20.8 }
 		}
 	}
 },

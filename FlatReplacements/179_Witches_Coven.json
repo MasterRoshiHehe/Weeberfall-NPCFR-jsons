@@ -15,7 +15,14 @@
     "Height": 1.457,
     "FlatPortrait": 6917900,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.5112, "Y": 0.369, "Size": 0.5673, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.5112, "Y": 0.369, "Size": 0.5673, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.4899, "Y": 0.4742, "Size": 0.0657 }
+      }
+    }
   },
   {
     "Regions": [-1],
@@ -33,7 +40,14 @@
     "Height": 2.529,
     "FlatPortrait": 6917901,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.4524, "Y": 0.3048, "Size": 0.2256, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.4524, "Y": 0.3048, "Size": 0.2256, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.4949, "Y": 0.503, "Size": 0.0691, "Rotation": -176.2 }
+      }
+    }
   },
   {
     "Regions": [-1],
@@ -51,7 +65,14 @@
     "Height": 2.625,
     "FlatPortrait": 6917902,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.522, "Y": 0.305, "Size": 0.2912, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.522, "Y": 0.305, "Size": 0.2912, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.5034, "Y": 0.4402, "Size": 0.0589, "Rotation": 176.5 }
+      }
+    }
   },
   {
     "Regions": [-1],
@@ -69,8 +90,24 @@
     "Height": 2.535,
     "FlatPortrait": 6917903,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.5074, "Y": 0.3573, "Size": 0.3, "Angle": "Skew"}, "Lower": {"X": 0.5278, "Y": 0.4314, "Size": 0.1641, "Angle": "Level"}},
-    "PortraitTags": {"Neutral": {"Show": ["Breasts"], "Clothing": "Not clothed"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.5074, "Y": 0.3573, "Size": 0.3, "Angle": "Skew" },
+      "Lower": { "X": 0.5278, "Y": 0.4314, "Size": 0.1641, "Angle": "Level" }
+    },
+    "PortraitTags": {
+      "Neutral": {
+        "Show": ["Breasts"],
+        "Clothing": "Not clothed"
+      }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.5153, "Y": 0.4791, "Size": 0.0895 }
+      },
+      "Lower": {
+        "Neutral": { "X": 0.5407, "Y": 0.0329, "Size": 0.12 }
+      }
+    }
   },
   {
     "Regions": [-1],
@@ -88,6 +125,13 @@
     "Height": 2.175,
     "FlatPortrait": 6917904,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.2443, "Y": 0.1942, "Size": 0.3, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.2443, "Y": 0.1942, "Size": 0.3, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.7257, "Y": 0.4282, "Size": 0.0623, "Rotation": -5.3 }
+      }
+    }
   }
 ]
