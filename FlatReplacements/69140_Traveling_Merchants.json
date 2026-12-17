@@ -20,6 +20,13 @@
 	"Height": 1.817,
 	"FlatPortrait": 6914000,
 	"Priority": 10,
-	"PortraitFocus": {"Upper": {"X": 0.4979, "Y": 0.257, "Size": 0.5313, "Angle": "Skew"}}
+	"PortraitFocus": {
+		"Upper": { "X": 0.4979, "Y": 0.257, "Size": 0.5313, "Angle": "Skew" }
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.5158, "Y": 0.3147, "Size": 0.0494 }
+		}
+	}
 }
 ]

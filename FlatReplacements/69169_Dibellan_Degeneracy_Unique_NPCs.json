@@ -18,7 +18,14 @@
     "Height": 1.931,
     "FlatPortrait": 6916918,
     "Priority": 10000,
-    "PortraitFocus": {"Upper": {"X": 0.5136, "Y": 0.3294, "Size": 0.9488, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.5136, "Y": 0.3294, "Size": 0.9488, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.5029, "Y": 0.2826, "Size": 0.12 }
+      }
+    }
   },
   {
     "Replacement": "178_4-0 - 69169_29-0",
@@ -40,6 +47,13 @@
     "Height": 2.342,
     "FlatPortrait": 6916929,
     "Priority": 10000,
-    "PortraitFocus": {"Upper": {"X": 0.487, "Y": 0.2279, "Size": 0.4435}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.487, "Y": 0.2279, "Size": 0.4435 }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.4901, "Y": 0.3118, "Size": 0.0847, "Rotation": -10.5 }
+      }
+    }
   }
 ]

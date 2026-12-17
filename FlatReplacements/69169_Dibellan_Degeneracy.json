@@ -39,6 +39,29 @@
         "Show": ["Breasts", "Crotch"],
         "Clothing": { "Breasts": "Exposed", "Crotch": "Exposed" }
       }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": {
+          "X": 0.3594,
+          "Y": 0.3505,
+          "Size": 0.12,
+          "Frames": {
+            "0": { "X": 0.3711, "Y": 0.3564, "Size": 0.12, "Rotation": -28.2 }
+          }
+        },
+        "Angry": { "X": 0.3656, "Y": 0.3717, "Size": 0.0788, "Rotation": 140.9 }
+      },
+      "Lower": {
+        "Neutral": {
+          "X": 0.5,
+          "Y": 0.62,
+          "Size": 0.12,
+          "Frames": {
+            "0": { "X": 0.6172, "Y": 0.0282, "Size": 0.1434, "Rotation": 27.8 }
+          }
+        }
+      }
     }
   },
   {
@@ -77,6 +100,27 @@
         "Show": ["Breasts", "Crotch"],
         "Clothing": { "Breasts": "Exposed", "Crotch": "Exposed" }
       }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": {
+          "X": 0.4529,
+          "Y": 0.4786,
+          "Size": 0.12,
+          "Frames": {
+            "0": { "X": 0.4572, "Y": 0.4873, "Size": 0.0759, "Rotation": 14.3 }
+          }
+        },
+        "Happy": {
+          "X": 0.4529,
+          "Y": 0.4786,
+          "Size": 0.12,
+          "Frames": {
+            "0": { "X": 0.4483, "Y": 0.4872, "Size": 0.1288, "Rotation": 25.7 }
+          }
+        },
+        "Angry": { "X": 0.4542, "Y": 0.4962, "Size": 0.0759, "Rotation": -173.0 }
+      }
     }
   },
   {
@@ -114,6 +158,18 @@
       "Neutral": {
         "Show": ["Butt", "Crotch"],
         "Clothing": { "Butt": "Exposed", "Crotch": "Exposed" }
+      }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": {
+          "X": 0.5771,
+          "Y": 0.3843,
+          "Size": 0.12,
+          "Frames": {
+            "0": { "X": 0.5859, "Y": 0.3931, "Size": 0.12, "Rotation": 30.7 }
+          }
+        }
       }
     }
   },
@@ -154,6 +210,18 @@
         "Show": ["Breasts", "Crotch"],
         "Clothing": { "Breasts": "Clothed", "Crotch": "Not clothed" }
       }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": {
+          "X": 0.5943,
+          "Y": 0.3372,
+          "Size": 0.12,
+          "Frames": {
+            "0": { "X": 0.5986, "Y": 0.3373, "Size": 0.0935, "Rotation": -18.8 }
+          }
+        }
+      }
     }
   },
   {
@@ -192,6 +260,36 @@
         "Show": ["Breasts"],
         "Clothing": "Not clothed"
       }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": {
+          "X": 0.5,
+          "Y": 0.62,
+          "Size": 0.12,
+          "Frames": {
+            "1": { "X": 0.474, "Y": 0.7762, "Size": 0.0887 },
+            "2": { "X": 0.4775, "Y": 0.778, "Size": 0.0991 },
+            "3": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "4": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "5": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "6": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
+            "7": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
+            "8": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "9": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "10": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "11": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "12": { "X": 0.4784, "Y": 0.7754, "Size": 0.1043 },
+            "13": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "14": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "15": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "16": { "X": 0.481, "Y": 0.778, "Size": 0.0991 },
+            "17": { "X": 0.4776, "Y": 0.7763, "Size": 0.0991 },
+            "18": { "X": 0.4776, "Y": 0.7763, "Size": 0.0887 },
+            "19": { "X": 0.4793, "Y": 0.778, "Size": 0.0887 }
+          }
+        }
+      }
     }
   },
   {
@@ -229,6 +327,36 @@
       "Neutral": {
         "Show": ["Breasts"],
         "Clothing": "Not clothed"
+      }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": {
+          "X": 0.5,
+          "Y": 0.62,
+          "Size": 0.12,
+          "Frames": {
+            "1": { "X": 0.474, "Y": 0.7762, "Size": 0.0887 },
+            "2": { "X": 0.4775, "Y": 0.778, "Size": 0.0991 },
+            "3": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "4": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "5": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "6": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
+            "7": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
+            "8": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "9": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "10": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "11": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "12": { "X": 0.4784, "Y": 0.7754, "Size": 0.1043 },
+            "13": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "14": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "15": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "16": { "X": 0.481, "Y": 0.778, "Size": 0.0991 },
+            "17": { "X": 0.4776, "Y": 0.7763, "Size": 0.0991 },
+            "18": { "X": 0.4776, "Y": 0.7763, "Size": 0.0887 },
+            "19": { "X": 0.4793, "Y": 0.778, "Size": 0.0887 }
+          }
+        }
       }
     }
   },
@@ -269,6 +397,36 @@
         "Show": ["Breasts"],
         "Clothing": "Not clothed"
       }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": {
+          "X": 0.5,
+          "Y": 0.62,
+          "Size": 0.12,
+          "Frames": {
+            "1": { "X": 0.474, "Y": 0.7762, "Size": 0.0887 },
+            "2": { "X": 0.4775, "Y": 0.778, "Size": 0.0991 },
+            "3": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "4": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "5": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "6": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
+            "7": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
+            "8": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "9": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "10": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "11": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "12": { "X": 0.4784, "Y": 0.7754, "Size": 0.1043 },
+            "13": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "14": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "15": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "16": { "X": 0.481, "Y": 0.778, "Size": 0.0991 },
+            "17": { "X": 0.4776, "Y": 0.7763, "Size": 0.0991 },
+            "18": { "X": 0.4776, "Y": 0.7763, "Size": 0.0887 },
+            "19": { "X": 0.4793, "Y": 0.778, "Size": 0.0887 }
+          }
+        }
+      }
     }
   },
   {
@@ -307,6 +465,13 @@
         "Show": ["Breasts", "Crotch"],
         "Clothing": "Not clothed"
       }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.472, "Y": 0.365, "Size": 0.0803, "Rotation": 13.2 },
+        "Happy": { "X": 0.4771, "Y": 0.3701, "Size": 0.1176, "Rotation": 13.2 },
+        "Angry": { "X": 0.4774, "Y": 0.385, "Size": 0.0803, "Rotation": -174.1 }
+      }
     }
   },
   {
@@ -330,7 +495,14 @@
     "Height": 1.326,
     "FlatPortrait": 6916908,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.4206, "Y": 0.1734, "Size": 0.7067, "Angle": "Level"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.4206, "Y": 0.1734, "Size": 0.7067, "Angle": "Level" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.4871, "Y": 0.5984, "Size": 0.1668, "Rotation": 178.6 }
+      }
+    }
   },
   {
     "Replacement": "184_31-0 - 69169_9-0",
@@ -361,6 +533,13 @@
       "Neutral": {
         "Show": ["Breasts"],
         "Clothing": { "Breasts": "Exposed" }
+      }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Happy": { "X": 0.4879, "Y": 0.3883, "Size": 0.0851, "Rotation": 12.8 },
+        "Neutral": { "X": 0.4845, "Y": 0.3839, "Size": 0.0715, "Rotation": 14.5 },
+        "Angry": { "X": 0.4845, "Y": 0.3927, "Size": 0.0539, "Rotation": -172.0 }
       }
     }
   },
@@ -399,6 +578,11 @@
       "Neutral": {
         "Show": ["Butt", "Crotch"],
         "Clothing": { "Butt": "Exposed", "Crotch": "Exposed" }
+      }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.3539, "Y": 0.4137, "Size": 0.0619, "Rotation": -179.2 }
       }
     }
   },
@@ -454,7 +638,37 @@
     "Width": 1.099,
     "Height": 2.019,
     "FlatPortrait": 6916904,
-    "Priority": 69
+    "Priority": 69,
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": {
+          "X": 0.5,
+          "Y": 0.62,
+          "Size": 0.12,
+          "Frames": {
+            "1": { "X": 0.474, "Y": 0.7762, "Size": 0.0887 },
+            "2": { "X": 0.4775, "Y": 0.778, "Size": 0.0991 },
+            "3": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "4": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "5": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
+            "6": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
+            "7": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
+            "8": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "9": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "10": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "11": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
+            "12": { "X": 0.4784, "Y": 0.7754, "Size": 0.1043 },
+            "13": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "14": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "15": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
+            "16": { "X": 0.481, "Y": 0.778, "Size": 0.0991 },
+            "17": { "X": 0.4776, "Y": 0.7763, "Size": 0.0991 },
+            "18": { "X": 0.4776, "Y": 0.7763, "Size": 0.0887 },
+            "19": { "X": 0.4793, "Y": 0.778, "Size": 0.0887 }
+          }
+        }
+      }
+    }
   },
   {
     "Replacement": "182_57-0 - 69169_12-0",
@@ -525,6 +739,27 @@
         "Show": ["Crotch"],
         "Clothing": { "Crotch": "Exposed" }
       }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": {
+          "X": 0.5,
+          "Y": 0.62,
+          "Size": 0.12,
+          "Frames": {
+            "0": { "X": 0.5769, "Y": 0.344, "Size": 0.12, "Rotation": -15.0 },
+            "1": { "X": 0.5769, "Y": 0.353, "Size": 0.12, "Rotation": -15.0 },
+            "2": { "X": 0.5769, "Y": 0.3755, "Size": 0.12, "Rotation": -15.0 },
+            "3": { "X": 0.5769, "Y": 0.3995, "Size": 0.12, "Rotation": -15.0 },
+            "4": { "X": 0.5769, "Y": 0.422, "Size": 0.12, "Rotation": -15.0 },
+            "5": { "X": 0.5769, "Y": 0.398, "Size": 0.12, "Rotation": -15.0 },
+            "6": { "X": 0.5769, "Y": 0.3755, "Size": 0.12, "Rotation": -15.0 },
+            "7": { "X": 0.5784, "Y": 0.353, "Size": 0.12, "Rotation": -15.0 },
+            "8": { "X": 0.5784, "Y": 0.344, "Size": 0.12, "Rotation": -15.0 },
+            "9": { "X": 0.5784, "Y": 0.344, "Size": 0.12, "Rotation": -15.0 }
+          }
+        }
+      }
     }
   },
   {
@@ -548,7 +783,14 @@
     "Height": 1.279,
     "FlatPortrait": 6916914,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.6894, "Y": 0.3365, "Size": 0.5342, "Angle": "Level"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.6894, "Y": 0.3365, "Size": 0.5342, "Angle": "Level" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.6687, "Y": 0.407, "Size": 0.0906, "Rotation": 4.4 }
+      }
+    }
   },
   {
     "Replacement": "182_48-0 - 69169_15-0",
@@ -592,6 +834,13 @@
           "Crotch": "Not clothed"
         }
       }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Happy": { "X": 0.4697, "Y": 0.4187, "Size": 0.0965, "Rotation": -22.5 },
+        "Angry": { "X": 0.4742, "Y": 0.4335, "Size": 0.0731, "Rotation": 163.5 },
+        "Neutral": { "X": 0.4661, "Y": 0.4333, "Size": 0.0657, "Rotation": 179.6 }
+      }
     }
   },
   {
@@ -622,6 +871,11 @@
         "Size": 1.051,
         "Angle": "Level",
         "SlideIn": true
+      }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.5119, "Y": 0.452, "Size": 0.0895, "Rotation": 178.4 }
       }
     }
   },
@@ -654,6 +908,11 @@
       "Neutral": {
         "Show": ["Breasts", "Crotch"],
         "Clothing": "Not clothed"
+      }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.6307, "Y": 0.4011, "Size": 0.103, "Rotation": -129.4 }
       }
     }
   },
@@ -703,6 +962,18 @@
         "Show": ["Breasts", "Crotch"],
         "Clothing": { "Breasts": "Not clothed", "Crotch": "Covering" }
       }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Happy": { "X": 0.5674, "Y": 0.2481, "Size": 0.0907, "Rotation": 12.9 },
+        "Angry": { "X": 0.5637, "Y": 0.2537, "Size": 0.067, "Rotation": -170.4 },
+        "Neutral": { "X": 0.5654, "Y": 0.252, "Size": 0.0907, "Rotation": 4.2 }
+      },
+      "Lower": {
+        "Happy": { "X": 0.418, "Y": 0.0048, "Size": 0.12 },
+        "Angry": { "X": 0.4355, "Y": 0.0165, "Size": 0.12, "Rotation": -5.3 },
+        "Neutral": { "X": 0.4004, "Y": -0.0187, "Size": 0.12 }
+      }
     }
   },
   {
@@ -727,7 +998,14 @@
     "Height": 5.352,
     "FlatPortrait": 6916919,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.4389, "Y": 0.758, "Size": 0.1323, "Angle": "Level"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.4389, "Y": 0.758, "Size": 0.1323, "Angle": "Level" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.5938, "Y": 0.5301, "Size": 0.0848, "Rotation": -24.1 }
+      }
+    }
   },
   {
     "Replacement": "184_3-0 - 69169_20-0",
@@ -764,6 +1042,11 @@
       "Neutral": {
         "Show": ["Breasts"],
         "Clothing": { "Breasts": "Exposed" }
+      }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.4941, "Y": 0.3797, "Size": 0.0848, "Rotation": 16.2 }
       }
     }
   },
@@ -803,6 +1086,11 @@
         "Show": ["Butt"],
         "Clothing": { "Butt": "Exposed" }
       }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.6495, "Y": 0.5174, "Size": 0.079, "Rotation": 27.4 }
+      }
     }
   },
   {
@@ -826,7 +1114,14 @@
     "Height": 3.981,
     "FlatPortrait": 6916922,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.6373, "Y": 0.7911, "Size": 0.1632, "Angle": "Level"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.6373, "Y": 0.7911, "Size": 0.1632, "Angle": "Level" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.3711, "Y": 0.4467, "Size": 0.0614 }
+      }
+    }
   },
   {
     "Replacement": "184_3-0 - 69169_23-0",
@@ -849,7 +1144,14 @@
     "Height": 4.672,
     "FlatPortrait": 6916923,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.3851, "Y": 0.7909, "Size": 0.1451, "Angle": "Level"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.3851, "Y": 0.7909, "Size": 0.1451, "Angle": "Level" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.5997, "Y": 0.409, "Size": 0.1903, "Rotation": 19.2 }
+      }
+    }
   },
   {
     "Replacement": "184_3-0 - 69169_24-0",
@@ -872,7 +1174,16 @@
     "Height": 5.74,
     "FlatPortrait": 6916924,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.504, "Y": 0.7737, "Size": 0.1266, "Angle": "Level"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.504, "Y": 0.7737, "Size": 0.1266, "Angle": "Level" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.4355, "Y": 0.2509, "Size": 0.12, "Rotation": -31.8 },
+        "Happy": { "X": 0.433, "Y": 0.2524, "Size": 0.1404, "Rotation": -36.0 },
+        "Angry": { "X": 0.4542, "Y": 0.2519, "Size": 0.0895, "Rotation": 142.1 }
+      }
+    }
   },
   {
     "Replacement": "184_3-0 - 69169_25-0",
@@ -895,7 +1206,14 @@
     "Height": 4.758,
     "FlatPortrait": 6916925,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.5522, "Y": 0.9096, "Size": 0.1888, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.5522, "Y": 0.9096, "Size": 0.1888, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.4532, "Y": 0.6317, "Size": 0.12, "Rotation": -168.6 }
+      }
+    }
   },
   {
     "Replacement": "184_3-0 - 69169_26-0",
@@ -918,7 +1236,16 @@
     "Height": 5.501,
     "FlatPortrait": 6916926,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.4856, "Y": 0.7004, "Size": 0.1868, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.4856, "Y": 0.7004, "Size": 0.1868, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.5059, "Y": 0.4433, "Size": 0.1064, "Rotation": -3.2 },
+        "Happy": { "X": 0.5034, "Y": 0.4501, "Size": 0.12, "Rotation": -2.7 },
+        "Angry": { "X": 0.5034, "Y": 0.4628, "Size": 0.12, "Rotation": 178.9 }
+      }
+    }
   },
   {
     "Replacement": "184_3-0 - 69169_26-0",
@@ -941,7 +1268,16 @@
     "Height": 5.501,
     "FlatPortrait": 6916926,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.4856, "Y": 0.7004, "Size": 0.1868, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.4856, "Y": 0.7004, "Size": 0.1868, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.5059, "Y": 0.4433, "Size": 0.1064, "Rotation": -3.2 },
+        "Happy": { "X": 0.5034, "Y": 0.4501, "Size": 0.12, "Rotation": -2.7 },
+        "Angry": { "X": 0.5034, "Y": 0.4628, "Size": 0.12, "Rotation": 178.9 }
+      }
+    }
   },
   {
     "Replacement": "184_11-0 - 69169_30-0",
@@ -978,6 +1314,13 @@
       "Neutral": {
         "Show": ["Crotch"],
         "Clothing": "Not clothed"
+      }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.541, "Y": 0.4344, "Size": 0.12 },
+        "Happy": { "X": 0.5469, "Y": 0.4258, "Size": 0.1551, "Rotation": -5.0 },
+        "Angry": { "X": 0.5394, "Y": 0.4528, "Size": 0.1147, "Rotation": 176.6 }
       }
     }
   },
@@ -1018,6 +1361,13 @@
         "Show": ["Crotch"],
         "Clothing": "Not clothed"
       }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.541, "Y": 0.4344, "Size": 0.12 },
+        "Happy": { "X": 0.5469, "Y": 0.4258, "Size": 0.1551, "Rotation": -5.0 },
+        "Angry": { "X": 0.5394, "Y": 0.4528, "Size": 0.1147, "Rotation": 176.6 }
+      }
     }
   },
   {
@@ -1041,7 +1391,16 @@
     "Height": 1.577,
     "FlatPortrait": 6916935,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.349, "Y": 0.3269, "Size": 0.6552, "Angle": "Level"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.349, "Y": 0.3269, "Size": 0.6552, "Angle": "Level" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Angry": { "X": 0.3633, "Y": 0.288, "Size": 0.0535, "Rotation": 179.8 },
+        "Happy": { "X": 0.3676, "Y": 0.2912, "Size": 0.0496, "Rotation": -164.1 },
+        "Neutral": { "X": 0.3686, "Y": 0.2911, "Size": 0.0519, "Rotation": -178.4 }
+      }
+    }
   },
   {
     "Replacement": "182_57-0 - 69169_35-0",
@@ -1065,7 +1424,16 @@
     "Height": 1.507,
     "FlatPortrait": 6916935,
     "Priority": 100,
-    "PortraitFocus": {"Upper": {"X": 0.349, "Y": 0.3269, "Size": 0.6552, "Angle": "Level"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.349, "Y": 0.3269, "Size": 0.6552, "Angle": "Level" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Angry": { "X": 0.3633, "Y": 0.288, "Size": 0.0535, "Rotation": 179.8 },
+        "Happy": { "X": 0.3676, "Y": 0.2912, "Size": 0.0496, "Rotation": -164.1 },
+        "Neutral": { "X": 0.3686, "Y": 0.2911, "Size": 0.0519, "Rotation": -178.4 }
+      }
+    }
   },
   {
     "Replacement": "182_32-0 - 69169_36-0",
@@ -1088,7 +1456,16 @@
     "Height": 1.269,
     "FlatPortrait": 6916936,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.5908, "Y": 0.3434, "Size": 0.7013, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.5908, "Y": 0.3434, "Size": 0.7013, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Happy": { "X": 0.3472, "Y": 0.3685, "Size": 0.079, "Rotation": 10.4 },
+        "Angry": { "X": 0.333, "Y": 0.373, "Size": 0.0555, "Rotation": -172.2 },
+        "Neutral": { "X": 0.3389, "Y": 0.365, "Size": 0.079, "Rotation": 10.4 }
+      }
+    }
   },
   {
     "Replacement": "184_14-0 - 69169_36-0",
@@ -1112,7 +1489,16 @@
     "Height": 1.245,
     "FlatPortrait": 6916936,
     "Priority": 100,
-    "PortraitFocus": {"Upper": {"X": 0.5908, "Y": 0.3434, "Size": 0.7013, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.5908, "Y": 0.3434, "Size": 0.7013, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Happy": { "X": 0.3472, "Y": 0.3685, "Size": 0.079, "Rotation": 10.4 },
+        "Angry": { "X": 0.333, "Y": 0.373, "Size": 0.0555, "Rotation": -172.2 },
+        "Neutral": { "X": 0.3389, "Y": 0.365, "Size": 0.079, "Rotation": 10.4 }
+      }
+    }
   },
   {
     "Replacement": "182_57-0 - 69169_38-0",
@@ -1143,6 +1529,13 @@
         "Size": 0.4224,
         "Angle": "Level",
         "Anchor": "Right"
+      }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Happy": { "X": 0.623, "Y": 0.4384, "Size": 0.0849 },
+        "Angry": { "X": 0.6328, "Y": 0.4482, "Size": 0.0654, "Rotation": -178.1 },
+        "Neutral": { "X": 0.623, "Y": 0.4384, "Size": 0.0849 }
       }
     }
   }

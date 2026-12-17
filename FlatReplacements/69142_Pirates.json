@@ -20,7 +20,14 @@
 	"Height": 1.797,
 	"FlatPortrait": 6914200,
 	"Priority": 10,
-	"PortraitFocus": {"Upper": {"X": 0.4846, "Y": 0.2543, "Size": 0.5098, "Angle": "Skew"}}
+	"PortraitFocus": {
+		"Upper": { "X": 0.4846, "Y": 0.2543, "Size": 0.5098, "Angle": "Skew" }
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.6658, "Y": 0.3541, "Size": 0.0866, "Rotation": 158.3 }
+		}
+	}
 },
 {
 	"Replacement": "184_12-0 - 69142_1-0",
@@ -66,6 +73,11 @@
 			"Show": ["Butt"],
 			"Clothing": { "Butt": "Not clothed" }
 		}
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.5338, "Y": 0.7626, "Size": 0.0823, "Rotation": 132.0 }
+		}
 	}
 },
 {
@@ -89,6 +101,13 @@
 	"Height": 1.872,
 	"FlatPortrait": 6914202,
 	"Priority": 10,
-	"PortraitFocus": {"Upper": {"X": 0.4967, "Y": 0.226, "Size": 0.4578}}
+	"PortraitFocus": {
+		"Upper": { "X": 0.4967, "Y": 0.226, "Size": 0.4578 }
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.5542, "Y": 0.354, "Size": 0.0682, "Rotation": 177.6 }
+		}
+	}
 }
 ]

@@ -523,6 +523,18 @@
 			"Show": ["Breasts"],
 			"Clothing": "Clothed"
 		}
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": {
+				"X": 0.4956,
+				"Y": 0.3437,
+				"Size": 0.12,
+				"Frames": {
+					"0": { "X": 0.4978, "Y": 0.2797, "Size": 0.0803, "Rotation": 13.6 }
+				}
+			}
+		}
 	}
 }
 ]
