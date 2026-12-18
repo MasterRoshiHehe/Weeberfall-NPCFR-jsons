@@ -364,7 +364,8 @@
 			"Show": ["Breasts", "Crotch"],
 			"Clothing": { "Breasts": "Covering", "Crotch": "Exposed" }
 		}
-	}
+	},
+	"NpcTags": ["Ohmes"]
 },
 {
 	"Replacement": "182_32-0 - 69014_8-0",

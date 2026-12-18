@@ -27,6 +27,7 @@
 		"Upper": {
 			"Neutral": { "X": 0.5146, "Y": 0.4245, "Size": 0.0907 }
 		}
-	}
+	},
+	"NpcTags": ["Ohmes"]
 }
 ]

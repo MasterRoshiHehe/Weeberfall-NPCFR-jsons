@@ -121,6 +121,7 @@
 		"Upper": {
 			"Neutral": { "X": 0.5542, "Y": 0.354, "Size": 0.0682, "Rotation": 177.6 }
 		}
-	}
+	},
+	"NpcTags": ["Ohmes"]
 }
 ]

@@ -877,7 +877,8 @@
       "Upper": {
         "Neutral": { "X": 0.5119, "Y": 0.452, "Size": 0.0895, "Rotation": 178.4 }
       }
-    }
+    },
+    "NpcTags": ["Ohmes"]
   },
   {
     "Replacement": "184_32-0 - 69169_27-0",
@@ -896,8 +897,8 @@
     "ReplaceTextureRecord": 27,
     "FlatTextureName": "-1",
     "UseExactDimensions": false,
-    "Width": 0.741,
-    "Height": 1.911,
+    "Width": 0.782,
+    "Height": 2.018,
     "FlatPortrait": 6916927,
     "Priority": 10,
     "PortraitFocus": {
@@ -1251,6 +1252,9 @@
         "Neutral": { "X": 0.5059, "Y": 0.4433, "Size": 0.1064, "Rotation": -3.2 },
         "Happy": { "X": 0.5034, "Y": 0.4501, "Size": 0.12, "Rotation": -2.7 },
         "Angry": { "X": 0.5034, "Y": 0.4628, "Size": 0.12, "Rotation": 178.9 }
+      },
+      "Lower": {
+        "Neutral": { "X": 0.5264, "Y": -0.0244, "Size": 0.1376 }
       }
     },
     "PortraitTags": {
@@ -1296,6 +1300,9 @@
         "Neutral": { "X": 0.5059, "Y": 0.4433, "Size": 0.1064, "Rotation": -3.2 },
         "Happy": { "X": 0.5034, "Y": 0.4501, "Size": 0.12, "Rotation": -2.7 },
         "Angry": { "X": 0.5034, "Y": 0.4628, "Size": 0.12, "Rotation": 178.9 }
+      },
+      "Lower": {
+        "Neutral": { "X": 0.5264, "Y": -0.0244, "Size": 0.1376 }
       }
     },
     "PortraitTags": {
@@ -1544,8 +1551,8 @@
     "ReplaceTextureRecord": 38,
     "FlatTextureName": "-1",
     "UseExactDimensions": false,
-    "Width": 1.041,
-    "Height": 1.607,
+    "Width": 1.224,
+    "Height": 1.889,
     "FlatPortrait": 6916938,
     "Priority": 100,
     "PortraitFocus": {
@@ -1555,6 +1562,13 @@
         "Size": 0.4224,
         "Angle": "Level",
         "Anchor": "Right"
+      },
+      "Lower": {
+        "X": 0.765,
+        "Y": 0.4768,
+        "Size": 0.3107,
+        "Anchor": "Left",
+        "Viewpoint": "Below"
       }
     },
     "MouthOverlay": {
@@ -1562,6 +1576,16 @@
         "Happy": { "X": 0.623, "Y": 0.4384, "Size": 0.0849 },
         "Angry": { "X": 0.6328, "Y": 0.4482, "Size": 0.0654, "Rotation": -178.1 },
         "Neutral": { "X": 0.623, "Y": 0.4384, "Size": 0.0849 }
+      }
+    },
+    "PortraitTags": {
+      "Happy": {
+        "Show": ["Butt", "Crotch"],
+        "Clothing": { "Butt": "Exposed", "Crotch": "Exposed" }
+      },
+      "Neutral": {
+        "Show": ["Butt"],
+        "Clothing": { "Butt": "Not clothed" }
       }
     }
   }
