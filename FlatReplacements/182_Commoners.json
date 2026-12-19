@@ -26,6 +26,8 @@
     "BuildingType": -1,
     "QualityMin": 1,
     "QualityMax": 20,
+    "NameBank": 1,
+    "Gender": 0,
     "TextureArchive": 182,
     "TextureRecord": 1,
     "ReplaceTextureArchive": 182,
@@ -36,7 +38,14 @@
     "Height": 2.178,
     "FlatPortrait": 6918201,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.5283, "Y": 0.1867, "Size": 0.5009, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.5283, "Y": 0.1867, "Size": 0.5009, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.4885, "Y": 0.3766, "Size": 0.0805 }
+      }
+    }
   },
   {
     "Regions": [-1],
@@ -408,6 +417,7 @@
     "BuildingType": -1,
     "QualityMin": 1,
     "QualityMax": 20,
+    "Gender": 0,
     "TextureArchive": 182,
     "TextureRecord": 20,
     "ReplaceTextureArchive": 182,
@@ -418,7 +428,14 @@
     "Height": 1.925,
     "FlatPortrait": 6918220,
     "Priority": 10,
-    "PortraitFocus": {"Upper": {"X": 0.5023, "Y": 0.1623, "Size": 0.4045, "Angle": "Skew"}}
+    "PortraitFocus": {
+      "Upper": { "X": 0.5023, "Y": 0.1623, "Size": 0.4045, "Angle": "Skew" }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.4704, "Y": 0.4062, "Size": 0.12, "Rotation": 179.7 }
+      }
+    }
   },
   {
     "Regions": [-1],
