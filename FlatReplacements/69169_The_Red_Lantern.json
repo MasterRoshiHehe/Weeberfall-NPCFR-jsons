@@ -517,7 +517,7 @@
 			"Neutral": { "X": 0.4871, "Y": 0.5984, "Size": 0.1668, "Rotation": 178.6 }
 		}
 	},
-	"NpcTags": ["Adult"]
+	"NpcTags": ["Adult", "Vampire"]
   },
   {
 	"Replacement": "184_31-0 - 69169_9-0",

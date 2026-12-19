@@ -1223,6 +1223,11 @@
     "Priority": 10,
     "PortraitFocus": {
       "Upper": { "X": 0.5308, "Y": 0.1392, "Size": 0.3516 }
+    },
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.5617, "Y": 0.4367, "Size": 0.069, "Rotation": 179.1 }
+      }
     }
   },
   {
@@ -1243,6 +1248,12 @@
     "Priority": 10,
     "PortraitFocus": {
       "Upper": { "X": 0.5191, "Y": 0.1828, "Size": 0.3927 }
+    },
+    "NpcTags": ["Mature"],
+    "MouthOverlay": {
+      "Upper": {
+        "Neutral": { "X": 0.5107, "Y": 0.5682, "Size": 0.092, "Rotation": -177.4 }
+      }
     }
   }
 ]

@@ -15,7 +15,12 @@
   "Height": 2.25,
   "FlatPortrait": 6933400,
   "Priority": 10,
-  "NpcTags": ["Adult"]
+  "NpcTags": ["Adult"],
+  "MouthOverlay": {
+    "Upper": {
+      "Neutral": { "X": 0.533, "Y": 0.3611, "Size": 0.0891, "Rotation": -178.5 }
+    }
+  }
 },
 {
   "Regions": [-1],
