@@ -5,6 +5,7 @@
     "BuildingType": -1,
     "QualityMin": 1,
     "QualityMax": 20,
+    "Gender": 1,
     "TextureArchive": 179,
     "TextureRecord": 0,
     "ReplaceTextureArchive": 179,
@@ -22,7 +23,8 @@
       "Upper": {
         "Neutral": { "X": 0.4899, "Y": 0.4742, "Size": 0.0657 }
       }
-    }
+    },
+    "NpcTags": ["Adult"]
   },
   {
     "Regions": [-1],
@@ -30,6 +32,7 @@
     "BuildingType": -1,
     "QualityMin": 1,
     "QualityMax": 20,
+    "Gender": 1,
     "TextureArchive": 179,
     "TextureRecord": 1,
     "ReplaceTextureArchive": 179,
@@ -47,7 +50,8 @@
       "Upper": {
         "Neutral": { "X": 0.4949, "Y": 0.503, "Size": 0.0691, "Rotation": -176.2 }
       }
-    }
+    },
+    "NpcTags": ["Young"]
   },
   {
     "Regions": [-1],
@@ -55,6 +59,7 @@
     "BuildingType": -1,
     "QualityMin": 1,
     "QualityMax": 20,
+    "Gender": 1,
     "TextureArchive": 179,
     "TextureRecord": 2,
     "ReplaceTextureArchive": 179,
@@ -72,7 +77,8 @@
       "Upper": {
         "Neutral": { "X": 0.5034, "Y": 0.4402, "Size": 0.0589, "Rotation": 176.5 }
       }
-    }
+    },
+    "NpcTags": ["Mature"]
   },
   {
     "Regions": [-1],
@@ -80,6 +86,7 @@
     "BuildingType": -1,
     "QualityMin": 1,
     "QualityMax": 20,
+    "Gender": 1,
     "TextureArchive": 179,
     "TextureRecord": 3,
     "ReplaceTextureArchive": 179,
@@ -107,7 +114,8 @@
       "Lower": {
         "Neutral": { "X": 0.5407, "Y": 0.0329, "Size": 0.12 }
       }
-    }
+    },
+    "NpcTags": ["Adult"]
   },
   {
     "Regions": [-1],
@@ -115,6 +123,8 @@
     "BuildingType": -1,
     "QualityMin": 1,
     "QualityMax": 20,
+    "NameBank": 4,
+    "Gender": 1,
     "TextureArchive": 179,
     "TextureRecord": 4,
     "ReplaceTextureArchive": 179,
@@ -132,6 +142,7 @@
       "Upper": {
         "Neutral": { "X": 0.7257, "Y": 0.4282, "Size": 0.0623, "Rotation": -5.3 }
       }
-    }
+    },
+    "NpcTags": ["Adult"]
   }
 ]

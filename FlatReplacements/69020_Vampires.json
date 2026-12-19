@@ -24,6 +24,6 @@
     "PortraitFocus": {
         "Upper": { "X": 0.5127, "Y": 0.221, "Size": 0.4573, "Angle": "Skew" }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult", "Vampire"]
 }
 ]
