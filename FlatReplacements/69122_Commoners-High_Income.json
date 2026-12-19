@@ -27,7 +27,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5187, "Y": 0.306, "Size": 0.0623, "Rotation": 179.2 }
 		}
-	}
+	},
+	"NpcTags": ["Young"]
 },
 {
 	"Replacement": "184_23-0 - 69122_0-0",
@@ -57,7 +58,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5187, "Y": 0.306, "Size": 0.0623, "Rotation": 179.2 }
 		}
-	}
+	},
+	"NpcTags": ["Young"]
 },
 {
 	"Replacement": "184_28-0 - 69122_1-0",
@@ -87,7 +89,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5712, "Y": 0.3112, "Size": 0.0657, "Rotation": -172.6 }
 		}
-	}
+	},
+	"NpcTags": ["Young"]
 },
 {
 	"Replacement": "184_28-0 - 69122_1-0",
@@ -117,7 +120,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5712, "Y": 0.3112, "Size": 0.0657, "Rotation": -172.6 }
 		}
-	}
+	},
+	"NpcTags": ["Young"]
 },
 {
 	"Replacement": "182_11-0 - 69122_2-0",
@@ -147,7 +151,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5034, "Y": 0.4604, "Size": 0.0725, "Rotation": -4.5 }
 		}
-	}
+	},
+	"NpcTags": ["Young"]
 },
 {
 	"Replacement": "182_10-0 - 69122_3-0",
@@ -177,7 +182,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.4933, "Y": 0.4267, "Size": 0.0657 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 },
 {
 	"Replacement": "184_29-0 - 69122_4-0",
@@ -207,7 +213,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5, "Y": 0.3553, "Size": 0.0929, "Rotation": 176.3 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 },
 {
 	"Replacement": "184_29-0 - 69122_4-0",
@@ -237,7 +244,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5, "Y": 0.3553, "Size": 0.0929, "Rotation": 176.3 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 },
 {
 	"Replacement": "182_10-0 - 69122_5-0",
@@ -267,7 +275,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5322, "Y": 0.3569, "Size": 0.0895, "Rotation": 179.3 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 },
 {
 	"Replacement": "182_10-0 - 69122_5-0",
@@ -297,7 +306,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5322, "Y": 0.3569, "Size": 0.0895, "Rotation": 179.3 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 },
 {
 	"Replacement": "181_1-0 - 69122_6-0",
@@ -327,7 +337,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.3931, "Y": 0.3706, "Size": 0.0759, "Rotation": 173.8 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 },
 {
 	"Replacement": "181_1-0 - 69122_6-0",
@@ -357,6 +368,7 @@
 		"Upper": {
 			"Neutral": { "X": 0.3931, "Y": 0.3706, "Size": 0.0759, "Rotation": 173.8 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 }
 ]

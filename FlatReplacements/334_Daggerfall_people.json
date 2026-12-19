@@ -14,7 +14,8 @@
   "Width": 1.223,
   "Height": 2.25,
   "FlatPortrait": 6933400,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Adult"]
 },
 {
   "Regions": [-1],
@@ -31,7 +32,8 @@
   "Width": 1.505,
   "Height": 2.25,
   "FlatPortrait": 6933401,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Elderly"]
 },
 {
   "Regions": [-1],
@@ -48,7 +50,8 @@
   "Width": 0.782,
   "Height": 1.702,
   "FlatPortrait": 6933402,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Child"]
 },
 {
   "Regions": [-1],
@@ -65,7 +68,8 @@
   "Width": 1.659,
   "Height": 2.05,
   "FlatPortrait": 6933403,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Young"]
 },
 {
   "Regions": [-1],
@@ -82,7 +86,8 @@
   "Width": 0.929,
   "Height": 2.05,
   "FlatPortrait": 6933404,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Adult"]
 },
 {
   "Regions": [-1],
@@ -99,7 +104,8 @@
   "Width": 1.38,
   "Height": 2.175,
   "FlatPortrait": 6933405,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Adult"]
 },
 {
   "Regions": [-1],
@@ -116,7 +122,8 @@
   "Width": 1.073,
   "Height": 1.65,
   "FlatPortrait": 6933406,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Child"]
 },
 {
   "Regions": [-1],
@@ -133,7 +140,8 @@
   "Width": 1.383,
   "Height": 1.25,
   "FlatPortrait": 6933407,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Elderly"]
 },
 {
   "Regions": [-1],
@@ -150,7 +158,8 @@
   "Width": 0.94,
   "Height": 2.062,
   "FlatPortrait": 6933408,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Adult"]
 },
 {
   "Regions": [-1],
@@ -167,7 +176,8 @@
   "Width": 0.746,
   "Height": 1.833,
   "FlatPortrait": 6933409,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Child"]
 },
 {
   "Regions": [-1],
@@ -184,7 +194,8 @@
   "Width": 0.953,
   "Height": 2.088,
   "FlatPortrait": 6933410,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Young"]
 },
 {
   "Regions": [-1],
@@ -201,7 +212,8 @@
   "Width": 1.27,
   "Height": 1.958,
   "FlatPortrait": 6933411,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Young"]
 },
 {
   "Regions": [-1],
@@ -218,7 +230,8 @@
   "Width": 1.147,
   "Height": 1.575,
   "FlatPortrait": 6933412,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Child"]
 },
 {
   "Regions": [-1],
@@ -235,7 +248,8 @@
   "Width": 1.108,
   "Height": 2.05,
   "FlatPortrait": 6933413,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Elderly"]
 },
 {
   "Regions": [-1],
@@ -252,7 +266,8 @@
   "Width": 1.469,
   "Height": 2.053,
   "FlatPortrait": 6933414,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Mature"]
 },
 {
   "Regions": [-1],
@@ -269,7 +284,8 @@
   "Width": 0.869,
   "Height": 2.0,
   "FlatPortrait": 6933415,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Young"]
 },
 {
   "Regions": [-1],
@@ -286,7 +302,8 @@
   "Width": 0.838,
   "Height": 2.0,
   "FlatPortrait": 6933416,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Adult"]
 },
 {
   "Regions": [-1],
@@ -303,7 +320,8 @@
   "Width": 1.175,
   "Height": 2.225,
   "FlatPortrait": 6933417,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Mature"]
 },
 {
   "Regions": [-1],
@@ -320,7 +338,8 @@
   "Width": 1.238,
   "Height": 2.2,
   "FlatPortrait": 6933418,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Mature"]
 },
 {
   "Regions": [-1],
@@ -337,7 +356,8 @@
   "Width": 1.24,
   "Height": 2.06,
   "FlatPortrait": 6933419,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Adult"]
 },
 {
   "Regions": [-1],
@@ -354,7 +374,8 @@
   "Width": 2.0,
   "Height": 1.975,
   "FlatPortrait": 6933420,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Mature"]
 },
 {
   "Regions": [-1],
@@ -371,6 +392,7 @@
   "Width": 1.107,
   "Height": 2.093,
   "FlatPortrait": 6933421,
-  "Priority": 10
+  "Priority": 10,
+  "NpcTags": ["Mature"]
 }
 ]

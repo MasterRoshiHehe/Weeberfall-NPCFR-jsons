@@ -40,7 +40,8 @@
 			"Show": ["Breasts"],
 			"Clothing": { "Breasts": "Clothed" }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "184_12-0 - 69142_1-0",
@@ -91,7 +92,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5338, "Y": 0.7626, "Size": 0.0823, "Rotation": 132.0 }
 		}
-	}
+	},
+	"NpcTags": ["Young"]
 },
 {
 	"Replacement": "184_18-0 - 69142_2-0",
@@ -122,6 +124,6 @@
 			"Neutral": { "X": 0.5542, "Y": 0.354, "Size": 0.0682, "Rotation": 177.6 }
 		}
 	},
-	"NpcTags": ["Ohmes"]
+	"NpcTags": ["Ohmes", "Mature"]
 }
 ]

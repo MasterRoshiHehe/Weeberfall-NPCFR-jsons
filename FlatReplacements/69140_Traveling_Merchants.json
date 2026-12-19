@@ -27,6 +27,7 @@
 		"Upper": {
 			"Neutral": { "X": 0.5158, "Y": 0.3147, "Size": 0.0494 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 }
 ]

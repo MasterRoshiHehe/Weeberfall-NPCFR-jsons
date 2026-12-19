@@ -27,7 +27,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5611, "Y": 0.2976, "Size": 0.12, "Rotation": -180.0 }
 		}
-	}
+	},
+	"NpcTags": ["Elderly"]
 },
 {
 	"Replacement": "184_4-0 - 69104_0-0",
@@ -57,6 +58,7 @@
 		"Upper": {
 			"Neutral": { "X": 0.5611, "Y": 0.2976, "Size": 0.12, "Rotation": -180.0 }
 		}
-	}
+	},
+	"NpcTags": ["Elderly"]
 }
 ]

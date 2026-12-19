@@ -27,7 +27,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.4049, "Y": 0.3995, "Size": 0.0793 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "182_59-0 - 69092_1-0",
@@ -50,7 +51,10 @@
 	"Height": 2.022,
 	"FlatPortrait": 6909201,
 	"Priority": 10,
-	"PortraitFocus": {"Upper": {"X": 0.5564, "Y": 0.2411, "Size": 0.4681, "Angle": "Skew"}}
+	"PortraitFocus": {
+		"Upper": { "X": 0.5564, "Y": 0.2411, "Size": 0.4681, "Angle": "Skew" }
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "182_59-0 - 69092_1-0",
@@ -73,6 +77,9 @@
 	"Height": 2.022,
 	"FlatPortrait": 6909201,
 	"Priority": 20,
-	"PortraitFocus": {"Upper": {"X": 0.5564, "Y": 0.2411, "Size": 0.4681, "Angle": "Skew"}}
+	"PortraitFocus": {
+		"Upper": { "X": 0.5564, "Y": 0.2411, "Size": 0.4681, "Angle": "Skew" }
+	},
+	"NpcTags": ["Adult"]
 }
 ]

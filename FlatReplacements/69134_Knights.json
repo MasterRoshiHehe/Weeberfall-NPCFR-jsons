@@ -16,13 +16,16 @@
 	"ReplaceTextureRecord": 0,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.049,
+	"Height": 1.967,
 	"FlatPortrait": 6913400,
 	"Priority": 10,
 	"MouthOverlay": {
 		"Upper": {
 			"Neutral": { "X": 0.4988, "Y": 0.4611, "Size": 0.0894, "Rotation": -179.6 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "184_32-0 - 69134_1-0",
@@ -41,13 +44,16 @@
 	"ReplaceTextureRecord": 1,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.719,
+	"Height": 2.237,
 	"FlatPortrait": 6913401,
 	"Priority": 10,
 	"MouthOverlay": {
 		"Upper": {
 			"Neutral": { "X": 0.4647, "Y": 0.3704, "Size": 0.1012, "Rotation": 173.0 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "184_32-0 - 69134_1-0",
@@ -66,13 +72,16 @@
 	"ReplaceTextureRecord": 1,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 0.719,
+	"Height": 2.237,
 	"FlatPortrait": 6913401,
 	"Priority": 20,
 	"MouthOverlay": {
 		"Upper": {
 			"Neutral": { "X": 0.4647, "Y": 0.3704, "Size": 0.1012, "Rotation": 173.0 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "184_10-0 - 69134_2-0",
@@ -91,13 +100,16 @@
 	"ReplaceTextureRecord": 2,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.098,
+	"Height": 2.058,
 	"FlatPortrait": 6913402,
 	"Priority": 10,
 	"MouthOverlay": {
 		"Upper": {
 			"Neutral": { "X": 0.4304, "Y": 0.355, "Size": 0.0941, "Rotation": 173.5 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "184_10-0 - 69134_2-0",
@@ -116,13 +128,16 @@
 	"ReplaceTextureRecord": 2,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.098,
+	"Height": 2.058,
 	"FlatPortrait": 6913402,
 	"Priority": 20,
 	"MouthOverlay": {
 		"Upper": {
 			"Neutral": { "X": 0.4304, "Y": 0.355, "Size": 0.0941, "Rotation": 173.5 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "184_18-0 - 69134_3-0",
@@ -141,13 +156,16 @@
 	"ReplaceTextureRecord": 3,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.201,
+	"Height": 2.179,
 	"FlatPortrait": 6913403,
 	"Priority": 10,
 	"MouthOverlay": {
 		"Upper": {
 			"Neutral": { "X": 0.4674, "Y": 0.4235, "Size": 0.0889, "Rotation": 179.8 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 },
 {
 	"Replacement": "184_18-0 - 69134_3-0",
@@ -166,13 +184,16 @@
 	"ReplaceTextureRecord": 3,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.201,
+	"Height": 2.179,
 	"FlatPortrait": 6913403,
 	"Priority": 20,
 	"MouthOverlay": {
 		"Upper": {
 			"Neutral": { "X": 0.4674, "Y": 0.4235, "Size": 0.0889, "Rotation": 179.8 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 },
 {
 	"Replacement": "183_2-0 - 69134_4-0",
@@ -202,7 +223,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.763, "Y": 0.5804, "Size": 0.0634, "Rotation": 179.7 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "184_8-0 - 69134_5-0",
@@ -221,13 +243,16 @@
 	"ReplaceTextureRecord": 5,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.087,
+	"Height": 2.229,
 	"FlatPortrait": 6913405,
 	"Priority": 10,
 	"MouthOverlay": {
 		"Upper": {
 			"Neutral": { "X": 0.5296, "Y": 0.4631, "Size": 0.0719 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "184_8-0 - 69134_5-0",
@@ -246,13 +271,16 @@
 	"ReplaceTextureRecord": 5,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
+	"Width": 1.087,
+	"Height": 2.229,
 	"FlatPortrait": 6913405,
 	"Priority": 20,
 	"MouthOverlay": {
 		"Upper": {
 			"Neutral": { "X": 0.5296, "Y": 0.4631, "Size": 0.0719 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "184_32-0 - 69134_6-0",
@@ -289,7 +317,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.4406, "Y": 0.3146, "Size": 0.0465, "Rotation": -178.9 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "346_7-0 - 69134_7-0",
@@ -319,6 +348,7 @@
 		"Upper": {
 			"Neutral": { "X": 0.5919, "Y": 0.3556, "Size": 0.0832 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 }
 ]

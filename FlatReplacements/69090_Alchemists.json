@@ -27,7 +27,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.5425, "Y": 0.4418, "Size": 0.0623 }
 		}
-	}
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "182_23-0 - 69090_1-0",
@@ -46,8 +47,8 @@
 	"ReplaceTextureRecord": 1,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
-	"Width": 0.804,
-	"Height": 1.842,
+	"Width": 0.871,
+	"Height": 1.995,
 	"FlatPortrait": 6909001,
 	"Priority": 10,
 	"PortraitFocus": {
@@ -57,6 +58,7 @@
 		"Upper": {
 			"Neutral": { "X": 0.4762, "Y": 0.3791, "Size": 0.0793 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 }
 ]

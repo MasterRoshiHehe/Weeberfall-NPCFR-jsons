@@ -28,6 +28,7 @@
 		"Upper": {
 			"Neutral": { "X": 0.444, "Y": 0.2348, "Size": 0.1438, "Rotation": -179.9 }
 		}
-	}
+	},
+	"NpcTags": ["Young"]
 }
 ]

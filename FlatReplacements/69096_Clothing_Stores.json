@@ -28,7 +28,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.4813, "Y": 0.4011, "Size": 0.0759 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 },
 {
 	"Replacement": "182_15-0 - 69096_0-0",
@@ -59,6 +60,7 @@
 		"Upper": {
 			"Neutral": { "X": 0.4813, "Y": 0.4011, "Size": 0.0759 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 }
 ]

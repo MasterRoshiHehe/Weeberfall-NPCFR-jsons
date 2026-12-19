@@ -19,7 +19,10 @@
 	"Height": 2.008,
 	"FlatPortrait": 6901600,
 	"Priority": 10,
-	"PortraitFocus": {"Upper": {"X": 0.5033, "Y": 0.2553, "Size": 0.4706, "Angle": "Skew"}}
+	"PortraitFocus": {
+		"Upper": { "X": 0.5033, "Y": 0.2553, "Size": 0.4706, "Angle": "Skew" }
+	},
+	"NpcTags": ["Adult"]
 },
 {
 	"Replacement": "179_0-0 - 69016_1-0",

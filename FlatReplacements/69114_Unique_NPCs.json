@@ -25,7 +25,8 @@
 		"Upper": {
 			"Neutral": { "X": 0.4864, "Y": 0.4164, "Size": 0.0589, "Rotation": 179.3 }
 		}
-	}
+	},
+	"NpcTags": ["Mature"]
 },
 {
 	"Replacement": "334_21-0 - 69114_1-0",
@@ -53,6 +54,7 @@
 		"Upper": {
 			"Neutral": { "X": 0.5865, "Y": 0.3876, "Size": 0.0419, "Rotation": 175.5 }
 		}
-	}
+	},
+	"NpcTags": ["Young"]
 }
 ]
