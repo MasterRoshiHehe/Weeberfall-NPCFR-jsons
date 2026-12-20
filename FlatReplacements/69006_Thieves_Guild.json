@@ -30,13 +30,13 @@
 			"Anchor": "Left"
 		}
 	},
+	"NpcTags": ["Young"],
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Breasts"],
-			"Clothing": "Clothed"
+			"Clothing": { "Breasts": "Skimpy" }
 		}
-	},
-	"NpcTags": ["Young"]
+	}
 },
 {
 	"Replacement": "182_6-0 - 69006_1-0",

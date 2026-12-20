@@ -310,7 +310,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Breasts", "Crotch"],
-			"Clothing": { "Breasts": "Clothed", "Crotch": "Clothed" }
+			"Clothing": { "Breasts": "Skimpy", "Crotch": "Clothed" }
 		}
 	},
 	"MouthOverlay": {

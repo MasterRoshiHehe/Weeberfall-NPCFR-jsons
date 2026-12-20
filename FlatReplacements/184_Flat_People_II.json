@@ -191,7 +191,7 @@
   "PortraitTags": {
     "Neutral": {
       "Show": ["Breasts"],
-      "Clothing": "Clothed"
+      "Clothing": { "Breasts": "Skimpy" }
     }
   },
   "NpcTags": ["Young"]
@@ -587,7 +587,7 @@
   "PortraitTags": {
     "Neutral": {
       "Show": ["Breasts"],
-      "Clothing": "Clothed"
+      "Clothing": { "Breasts": "Skimpy" }
     }
   },
   "NpcTags": ["Adult"]
@@ -615,7 +615,7 @@
   "PortraitTags": {
     "Neutral": {
       "Show": ["Breasts"],
-      "Clothing": "Clothed"
+      "Clothing": { "Breasts": "Skimpy" }
     }
   },
   "NpcTags": ["Adult"]
@@ -758,7 +758,7 @@
   "PortraitTags": {
     "Neutral": {
       "Show": ["Breasts"],
-      "Clothing": "Clothed"
+      "Clothing": { "Breasts": "Skimpy" }
     }
   },
   "NpcTags": ["Adult"]

@@ -53,7 +53,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Butt"],
-			"Clothing": "Clothed"
+			"Clothing": { "Butt": "Skimpy" }
 		}
 	},
 	"MouthOverlay": {

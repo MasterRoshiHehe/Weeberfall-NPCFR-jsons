@@ -155,7 +155,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Breasts"],
-			"Clothing": "Clothed"
+			"Clothing": { "Breasts": "Skimpy" }
 		}
 	},
 	"NpcTags": ["Adult"]
@@ -402,7 +402,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Breasts"],
-			"Clothing": "Clothed"
+			"Clothing": { "Breasts": "Skimpy" }
 		},
 		"Happy": {
 			"Show": ["Breasts"],
@@ -410,7 +410,7 @@
 		},
 		"Angry": {
 			"Show": ["Breasts"],
-			"Clothing": "Clothed"
+			"Clothing": { "Breasts": "Skimpy" }
 		}
 	},
 	"MouthOverlay": {
@@ -454,7 +454,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Breasts"],
-			"Clothing": "Clothed"
+			"Clothing": { "Breasts": "Skimpy" }
 		},
 		"Happy": {
 			"Show": ["Breasts"],
@@ -462,7 +462,7 @@
 		},
 		"Angry": {
 			"Show": ["Breasts"],
-			"Clothing": "Clothed"
+			"Clothing": { "Breasts": "Skimpy" }
 		}
 	},
 	"MouthOverlay": {
@@ -506,7 +506,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Breasts"],
-			"Clothing": "Clothed"
+			"Clothing": { "Breasts": "Skimpy" }
 		},
 		"Happy": {
 			"Show": ["Breasts"],
@@ -514,7 +514,7 @@
 		},
 		"Angry": {
 			"Show": ["Breasts"],
-			"Clothing": "Clothed"
+			"Clothing": { "Breasts": "Skimpy" }
 		}
 	},
 	"MouthOverlay": {
@@ -582,7 +582,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Breasts"],
-			"Clothing": "Clothed"
+			"Clothing": { "Breasts": "Skimpy" }
 		}
 	},
 	"MouthOverlay": {

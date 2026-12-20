@@ -27,7 +27,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Breasts"],
-			"Clothing": "Clothed"
+			"Clothing": { "Breasts": "Clothed" }
 		}
 	},
 	"NpcTags": ["Adult"]

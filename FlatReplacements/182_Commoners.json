@@ -1219,7 +1219,7 @@
     "PortraitTags": {
       "Neutral": {
         "Show": ["Breasts"],
-        "Clothing": "Not clothed"
+        "Clothing": { "Breasts": "Not clothed" }
       }
     },
     "MouthOverlay": {

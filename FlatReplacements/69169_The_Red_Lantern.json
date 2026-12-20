@@ -65,7 +65,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Breasts"],
-			"Clothing": "Clothed"
+			"Clothing": { "Breasts": "Skimpy" }
 		}
 	},
 	"MouthOverlay": {
@@ -297,7 +297,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Breasts", "Crotch"],
-			"Clothing": { "Breasts": "Clothed", "Crotch": "Not clothed" }
+			"Clothing": { "Breasts": "Skimpy", "Crotch": "Not clothed" }
 		}
 	},
 	"MouthOverlay": {
@@ -989,8 +989,8 @@
 	},
 	"PortraitTags": {
 		"Neutral": {
-			"Show": ["Butt"],
-			"Clothing": { "Butt": "Exposed" }
+			"Show": ["Breasts", "Butt"],
+			"Clothing": { "Breasts": "Skimpy", "Butt": "Exposed" }
 		}
 	},
 	"MouthOverlay": {
