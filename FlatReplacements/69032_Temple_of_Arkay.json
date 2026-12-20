@@ -648,7 +648,7 @@
 	"Replacement": "183_3-0 - 69032_17-0",
 	"Category": "Temple of Arkay",
 	"Description": "Guard",
-	"Regions": [-1],
+	"Regions": [26],
 	"FactionId": 21,
 	"LocationTypes": 1,
 	"BuildingType": 14,
