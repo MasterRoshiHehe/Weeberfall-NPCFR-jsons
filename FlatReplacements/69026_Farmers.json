@@ -128,7 +128,24 @@
 	"PortraitFocus": {
 		"Upper": { "X": 0.6157, "Y": 0.1817, "Size": 0.4051, "Angle": "Level" }
 	},
-	"NpcTags": ["Adult"]
+	"NpcTags": ["Adult"],
+	"PortraitFocusCen": {
+		"Upper": { "X": 0.6157, "Y": 0.1817, "Size": 0.4051, "Angle": "Level" }
+	},
+	"MouthOverlayCen": {
+		"Upper": {
+			"Angry": { "X": 0.5689, "Y": 0.4465, "Size": 0.0907, "Rotation": -169.7 },
+			"Happy": { "X": 0.5645, "Y": 0.4355, "Size": 0.0731, "Rotation": 9.1 },
+			"Neutral": { "X": 0.582, "Y": 0.4473, "Size": 0.0497 }
+		}
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.5821, "Y": 0.4473, "Size": 0.0731 },
+			"Happy": { "X": 0.5704, "Y": 0.4356, "Size": 0.1317 },
+			"Angry": { "X": 0.5673, "Y": 0.4444, "Size": 0.0907, "Rotation": -175.2 }
+		}
+	}
 },
 {
 	"Replacement": "182_10-0 - 69026_3-0",

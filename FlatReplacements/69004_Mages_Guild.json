@@ -29,7 +29,7 @@
 			"Neutral": { "X": 0.5218, "Y": 0.5964, "Size": 0.051 }
 		}
 	},
-	"NpcTags": ["Mature"]
+	"NpcTags": ["Mature", "Race:FlameAtronach"]
 },
 {
 	"Replacement": "182_45-0 - 69004_1-0",
@@ -244,9 +244,22 @@
 	"FlatPortrait": 6900408,
 	"Priority": 10,
 	"PortraitFocus": {
-		"Upper": { "X": 0.5674, "Y": 0.2252, "Size": 0.4643, "Angle": "Skew" }
+		"Upper": { "X": 0.5736, "Y": 0.2245, "Size": 0.475 }
 	},
-	"NpcTags": ["Mature"]
+	"NpcTags": ["Mature"],
+	"MouthOverlayCen": {
+		"Upper": {
+			"Neutral": { "X": 0.4867, "Y": 0.3882, "Size": 0.0591, "Rotation": -179.8 }
+		}
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.4867, "Y": 0.3882, "Size": 0.0591, "Rotation": -179.8 }
+		}
+	},
+	"PortraitFocusCen": {
+		"Upper": { "X": 0.5736, "Y": 0.2245, "Size": 0.475 }
+	}
 },
 {
 	"Replacement": "182_41-0 - 69004_8-0",
@@ -270,8 +283,21 @@
 	"FlatPortrait": 6900408,
 	"Priority": 20,
 	"PortraitFocus": {
-		"Upper": { "X": 0.5674, "Y": 0.2252, "Size": 0.4643, "Angle": "Skew" }
+		"Upper": { "X": 0.5736, "Y": 0.2245, "Size": 0.475 }
 	},
-	"NpcTags": ["Mature"]
+	"NpcTags": ["Mature"],
+	"MouthOverlayCen": {
+		"Upper": {
+			"Neutral": { "X": 0.4867, "Y": 0.3882, "Size": 0.0591, "Rotation": -179.8 }
+		}
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.4867, "Y": 0.3882, "Size": 0.0591, "Rotation": -179.8 }
+		}
+	},
+	"PortraitFocusCen": {
+		"Upper": { "X": 0.5736, "Y": 0.2245, "Size": 0.475 }
+	}
 }
 ]

@@ -25,7 +25,8 @@
       "Upper": {
         "Neutral": { "X": 0.5029, "Y": 0.2826, "Size": 0.12 }
       }
-    }
+    },
+    "CensoredHide": true
   },
   {
     "Replacement": "178_4-0 - 69169_29-0",
@@ -54,6 +55,7 @@
       "Upper": {
         "Neutral": { "X": 0.4901, "Y": 0.3118, "Size": 0.0847, "Rotation": -10.5 }
       }
-    }
+    },
+    "CensoredHide": true
   }
 ]

@@ -63,7 +63,8 @@
         }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_12-0 - 69169_1-0",
@@ -123,7 +124,8 @@
         "Angry": { "X": 0.4542, "Y": 0.4962, "Size": 0.0759, "Rotation": -173.0 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "182_51-0 - 69169_2-0",
@@ -174,7 +176,8 @@
         }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "182_49-0 - 69169_3-0",
@@ -226,7 +229,8 @@
         }
       }
     },
-    "NpcTags": ["Mature"]
+    "NpcTags": ["Mature"],
+    "CensoredHide": true
   },
   {
     "Replacement": "182_58-0 - 69169_4-0",
@@ -295,7 +299,8 @@
         }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "181_4-0 - 69169_4-0",
@@ -364,7 +369,8 @@
         }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_14-0 - 69169_4-0",
@@ -434,7 +440,8 @@
         }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "182_50-0 - 69169_5-0",
@@ -480,7 +487,8 @@
         "Angry": { "X": 0.4774, "Y": 0.385, "Size": 0.0803, "Rotation": -174.1 }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_31-0 - 69169_8-0",
@@ -511,7 +519,8 @@
         "Neutral": { "X": 0.4871, "Y": 0.5984, "Size": 0.1668, "Rotation": 178.6 }
       }
     },
-    "NpcTags": ["Adult", "Vampire"]
+    "NpcTags": ["Adult", "Vampire"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_31-0 - 69169_9-0",
@@ -551,7 +560,8 @@
         "Angry": { "X": 0.4845, "Y": 0.3927, "Size": 0.0539, "Rotation": -172.0 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_32-0 - 69169_10-0",
@@ -595,7 +605,8 @@
         "Neutral": { "X": 0.3539, "Y": 0.4137, "Size": 0.0619, "Rotation": -179.2 }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_9-0 - 69169_12-0",
@@ -628,7 +639,8 @@
         "Viewpoint": "Right"
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "181_4-0 - 69169_12-0",
@@ -714,7 +726,8 @@
         "Viewpoint": "Right"
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "182_45-0 - 69169_13-0",
@@ -774,7 +787,8 @@
         }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "182_46-0 - 69169_14-0",
@@ -805,7 +819,8 @@
         "Neutral": { "X": 0.6687, "Y": 0.407, "Size": 0.0906, "Rotation": 4.4 }
       }
     },
-    "NpcTags": ["Mature"]
+    "NpcTags": ["Mature"],
+    "CensoredHide": true
   },
   {
     "Replacement": "182_48-0 - 69169_15-0",
@@ -857,7 +872,8 @@
         "Neutral": { "X": 0.4661, "Y": 0.4333, "Size": 0.0657, "Rotation": 179.6 }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_12-0 - 69169_17-0",
@@ -894,7 +910,8 @@
         "Neutral": { "X": 0.5119, "Y": 0.452, "Size": 0.0895, "Rotation": 178.4 }
       }
     },
-    "NpcTags": ["Ohmes", "Young"]
+    "NpcTags": ["Ohmes", "Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_32-0 - 69169_27-0",
@@ -932,7 +949,8 @@
         "Neutral": { "X": 0.6307, "Y": 0.4011, "Size": 0.103, "Rotation": -129.4 }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "182_45-0 - 69169_28-0",
@@ -993,7 +1011,8 @@
         "Neutral": { "X": 0.4004, "Y": -0.0187, "Size": 0.12 }
       }
     },
-    "NpcTags": ["Mature"]
+    "NpcTags": ["Mature"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_3-0 - 69169_19-0",
@@ -1025,7 +1044,8 @@
         "Neutral": { "X": 0.5938, "Y": 0.5301, "Size": 0.0848, "Rotation": -24.1 }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_3-0 - 69169_20-0",
@@ -1069,7 +1089,8 @@
         "Neutral": { "X": 0.4941, "Y": 0.3797, "Size": 0.0848, "Rotation": 16.2 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_3-0 - 69169_21-0",
@@ -1113,7 +1134,8 @@
         "Neutral": { "X": 0.6495, "Y": 0.5174, "Size": 0.079, "Rotation": 27.4 }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_3-0 - 69169_22-0",
@@ -1144,7 +1166,8 @@
         "Neutral": { "X": 0.3711, "Y": 0.4467, "Size": 0.0614 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_3-0 - 69169_23-0",
@@ -1175,7 +1198,8 @@
         "Neutral": { "X": 0.5997, "Y": 0.409, "Size": 0.1903, "Rotation": 19.2 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_3-0 - 69169_24-0",
@@ -1208,7 +1232,8 @@
         "Angry": { "X": 0.4542, "Y": 0.2519, "Size": 0.0895, "Rotation": 142.1 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_3-0 - 69169_25-0",
@@ -1239,7 +1264,8 @@
         "Neutral": { "X": 0.4532, "Y": 0.6317, "Size": 0.12, "Rotation": -168.6 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_3-0 - 69169_26-0",
@@ -1288,7 +1314,8 @@
         "Clothing": { "Breasts": "Not clothed", "Crotch": "Not clothed" }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_3-0 - 69169_26-0",
@@ -1337,7 +1364,8 @@
         "Clothing": { "Breasts": "Not clothed", "Crotch": "Not clothed" }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_11-0 - 69169_30-0",
@@ -1383,7 +1411,8 @@
         "Angry": { "X": 0.5394, "Y": 0.4528, "Size": 0.1147, "Rotation": 176.6 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_14-0 - 69169_30-0",
@@ -1430,7 +1459,8 @@
         "Angry": { "X": 0.5394, "Y": 0.4528, "Size": 0.1147, "Rotation": 176.6 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_11-0 - 69169_35-0",
@@ -1463,7 +1493,8 @@
         "Neutral": { "X": 0.3686, "Y": 0.2911, "Size": 0.0519, "Rotation": -178.4 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "182_57-0 - 69169_35-0",
@@ -1497,7 +1528,8 @@
         "Neutral": { "X": 0.3686, "Y": 0.2911, "Size": 0.0519, "Rotation": -178.4 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "182_32-0 - 69169_36-0",
@@ -1530,7 +1562,8 @@
         "Neutral": { "X": 0.3389, "Y": 0.365, "Size": 0.079, "Rotation": 10.4 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "184_14-0 - 69169_36-0",
@@ -1564,7 +1597,8 @@
         "Neutral": { "X": 0.3389, "Y": 0.365, "Size": 0.079, "Rotation": 10.4 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "CensoredHide": true
   },
   {
     "Replacement": "182_57-0 - 69169_38-0",
@@ -1621,6 +1655,7 @@
         "Clothing": { "Butt": "Not clothed" }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "CensoredHide": true
   }
 ]

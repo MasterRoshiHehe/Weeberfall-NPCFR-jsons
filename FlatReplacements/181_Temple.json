@@ -187,7 +187,12 @@
         "Neutral": { "X": 0.5221, "Y": 0.4418, "Size": 0.0623, "Rotation": -15.0 }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "MouthOverlayCen": {
+      "Upper": {
+        "Neutral": { "X": 0.5085, "Y": 0.4362, "Size": 0.0434, "Rotation": -2.6 }
+      }
+    }
   },
   {
     "Regions": [-1],

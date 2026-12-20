@@ -24,7 +24,12 @@
         "Neutral": { "X": 0.4899, "Y": 0.4742, "Size": 0.0657 }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "MouthOverlayCen": {
+      "Upper": {
+        "Neutral": { "X": 0.5, "Y": 0.4426, "Size": 0.0582 }
+      }
+    }
   },
   {
     "Regions": [-1],
@@ -51,7 +56,15 @@
         "Neutral": { "X": 0.4949, "Y": 0.503, "Size": 0.0691, "Rotation": -176.2 }
       }
     },
-    "NpcTags": ["Young"]
+    "NpcTags": ["Young"],
+    "PortraitFocusCen": {
+      "Upper": { "X": 0.4524, "Y": 0.3048, "Size": 0.2256, "Angle": "Skew" }
+    },
+    "MouthOverlayCen": {
+      "Upper": {
+        "Neutral": { "X": 0.4949, "Y": 0.503, "Size": 0.0691, "Rotation": -176.2 }
+      }
+    }
   },
   {
     "Regions": [-1],
@@ -115,7 +128,25 @@
         "Neutral": { "X": 0.5407, "Y": 0.0329, "Size": 0.12 }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "PortraitFocusCen": {
+      "Upper": { "X": 0.5074, "Y": 0.3573, "Size": 0.3, "Angle": "Skew" },
+      "Lower": { "X": 0.5278, "Y": 0.4314, "Size": 0.1641, "Angle": "Level" }
+    },
+    "MouthOverlayCen": {
+      "Upper": {
+        "Neutral": { "X": 0.48, "Y": 0.4835, "Size": 0.0895 }
+      },
+      "Lower": {
+        "Neutral": { "X": 0.5407, "Y": 0.0329, "Size": 0.12 }
+      }
+    },
+    "PortraitTagsCen": {
+      "Neutral": {
+        "Show": ["Breasts"],
+        "Clothing": "Not clothed"
+      }
+    }
   },
   {
     "Regions": [-1],

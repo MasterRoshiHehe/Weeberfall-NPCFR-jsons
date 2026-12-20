@@ -164,6 +164,21 @@
         "Neutral": { "X": 0.444, "Y": 0.4248, "Size": 0.0487 }
       }
     },
-    "NpcTags": ["Adult"]
+    "NpcTags": ["Adult"],
+    "PortraitFocusCen": {
+      "Upper": { "X": 0.527, "Y": 0.2031, "Size": 0.3027, "Angle": "Skew" },
+      "Lower": { "X": 0.578, "Y": 0.2624, "Size": 0.186, "Angle": "Skew" }
+    },
+    "MouthOverlayCen": {
+      "Upper": {
+        "Neutral": { "X": 0.444, "Y": 0.4248, "Size": 0.0487 }
+      }
+    },
+    "PortraitTagsCen": {
+      "Neutral": {
+        "Show": ["Breasts"],
+        "Clothing": "Clothed"
+      }
+    }
   }
 ]

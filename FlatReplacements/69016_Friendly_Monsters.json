@@ -22,7 +22,7 @@
 	"PortraitFocus": {
 		"Upper": { "X": 0.5033, "Y": 0.2553, "Size": 0.4706, "Angle": "Skew" }
 	},
-	"NpcTags": ["Adult"]
+	"NpcTags": ["Adult", "Race:Ghost"]
 },
 {
 	"Replacement": "179_0-0 - 69016_1-0",
@@ -44,6 +44,22 @@
 	"Height": 1.728,
 	"FlatPortrait": 6901601,
 	"Priority": 10,
-	"PortraitFocus": {"Upper": {"X": 0.3805, "Y": 0.2729, "Size": 0.534, "Angle": "Skew"}}
+	"PortraitFocus": {
+		"Upper": { "X": 0.3805, "Y": 0.2729, "Size": 0.534, "Angle": "Skew" }
+	},
+	"NpcTags": ["Race:Centaur"],
+	"PortraitFocusCen": {
+		"Upper": { "X": 0.3805, "Y": 0.2729, "Size": 0.534, "Angle": "Skew" }
+	},
+	"MouthOverlay": {
+		"Upper": {
+			"Neutral": { "X": 0.5706, "Y": 0.4073, "Size": 0.0406 }
+		}
+	},
+	"MouthOverlayCen": {
+		"Upper": {
+			"Neutral": { "X": 0.5706, "Y": 0.4073, "Size": 0.0406 }
+		}
+	}
 }
 ]
