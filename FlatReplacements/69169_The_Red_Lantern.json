@@ -272,7 +272,7 @@
 	"SocialGroup": 4,
 	"QualityMin": 1,
 	"QualityMax": 20,
-	"NameBank": 1,
+	"NameBank": 5,
 	"Gender": 1,
 	"TextureArchive": 182,
 	"TextureRecord": 49,
@@ -461,7 +461,7 @@
 			"Neutral": { "X": 0.548, "Y": 0.4605, "Size": 0.1886, "Rotation": -179.3 }
 		}
 	},
-	"NpcTags": ["Adult"],
+	"NpcTags": ["Adult", "Race:Giant"],
 	"CensoredHide": true
   },
   {
@@ -556,7 +556,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Breasts"],
-			"Clothing": { "Breasts": "Exposed" }
+			"Clothing": { "Breasts": "Not clothed" }
 		}
 	},
 	"MouthOverlay": {
@@ -566,7 +566,7 @@
 			"Angry": { "X": 0.4845, "Y": 0.3927, "Size": 0.0539, "Rotation": -172.0 }
 		}
 	},
-	"NpcTags": ["Young"],
+	"NpcTags": ["Young", "Race:DaedraSeductress"],
 	"CensoredHide": true
   },
   {
@@ -706,7 +706,7 @@
 			}
 		}
 	},
-	"NpcTags": ["Adult"],
+	"NpcTags": ["Young"],
 	"CensoredHide": true
   },
   {
@@ -838,7 +838,7 @@
 			"Neutral": { "X": 0.5362, "Y": 0.4081, "Size": 0.0759, "Rotation": 177.4 }
 		}
 	},
-	"NpcTags": ["Young"],
+	"NpcTags": ["Young", "Race:Spriggan"],
 	"CensoredHide": true
   },
   {
