@@ -603,7 +603,7 @@
 	"PortraitTags": {
 		"Neutral": {
 			"Show": ["Butt", "Crotch"],
-			"Clothing": { "Butt": "Exposed", "Crotch": "Exposed" }
+			"Clothing": { "Butt": "Not clothed", "Crotch": "Not clothed" }
 		}
 	},
 	"MouthOverlay": {
