@@ -27,7 +27,7 @@
 	"PortraitTags": {
 		"Happy": {
 			"Show": ["Breasts", "Crotch"],
-			"Clothing": { "Breasts": "Not clothed", "Crotch": "Clothed" }
+			"Clothing": { "Breasts": "Exposed", "Crotch": "Clothed" }
 		},
 		"Neutral": {
 			"Show": ["Breasts", "Crotch"],
