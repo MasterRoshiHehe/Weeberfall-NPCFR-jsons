@@ -2,7 +2,7 @@
 {
 	"Replacement": "183_2-0 - 69069_0-0",
 	"Category": "Knights",
-	"Description": "Guard_1",
+	"Description": "Knight_1",
 	"Regions": [-1],
 	"FactionId": 409,
 	"BuildingType": 11,
@@ -27,26 +27,55 @@
 	"PortraitTags": {
 		"Happy": {
 			"Show": ["Breasts", "Crotch"],
-			"Clothing": { "Breasts": "Not clothed", "Crotch": "Clothed" }
+			"Clothing": { "Breasts": "Exposed", "Crotch": "Clothed" }
 		},
 		"Neutral": {
 			"Show": ["Breasts", "Crotch"],
 			"Clothing": { "Breasts": "Clothed", "Crotch": "Clothed" }
 		}
 	},
+	"NpcTags": ["Young"]
+},
+{
+	"Replacement": "182_24-0 - 69069_1-0",
+	"Category": "Knights",
+	"Description": "Quester",
+	"Regions": [-1],
+	"FactionId": 409,
+	"BuildingType": 11,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 3,
+	"Gender": 1,
+	"TextureArchive": 182,
+	"TextureRecord": 24,
+	"ReplaceTextureArchive": 69069,
+	"ReplaceTextureRecord": 1,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"Width": 0.988,
+	"Height": 1.905,
+	"FlatPortrait": 6906901,
+	"Priority": 10,
+	"PortraitFocus": {
+		"Upper": { "X": 0.5794, "Y": 0.1786, "Size": 0.4385 },
+		"Lower": { "X": 0.5892, "Y": 0.2804, "Size": 0.1731 }
+	},
+	"PortraitTags": {
+		"Happy": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Exposed" }
+		},
+		"Neutral": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Clothed" }
+		}
+	},
 	"MouthOverlay": {
 		"Upper": {
-			"Neutral": {
-				"X": 0.5,
-				"Y": 0.5,
-				"Size": 0.12,
-				"Frames": {
-					"0": { "X": 0.5119, "Y": 0.3276, "Size": 0.0413, "Rotation": 1.7 }
-				}
-			},
 			"Happy": {
-				"X": 0.6008,
-				"Y": 0.3104,
+				"X": 0.4953,
+				"Y": 0.389,
 				"Size": 0.1148,
 				"Rotation": 178.4,
 				"Frames": {
@@ -63,6 +92,242 @@
 				}
 			}
 		}
+	},
+	"NpcTags": ["Adult"]
+},
+{
+	"Replacement": "182_28-0 - 69069_2-0",
+	"Category": "Knights",
+	"Description": "Greeter",
+	"Regions": [-1],
+	"FactionId": 409,
+	"BuildingType": 11,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 3,
+	"Gender": 1,
+	"TextureArchive": 182,
+	"TextureRecord": 28,
+	"ReplaceTextureArchive": 69069,
+	"ReplaceTextureRecord": 2,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"Width": 0.804,
+	"Height": 1.907,
+	"FlatPortrait": 6906902,
+	"Priority": 10,
+	"PortraitFocus": {
+		"Upper": { "X": 0.4678, "Y": 0.1831, "Size": 0.3918 },
+		"Lower": { "X": 0.4584, "Y": 0.2839, "Size": 0.221 }
+	},
+	"PortraitTags": {
+		"Happy": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Exposed" }
+		},
+		"Neutral": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Clothed" }
+		}
+	},
+	"NpcTags": ["Young"],
+	"PortraitFocusCen": {
+		"Upper": { "X": 0.4733, "Y": 0.1845, "Size": 0.3919 }
 	}
+},
+{
+	"Replacement": "183_4-0 - 69069_3-0",
+	"Category": "Knights",
+	"Description": "Knight_2",
+	"Regions": [-1],
+	"FactionId": 409,
+	"BuildingType": 11,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 0,
+	"Gender": 1,
+	"TextureArchive": 183,
+	"TextureRecord": 4,
+	"ReplaceTextureArchive": 69069,
+	"ReplaceTextureRecord": 3,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"Width": 0.487,
+	"Height": 1.854,
+	"FlatPortrait": 6906903,
+	"Priority": 10,
+	"PortraitFocus": {
+		"Upper": { "X": 0.5002, "Y": 0.159, "Size": 0.3566 },
+		"Lower": { "X": 0.5832, "Y": 0.2583, "Size": 0.1842 }
+	},
+	"PortraitTags": {
+		"Happy": {
+			"Show": ["Breasts", "Crotch"],
+			"Clothing": { "Breasts": "Exposed", "Crotch": "Clothed" }
+		},
+		"Neutral": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Clothed" }
+		}
+	},
+	"NpcTags": ["Young"]
+},
+{
+	"Replacement": "183_3-0 - 69069_4-0",
+	"Category": "Knights",
+	"Description": "Knight_3",
+	"Regions": [-1],
+	"FactionId": 409,
+	"BuildingType": 11,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 2,
+	"Gender": 1,
+	"TextureArchive": 183,
+	"TextureRecord": 3,
+	"ReplaceTextureArchive": 69069,
+	"ReplaceTextureRecord": 4,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"Width": 1.782,
+	"Height": 2.051,
+	"FlatPortrait": 6906904,
+	"Priority": 10,
+	"PortraitFocus": {
+		"Upper": { "X": 0.7522, "Y": 0.1608, "Size": 0.375 },
+		"Lower": { "X": 0.6881, "Y": 0.2848, "Size": 0.2422 }
+	},
+	"PortraitTags": {
+		"Happy": {
+			"Show": ["Breasts", "Crotch"],
+			"Clothing": { "Breasts": "Exposed", "Crotch": "Clothed" }
+		},
+		"Neutral": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Clothed" }
+		}
+	},
+	"NpcTags": ["Adult"],
+	"PortraitFocusCen": {
+		"Upper": { "X": 0.753, "Y": 0.1586, "Size": 0.3676 }
+	}
+},
+{
+	"Replacement": "182_8-0 - 69069_5-0",
+	"Category": "Knights",
+	"Description": "Cook",
+	"Regions": [-1],
+	"FactionId": 409,
+	"BuildingType": 11,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 3,
+	"Gender": 1,
+	"TextureArchive": 182,
+	"TextureRecord": 8,
+	"ReplaceTextureArchive": 69069,
+	"ReplaceTextureRecord": 5,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"Width": 0.879,
+	"Height": 1.85,
+	"FlatPortrait": 6906905,
+	"Priority": 10,
+	"PortraitFocus": {
+		"Upper": { "X": 0.2635, "Y": 0.1573, "Size": 0.3539 },
+		"Lower": { "X": 0.2817, "Y": 0.367, "Size": 0.3466 }
+	},
+	"PortraitTags": {
+		"Happy": {
+			"Show": ["Breasts", "Butt"],
+			"Clothing": { "Breasts": "Exposed", "Butt": "Exposed" }
+		},
+		"Neutral": {
+			"Show": ["Breasts", "Butt"],
+			"Clothing": { "Breasts": "Clothed", "Butt": "Not clothed" }
+		},
+		"Angry": {
+			"Show": ["Breasts", "Butt"],
+			"Clothing": { "Breasts": "Covering", "Butt": "Not clothed" }
+		}
+	},
+	"NpcTags": ["Adult"],
+	"PortraitFocusCen": {
+		"Upper": { "X": 0.2622, "Y": 0.1576, "Size": 0.3542 }
+	}
+},
+{
+	"Replacement": "182_11-0 - 69069_6-0",
+	"Category": "Knights",
+	"Description": "Healer",
+	"Regions": [-1],
+	"FactionId": 409,
+	"BuildingType": 11,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 0,
+	"Gender": 1,
+	"TextureArchive": 182,
+	"TextureRecord": 11,
+	"ReplaceTextureArchive": 69069,
+	"ReplaceTextureRecord": 6,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"Width": 1.213,
+	"Height": 1.875,
+	"FlatPortrait": 6906906,
+	"Priority": 10,
+	"PortraitFocus": {
+		"Upper": { "X": 0.4508, "Y": 0.1586, "Size": 0.3625 },
+		"Lower": { "X": 0.4855, "Y": 0.2627, "Size": 0.2044 }
+	},
+	"PortraitTags": {
+		"Happy": {
+			"Show": ["Breasts", "Crotch"],
+			"Clothing": { "Breasts": "Exposed", "Crotch": "Clothed" }
+		},
+		"Neutral": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Clothed" }
+		}
+	},
+	"NpcTags": ["Young"]
+},
+{
+	"Replacement": "182_50-0 - 69069_7-0",
+	"Category": "Knights",
+	"Description": "Bard",
+	"Regions": [-1],
+	"FactionId": 409,
+	"BuildingType": 11,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 0,
+	"Gender": 1,
+	"TextureArchive": 182,
+	"TextureRecord": 50,
+	"ReplaceTextureArchive": 69069,
+	"ReplaceTextureRecord": 7,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"Width": 0.721,
+	"Height": 1.802,
+	"FlatPortrait": 6906907,
+	"Priority": 10,
+	"PortraitFocus": {
+		"Upper": { "X": 0.4989, "Y": 0.1878, "Size": 0.4384 },
+		"Lower": { "X": 0.6107, "Y": 0.3205, "Size": 0.3095 }
+	},
+	"PortraitTags": {
+		"Happy": {
+			"Show": ["Breasts", "Crotch"],
+			"Clothing": { "Breasts": "Exposed", "Crotch": "Clothed" }
+		},
+		"Neutral": {
+			"Show": ["Breasts", "Crotch"],
+			"Clothing": { "Breasts": "Clothed", "Crotch": "Clothed" }
+		}
+	},
+	"NpcTags": ["Young"]
 }
 ]

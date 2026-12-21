@@ -33,12 +33,12 @@
 	},
 	"PortraitTags": {
 		"Neutral": {
-			"Show": ["Breasts"],
-			"Clothing": "Covering"
+			"Show": ["Breasts", "Crotch"],
+			"Clothing": { "Breasts": "Covering", "Crotch": "Covering" }
 		},
 		"Happy": {
-			"Show": ["Breasts"],
-			"Clothing": "Exposed"
+			"Show": ["Breasts", "Crotch"],
+			"Clothing": { "Breasts": "Exposed", "Crotch": "Clothed" }
 		}
 	}
 },
@@ -189,12 +189,16 @@
 	},
 	"PortraitTags": {
 		"Neutral": {
-			"Show": ["Butt", "Crotch"],
-			"Clothing": "Not clothed"
+			"Show": ["Breasts", "Butt", "Crotch"],
+			"Clothing": {
+				"Breasts": "Not clothed",
+				"Butt": "Not clothed",
+				"Crotch": "Not clothed"
+			}
 		},
 		"Happy": {
-			"Show": ["Butt", "Crotch"],
-			"Clothing": "Exposed"
+			"Show": ["Breasts", "Butt", "Crotch"],
+			"Clothing": { "Breasts": "Exposed", "Butt": "Exposed", "Crotch": "Exposed" }
 		}
 	}
 },
@@ -226,7 +230,8 @@
 	},
 	"PortraitTags": {
 		"Neutral": {
-			"Show": ["Breasts"]
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Clothed" }
 		},
 		"Happy": {
 			"Show": ["Breasts"],
