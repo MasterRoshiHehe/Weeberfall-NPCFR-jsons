@@ -66,6 +66,10 @@
 		"Neutral": {
 			"Show": ["Breasts"],
 			"Clothing": { "Breasts": "Skimpy" }
+		},
+		"Happy": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Exposed" }
 		}
 	},
 	"MouthOverlay": {
@@ -99,8 +103,8 @@
 	"ReplaceTextureRecord": 0,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
-	"Width": 1.354,
-	"Height": 1.258,
+	"Width": 1.097,
+	"Height": 1.019,
 	"FlatPortrait": 6916900,
 	"Priority": 69,
 	"PortraitFocus": {
@@ -454,7 +458,7 @@
 	"FlatPortrait": 6916906,
 	"Priority": 69,
 	"PortraitFocus": {
-		"Upper": { "X": 0.6603, "Y": 0.5422, "Size": 0.3915, "Angle": "Skew" }
+		"Upper": { "X": 0.6494, "Y": 0.5241, "Size": 0.3759, "Angle": "Skew" }
 	},
 	"MouthOverlay": {
 		"Upper": {
@@ -1082,8 +1086,8 @@
 	"ReplaceTextureRecord": 24,
 	"FlatTextureName": "-1",
 	"UseExactDimensions": false,
-	"Width": 0.918,
-	"Height": 7.265,
+	"Width": 0.808,
+	"Height": 6.398,
 	"FlatPortrait": 6916924,
 	"Priority": 69,
 	"PortraitFocus": {
