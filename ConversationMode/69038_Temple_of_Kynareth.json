@@ -21,6 +21,21 @@
           "Anchor": "Right"
         }
       },
+      "PortraitFocusCen": {
+        "Upper": {
+          "X": 0.3103,
+          "Y": 0.2237,
+          "Size": 0.4621,
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.3103,
+          "Y": 0.4114,
+          "Size": 0.4065,
+          "Angle": "Level",
+          "Anchor": "Right"
+        }
+      },
       "PortraitTags": {
         "Neutral": {
           "Show": [
@@ -39,9 +54,51 @@
           ],
           "Clothing": {
             "Breasts": "Exposed",
-            "Crotch": "Clothed"
+            "Crotch": "Skimpy"
           }
         }
+      },
+      "PortraitTagsCen": {
+        "Neutral": {
+          "Show": [
+            "Breasts",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Breasts": "Covering",
+            "Crotch": "Covering"
+          }
+        },
+        "Happy": {
+          "Show": [
+            "Breasts",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Breasts": "Exposed",
+            "Crotch": "Skimpy"
+          }
+        }
+      },
+      "NpcTags": [
+        "Breasts:Huge",
+        "Young",
+        "Butt:Normal"
+      ],
+      "Outfit": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Robe",
+        "Exposed": [
+          "Breasts:Both"
+        ]
+      },
+      "OutfitCen": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Robe"
       }
     },
     {
@@ -53,7 +110,22 @@
           "X": 0.5,
           "Y": 0.1991,
           "Size": 0.4225,
-          "Angle": "Skew"
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.5252,
+          "Y": 0.3224,
+          "Size": 0.3115,
+          "Angle": "Level",
+          "Anchor": "Right"
+        }
+      },
+      "PortraitFocusCen": {
+        "Upper": {
+          "X": 0.5,
+          "Y": 0.1991,
+          "Size": 0.4225,
+          "Angle": "Level"
         },
         "Lower": {
           "X": 0.5252,
@@ -68,7 +140,9 @@
           "Show": [
             "Breasts"
           ],
-          "Clothing": "Clothed"
+          "Clothing": {
+            "Breasts": "Skimpy"
+          }
         },
         "Happy": {
           "Show": [
@@ -76,6 +150,39 @@
           ],
           "Clothing": "Exposed"
         }
+      },
+      "PortraitTagsCen": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Skimpy"
+          }
+        },
+        "Happy": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Exposed"
+        }
+      },
+      "NpcTags": [
+        "Mature",
+        "Breasts:Huge",
+        "Butt:Big"
+      ],
+      "Outfit": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Robe"
+      },
+      "OutfitCen": {
+        "Type": "Clothing",
+        "Exposure": "Full",
+        "Quality": "Common",
+        "Garment": "Robe"
       }
     },
     {
@@ -87,7 +194,21 @@
           "X": 0.5001,
           "Y": 0.1787,
           "Size": 0.4081,
-          "Angle": "Skew"
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.5075,
+          "Y": 0.2643,
+          "Size": 0.1919,
+          "Angle": "Level"
+        }
+      },
+      "PortraitFocusCen": {
+        "Upper": {
+          "X": 0.5001,
+          "Y": 0.1787,
+          "Size": 0.4081,
+          "Angle": "Level"
         },
         "Lower": {
           "X": 0.5075,
@@ -101,6 +222,22 @@
           "Show": [
             "Breasts"
           ],
+          "Clothing": {
+            "Breasts": "Skimpy"
+          }
+        },
+        "Happy": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Exposed"
+        }
+      },
+      "PortraitTagsCen": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
           "Clothing": "Clothed"
         },
         "Happy": {
@@ -109,6 +246,23 @@
           ],
           "Clothing": "Exposed"
         }
+      },
+      "NpcTags": [
+        "Adult",
+        "Breasts:Medium",
+        "Butt:Normal"
+      ],
+      "Outfit": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Robe"
+      },
+      "OutfitCen": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Robe"
       }
     },
     {
@@ -120,7 +274,21 @@
           "X": 0.5,
           "Y": 0.2006,
           "Size": 0.4729,
-          "Angle": "Skew"
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.5414,
+          "Y": 0.2475,
+          "Size": 0.1889,
+          "Angle": "Level"
+        }
+      },
+      "PortraitFocusCen": {
+        "Upper": {
+          "X": 0.5,
+          "Y": 0.2006,
+          "Size": 0.4729,
+          "Angle": "Level"
         },
         "Lower": {
           "X": 0.5414,
@@ -136,6 +304,34 @@
           ],
           "Clothing": "Not clothed"
         }
+      },
+      "PortraitTagsCen": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Not clothed"
+        }
+      },
+      "NpcTags": [
+        "Adult",
+        "Breasts:Medium",
+        "Butt:Normal"
+      ],
+      "Outfit": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Robe",
+        "Exposed": [
+          "Breasts:Both"
+        ]
+      },
+      "OutfitCen": {
+        "Type": "Clothing",
+        "Exposure": "Full",
+        "Quality": "Common",
+        "Garment": "Robe"
       }
     },
     {
@@ -143,6 +339,21 @@
       "ReplaceTextureRecord": 4,
       "FlatPortrait": 6903804,
       "PortraitFocus": {
+        "Upper": {
+          "X": 0.5216,
+          "Y": 0.3152,
+          "Size": 0.6474,
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.4084,
+          "Y": 0.4406,
+          "Size": 0.4752,
+          "Angle": "Level",
+          "Anchor": "Right"
+        }
+      },
+      "PortraitFocusCen": {
         "Upper": {
           "X": 0.5216,
           "Y": 0.3152,
@@ -182,6 +393,54 @@
             "Crotch": "Exposed"
           }
         }
+      },
+      "PortraitTagsCen": {
+        "Neutral": {
+          "Show": [
+            "Breasts",
+            "Butt",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Breasts": "Not clothed",
+            "Butt": "Not clothed",
+            "Crotch": "Not clothed"
+          }
+        },
+        "Happy": {
+          "Show": [
+            "Breasts",
+            "Butt",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Breasts": "Exposed",
+            "Butt": "Exposed",
+            "Crotch": "Exposed"
+          }
+        }
+      },
+      "NpcTags": [
+        "Young",
+        "Breasts:Large",
+        "Butt:Big"
+      ],
+      "Outfit": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Robe",
+        "Exposed": [
+          "Breasts:Both",
+          "Butt",
+          "Crotch"
+        ]
+      },
+      "OutfitCen": {
+        "Type": "Clothing",
+        "Exposure": "Full",
+        "Quality": "Common",
+        "Garment": "Robe"
       }
     },
     {
@@ -193,7 +452,20 @@
           "X": 0.5,
           "Y": 0.2355,
           "Size": 0.5828,
-          "Angle": "Skew"
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.5648,
+          "Y": 0.3176,
+          "Size": 0.2394
+        }
+      },
+      "PortraitFocusCen": {
+        "Upper": {
+          "X": 0.5,
+          "Y": 0.2355,
+          "Size": 0.5828,
+          "Angle": "Level"
         },
         "Lower": {
           "X": 0.5648,
@@ -216,6 +488,39 @@
           ],
           "Clothing": "Exposed"
         }
+      },
+      "PortraitTagsCen": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Clothed"
+          }
+        },
+        "Happy": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Exposed"
+        }
+      },
+      "NpcTags": [
+        "Mature",
+        "Breasts:Large",
+        "Butt:Normal"
+      ],
+      "Outfit": {
+        "Type": "Clothing",
+        "Exposure": "Bikini",
+        "Quality": "Common",
+        "Garment": "Robe"
+      },
+      "OutfitCen": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Robe"
       }
     },
     {
@@ -225,9 +530,24 @@
       "PortraitFocus": {
         "Upper": {
           "X": 0.5053,
-          "Y": 0.2222,
+          "Y": 0.2189,
           "Size": 0.5132,
-          "Angle": "Skew"
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.6843,
+          "Y": 0.3591,
+          "Size": 0.305,
+          "Angle": "Level",
+          "Anchor": "Left"
+        }
+      },
+      "PortraitFocusCen": {
+        "Upper": {
+          "X": 0.5053,
+          "Y": 0.2189,
+          "Size": 0.5132,
+          "Angle": "Level"
         },
         "Lower": {
           "X": 0.6843,
@@ -243,7 +563,10 @@
             "Breasts",
             "Crotch"
           ],
-          "Clothing": "Clothed"
+          "Clothing": {
+            "Breasts": "Skimpy",
+            "Crotch": "Skimpy"
+          }
         },
         "Happy": {
           "Show": [
@@ -255,6 +578,45 @@
             "Crotch": "Exposed"
           }
         }
+      },
+      "PortraitTagsCen": {
+        "Neutral": {
+          "Show": [
+            "Breasts",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Breasts": "Skimpy",
+            "Crotch": "Skimpy"
+          }
+        },
+        "Happy": {
+          "Show": [
+            "Breasts",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Breasts": "Exposed",
+            "Crotch": "Exposed"
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult",
+        "Breasts:Huge",
+        "Butt:Big"
+      ],
+      "Outfit": {
+        "Type": "Clothing",
+        "Exposure": "Bikini",
+        "Quality": "Common",
+        "Garment": "Wrap"
+      },
+      "OutfitCen": {
+        "Type": "Clothing",
+        "Exposure": "Full",
+        "Quality": "Common",
+        "Garment": "Robe"
       }
     },
     {
@@ -266,12 +628,27 @@
           "X": 0.4134,
           "Y": 0.2288,
           "Size": 0.4953,
-          "Angle": "Skew"
+          "Angle": "Level"
         },
         "Lower": {
+          "X": 0.412,
+          "Y": 0.2886,
+          "Size": 0.15,
+          "Angle": "Level",
+          "Viewpoint": "Below"
+        }
+      },
+      "PortraitFocusCen": {
+        "Upper": {
           "X": 0.4134,
-          "Y": 0.2895,
-          "Size": 0.1481,
+          "Y": 0.2288,
+          "Size": 0.4953,
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.412,
+          "Y": 0.2886,
+          "Size": 0.15,
           "Angle": "Level",
           "Viewpoint": "Below"
         }
@@ -283,6 +660,34 @@
           ],
           "Clothing": "Not clothed"
         }
+      },
+      "PortraitTagsCen": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Not clothed"
+        }
+      },
+      "NpcTags": [
+        "Young",
+        "Breasts:Medium",
+        "Butt:Normal"
+      ],
+      "Outfit": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Robe",
+        "Exposed": [
+          "Breasts:Both"
+        ]
+      },
+      "OutfitCen": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Robe"
       }
     },
     {
@@ -294,7 +699,21 @@
           "X": 0.4931,
           "Y": 0.1723,
           "Size": 0.3873,
-          "Angle": "Skew"
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.493,
+          "Y": 0.3214,
+          "Size": 0.2333,
+          "Angle": "Level"
+        }
+      },
+      "PortraitFocusCen": {
+        "Upper": {
+          "X": 0.4931,
+          "Y": 0.1723,
+          "Size": 0.3873,
+          "Angle": "Level"
         },
         "Lower": {
           "X": 0.493,
@@ -316,6 +735,37 @@
           ],
           "Clothing": "Exposed"
         }
+      },
+      "PortraitTagsCen": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Clothed"
+        },
+        "Happy": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Exposed"
+        }
+      },
+      "NpcTags": [
+        "Young",
+        "Breasts:Huge",
+        "Butt:Normal"
+      ],
+      "Outfit": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Dress"
+      },
+      "OutfitCen": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Dress"
       }
     },
     {
@@ -324,10 +774,24 @@
       "FlatPortrait": 6903809,
       "PortraitFocus": {
         "Upper": {
-          "X": 0.474,
-          "Y": 0.2412,
-          "Size": 0.4939,
-          "Angle": "Skew"
+          "X": 0.4675,
+          "Y": 0.2374,
+          "Size": 0.4862,
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.573,
+          "Y": 0.3596,
+          "Size": 0.2289,
+          "Angle": "Level"
+        }
+      },
+      "PortraitFocusCen": {
+        "Upper": {
+          "X": 0.4675,
+          "Y": 0.2374,
+          "Size": 0.4862,
+          "Angle": "Level"
         },
         "Lower": {
           "X": 0.573,
@@ -343,6 +807,29 @@
           ],
           "Clothing": "Clothed"
         }
+      },
+      "PortraitTagsCen": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Clothed"
+        }
+      },
+      "NpcTags": [
+        "Breasts:Huge",
+        "Adult",
+        "Butt:Big"
+      ],
+      "Outfit": {
+        "Type": "Armour",
+        "Exposure": "Bikini",
+        "Quality": "Fine"
+      },
+      "OutfitCen": {
+        "Type": "Armour",
+        "Exposure": "Partial",
+        "Quality": "Fine"
       }
     }
   ]
