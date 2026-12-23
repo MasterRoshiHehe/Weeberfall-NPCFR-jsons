@@ -203,7 +203,12 @@
 	"Height": 2.025,
 	"FlatPortrait": 6903004,
 	"Priority": 100,
-	"PortraitFocus": {"Upper": {"X": 0.5, "Y": 0.2231, "Size": 0.5055, "Angle": "Skew"}}
+	"PortraitFocus": {
+		"Upper": { "X": 0.5, "Y": 0.2231, "Size": 0.5055, "Angle": "Skew" }
+	},
+	"PortraitFocusCen": {
+		"Upper": { "X": 0.5031, "Y": 0.2166, "Size": 0.4728 }
+	}
 },
 {
 	"Replacement": "182_22-0 - 69030_5-0",
@@ -332,6 +337,9 @@
 			"Show": ["Breasts"],
 			"Clothing": "Exposed"
 		}
+	},
+	"PortraitFocusCen": {
+		"Upper": { "X": 0.4544, "Y": 0.1659, "Size": 0.3932 }
 	}
 },
 {
@@ -369,6 +377,59 @@
 			"Show": ["Breasts", "Crotch"],
 			"Clothing": { "Breasts": "Clothed", "Crotch": "Exposed" }
 		}
+	},
+	"PortraitFocusCen": {
+		"Upper": { "X": 0.3396, "Y": 0.2234, "Size": 0.5073 }
+	}
+},
+{
+	"Replacement": "181_4-0 - 69030_7-0",
+	"Category": "Temple of Akatosh",
+	"Description": "Treasurer",
+	"Regions": [-1],
+	"FactionId": 26,
+	"LocationTypes": 1,
+	"BuildingType": 14,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 0,
+	"Gender": 1,
+	"TextureArchive": 181,
+	"TextureRecord": 4,
+	"ReplaceTextureArchive": 69030,
+	"ReplaceTextureRecord": 7,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"Width": 0.797,
+	"Height": 1.912,
+	"FlatPortrait": 6903007,
+	"Priority": 100,
+	"PortraitFocus": {
+		"Upper": { "X": 0.5066, "Y": 0.1619, "Size": 0.3763, "Angle": "Level" },
+		"Lower": {
+			"X": 0.5239,
+			"Y": 0.2943,
+			"Size": 0.2886,
+			"Angle": "Level",
+			"Anchor": "Right"
+		}
+	},
+	"PortraitTags": {
+		"Neutral": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Exposed" }
+		},
+		"Happy": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Not clothed" }
+		},
+		"Angry": {
+			"Show": ["Breasts"],
+			"Clothing": { "Breasts": "Clothed" }
+		}
+	},
+	"PortraitFocusCen": {
+		"Upper": { "X": 0.3964, "Y": 0.2223, "Size": 0.4861 }
 	}
 }
 ]
