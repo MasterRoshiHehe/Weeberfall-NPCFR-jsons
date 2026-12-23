@@ -19,11 +19,7 @@
 	"Width": 1.082,
 	"Height": 1.882,
 	"FlatPortrait": 6900200,
-	"Priority": 10,
-	"PortraitFocus": {
-		"Upper": { "X": 0.5077, "Y": 0.2105, "Size": 0.4019, "Angle": "Skew" }
-	},
-	"NpcTags": ["Mature"]
+	"Priority": 10
 },
 {
 	"Replacement": "184_18-0 - 69002_1-0",
@@ -45,23 +41,7 @@
 	"Width": 0.878,
 	"Height": 2.274,
 	"FlatPortrait": 6900201,
-	"Priority": 10,
-	"PortraitFocus": {
-		"Upper": { "X": 0.4933, "Y": 0.2724, "Size": 0.3411, "Angle": "Skew" },
-		"Lower": { "X": 0.5341, "Y": 0.5907, "Size": 0.205, "Angle": "Level" }
-	},
-	"PortraitTags": {
-		"Neutral": {
-			"Show": ["Butt"],
-			"Clothing": { "Butt": "Skimpy" }
-		}
-	},
-	"MouthOverlay": {
-		"Upper": {
-			"Neutral": { "X": 0.4449, "Y": 0.4743, "Size": 0.0472, "Rotation": 168.8 }
-		}
-	},
-	"NpcTags": ["Adult"]
+	"Priority": 10
 },
 {
 	"Replacement": "182_20-0 - 69002_2-0",
@@ -84,11 +64,7 @@
 	"Width": 0.999,
 	"Height": 1.891,
 	"FlatPortrait": 6900202,
-	"Priority": 10,
-	"PortraitFocus": {
-		"Upper": { "X": 0.5, "Y": 0.2616, "Size": 0.5286, "Angle": "Skew" }
-	},
-	"NpcTags": ["Young"]
+	"Priority": 10
 },
 {
 	"Replacement": "184_18-0 - 69002_3-0",
@@ -110,16 +86,7 @@
 	"Width": 1.417,
 	"Height": 1.989,
 	"FlatPortrait": 6900203,
-	"Priority": 10,
-	"PortraitFocus": {
-		"Upper": { "X": 0.4917, "Y": 0.2363, "Size": 0.4747, "Angle": "Skew" }
-	},
-	"MouthOverlay": {
-		"Upper": {
-			"Neutral": { "X": 0.5307, "Y": 0.4169, "Size": 0.0585 }
-		}
-	},
-	"NpcTags": ["Adult"]
+	"Priority": 10
 },
 {
 	"Replacement": "184_18-0 - 69002_4-0",
@@ -142,11 +109,7 @@
 	"Width": 1.495,
 	"Height": 2.108,
 	"FlatPortrait": 6900204,
-	"Priority": 10,
-	"PortraitFocus": {
-		"Upper": { "X": 0.6317, "Y": 0.1974, "Size": 0.3989 }
-	},
-	"NpcTags": ["Adult"]
+	"Priority": 10
 },
 {
 	"Replacement": "184_18-0 - 69002_4-0",
@@ -169,10 +132,6 @@
 	"Width": 1.495,
 	"Height": 2.108,
 	"FlatPortrait": 6900204,
-	"Priority": 20,
-	"PortraitFocus": {
-		"Upper": { "X": 0.6317, "Y": 0.1974, "Size": 0.3989 }
-	},
-	"NpcTags": ["Adult"]
+	"Priority": 20
 }
 ]

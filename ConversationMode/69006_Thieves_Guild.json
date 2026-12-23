@@ -1,0 +1,55 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69006,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6900600,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.3832,
+          "Y": 0.1853,
+          "Size": 0.3579,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.4508,
+          "Y": 0.3093,
+          "Size": 0.2396,
+          "Angle": "Level",
+          "Anchor": "Left"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Skimpy"
+          }
+        }
+      },
+      "NpcTags": [
+        "Young"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69006,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6900601,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5036,
+          "Y": 0.2054,
+          "Size": 0.4246,
+          "Angle": "Level"
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    }
+  ]
+}

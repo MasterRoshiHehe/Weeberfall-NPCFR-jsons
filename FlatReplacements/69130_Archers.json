@@ -19,17 +19,6 @@
 	"Width": 1.192,
 	"Height": 1.843,
 	"FlatPortrait": 6913000,
-	"Priority": 10,
-	"PortraitFocus": {
-		"Upper": { "X": 0.4268, "Y": 0.2164, "Size": 0.4311, "Angle": "Skew" }
-	},
-	"MouthOverlay": {
-		"Upper": {
-			"Neutral": { "X": 0.4336, "Y": 0.3416, "Size": 0.1059, "Rotation": 178.9 },
-			"Happy": { "X": 0.435, "Y": 0.3344, "Size": 0.12 },
-			"Angry": { "X": 0.435, "Y": 0.3456, "Size": 0.0917, "Rotation": 179.0 }
-		}
-	},
-	"NpcTags": ["Young"]
+	"Priority": 10
 }
 ]

@@ -19,23 +19,6 @@
 	"Width": 0.742,
 	"Height": 1.901,
 	"FlatPortrait": 6901800,
-	"Priority": 10,
-	"PortraitFocus": {
-		"Upper": { "X": 0.5362, "Y": 0.1906, "Size": 0.3847, "Angle": "Skew" }
-	},
-	"NpcTags": ["Adult"],
-	"MouthOverlayCen": {
-		"Upper": {
-			"Neutral": { "X": 0.5186, "Y": 0.3721, "Size": 0.0438 }
-		}
-	},
-	"MouthOverlay": {
-		"Upper": {
-			"Neutral": { "X": 0.5155, "Y": 0.371, "Size": 0.0497 }
-		}
-	},
-	"PortraitFocusCen": {
-		"Upper": { "X": 0.5256, "Y": 0.186, "Size": 0.368 }
-	}
+	"Priority": 10
 }
 ]

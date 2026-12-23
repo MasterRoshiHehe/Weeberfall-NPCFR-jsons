@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69114,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6911400,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4683,
+          "Y": 0.2194,
+          "Size": 0.4579,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4864,
+            "Y": 0.4164,
+            "Size": 0.0589,
+            "Rotation": 179.3
+          }
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69114,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6911401,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5018,
+          "Y": 0.1808,
+          "Size": 0.3918,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5865,
+            "Y": 0.3876,
+            "Size": 0.0419,
+            "Rotation": 175.5
+          }
+        }
+      },
+      "NpcTags": [
+        "Young"
+      ]
+    }
+  ]
+}

@@ -19,10 +19,6 @@
 	"Width": 1.125,
 	"Height": 1.739,
 	"FlatPortrait": 6901200,
-	"Priority": 10,
-	"PortraitFocus": {
-		"Upper": { "X": 0.6192, "Y": 0.2379, "Size": 0.5085, "Angle": "Level" }
-	},
-	"NpcTags": ["Young"]
+	"Priority": 10
 }
 ]

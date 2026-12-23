@@ -1,0 +1,113 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69010,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6901000,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5386,
+          "Y": 0.2293,
+          "Size": 0.4717,
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.5242,
+          "Y": 0.4323,
+          "Size": 0.1961,
+          "Angle": "Level"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Clothed"
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69010,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6901001,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.3853,
+          "Y": 0.2188,
+          "Size": 0.4233,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5459,
+            "Y": 0.4038,
+            "Size": 0.0848,
+            "Rotation": -24.6
+          }
+        }
+      },
+      "NpcTags": [
+        "Ohmes",
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69010,
+      "ReplaceTextureRecord": 2,
+      "FlatPortrait": 6901002,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5034,
+          "Y": 0.2277,
+          "Size": 0.4617,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69010,
+      "ReplaceTextureRecord": 3,
+      "FlatPortrait": 6901003,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4586,
+          "Y": 0.1843,
+          "Size": 0.3694,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69010,
+      "ReplaceTextureRecord": 4,
+      "FlatPortrait": 6901004,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5,
+          "Y": 0.2453,
+          "Size": 0.5073,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    }
+  ]
+}

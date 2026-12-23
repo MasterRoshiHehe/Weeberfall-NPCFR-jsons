@@ -19,52 +19,7 @@
     "Width": 1.097,
     "Height": 1.019,
     "FlatPortrait": 6916900,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.6622, "Y": 0.3, "Size": 0.6043, "Angle": "Skew" },
-      "Lower": {
-        "X": 0.5986,
-        "Y": 0.4667,
-        "Size": 0.5776,
-        "Anchor": "Left",
-        "Viewpoint": "Above"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts", "Crotch"],
-        "Clothing": { "Breasts": "Not clothed", "Crotch": "Exposed" }
-      },
-      "Happy": {
-        "Show": ["Breasts", "Crotch"],
-        "Clothing": { "Breasts": "Exposed", "Crotch": "Exposed" }
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": {
-          "X": 0.3594,
-          "Y": 0.3505,
-          "Size": 0.12,
-          "Frames": {
-            "0": { "X": 0.3711, "Y": 0.3564, "Size": 0.12, "Rotation": -28.2 }
-          }
-        },
-        "Angry": { "X": 0.3656, "Y": 0.3717, "Size": 0.0788, "Rotation": 140.9 }
-      },
-      "Lower": {
-        "Neutral": {
-          "X": 0.5,
-          "Y": 0.62,
-          "Size": 0.12,
-          "Frames": {
-            "0": { "X": 0.6172, "Y": 0.0282, "Size": 0.1434, "Rotation": 27.8 }
-          }
-        }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_12-0 - 69169_1-0",
@@ -86,46 +41,7 @@
     "Width": 1.016,
     "Height": 1.069,
     "FlatPortrait": 6916901,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.4794, "Y": 0.2508, "Size": 0.5104 },
-      "Lower": {
-        "X": 0.4397,
-        "Y": 0.5226,
-        "Size": 0.5342,
-        "Anchor": "Dynamic",
-        "Viewpoint": "Above"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts", "Crotch"],
-        "Clothing": { "Breasts": "Exposed", "Crotch": "Exposed" }
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": {
-          "X": 0.4529,
-          "Y": 0.4786,
-          "Size": 0.12,
-          "Frames": {
-            "0": { "X": 0.4572, "Y": 0.4873, "Size": 0.0759, "Rotation": 14.3 }
-          }
-        },
-        "Happy": {
-          "X": 0.4529,
-          "Y": 0.4786,
-          "Size": 0.12,
-          "Frames": {
-            "0": { "X": 0.4483, "Y": 0.4872, "Size": 0.1288, "Rotation": 25.7 }
-          }
-        },
-        "Angry": { "X": 0.4542, "Y": 0.4962, "Size": 0.0759, "Rotation": -173.0 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "182_51-0 - 69169_2-0",
@@ -147,37 +63,7 @@
     "Width": 0.706,
     "Height": 1.808,
     "FlatPortrait": 6916902,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.4986, "Y": 0.1987, "Size": 0.3848, "Angle": "Skew" },
-      "Lower": {
-        "X": 0.5783,
-        "Y": 0.4924,
-        "Size": 0.3136,
-        "Angle": "Level",
-        "Anchor": "Left"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Butt", "Crotch"],
-        "Clothing": { "Butt": "Exposed", "Crotch": "Exposed" }
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": {
-          "X": 0.5771,
-          "Y": 0.3843,
-          "Size": 0.12,
-          "Frames": {
-            "0": { "X": 0.5859, "Y": 0.3931, "Size": 0.12, "Rotation": 30.7 }
-          }
-        }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "182_49-0 - 69169_3-0",
@@ -200,37 +86,7 @@
     "Width": 1.039,
     "Height": 1.891,
     "FlatPortrait": 6916903,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.4911, "Y": 0.2399, "Size": 0.4652, "Angle": "Skew" },
-      "Lower": {
-        "X": 0.5235,
-        "Y": 0.3857,
-        "Size": 0.2549,
-        "Angle": "Level",
-        "Anchor": "Dynamic"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts", "Crotch"],
-        "Clothing": { "Breasts": "Skimpy", "Crotch": "Not clothed" }
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": {
-          "X": 0.5943,
-          "Y": 0.3372,
-          "Size": 0.12,
-          "Frames": {
-            "0": { "X": 0.5986, "Y": 0.3373, "Size": 0.0935, "Rotation": -18.8 }
-          }
-        }
-      }
-    },
-    "NpcTags": ["Mature"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "182_58-0 - 69169_4-0",
@@ -252,55 +108,7 @@
     "Width": 0.953,
     "Height": 1.588,
     "FlatPortrait": 6916904,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level" },
-      "Lower": {
-        "X": 0.4678,
-        "Y": 0.6581,
-        "Size": 0.2923,
-        "Angle": "Level",
-        "Anchor": "Dynamic"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts"],
-        "Clothing": "Not clothed"
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": {
-          "X": 0.5,
-          "Y": 0.62,
-          "Size": 0.12,
-          "Frames": {
-            "1": { "X": 0.474, "Y": 0.7762, "Size": 0.0887 },
-            "2": { "X": 0.4775, "Y": 0.778, "Size": 0.0991 },
-            "3": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "4": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "5": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "6": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
-            "7": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
-            "8": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "9": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "10": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "11": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "12": { "X": 0.4784, "Y": 0.7754, "Size": 0.1043 },
-            "13": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "14": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "15": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "16": { "X": 0.481, "Y": 0.778, "Size": 0.0991 },
-            "17": { "X": 0.4776, "Y": 0.7763, "Size": 0.0991 },
-            "18": { "X": 0.4776, "Y": 0.7763, "Size": 0.0887 },
-            "19": { "X": 0.4793, "Y": 0.778, "Size": 0.0887 }
-          }
-        }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "181_4-0 - 69169_4-0",
@@ -322,55 +130,7 @@
     "Width": 0.959,
     "Height": 1.598,
     "FlatPortrait": 6916904,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level" },
-      "Lower": {
-        "X": 0.4678,
-        "Y": 0.6581,
-        "Size": 0.2923,
-        "Angle": "Level",
-        "Anchor": "Dynamic"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts"],
-        "Clothing": "Not clothed"
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": {
-          "X": 0.5,
-          "Y": 0.62,
-          "Size": 0.12,
-          "Frames": {
-            "1": { "X": 0.474, "Y": 0.7762, "Size": 0.0887 },
-            "2": { "X": 0.4775, "Y": 0.778, "Size": 0.0991 },
-            "3": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "4": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "5": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "6": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
-            "7": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
-            "8": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "9": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "10": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "11": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "12": { "X": 0.4784, "Y": 0.7754, "Size": 0.1043 },
-            "13": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "14": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "15": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "16": { "X": 0.481, "Y": 0.778, "Size": 0.0991 },
-            "17": { "X": 0.4776, "Y": 0.7763, "Size": 0.0991 },
-            "18": { "X": 0.4776, "Y": 0.7763, "Size": 0.0887 },
-            "19": { "X": 0.4793, "Y": 0.778, "Size": 0.0887 }
-          }
-        }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_14-0 - 69169_4-0",
@@ -393,55 +153,7 @@
     "Width": 0.96,
     "Height": 1.601,
     "FlatPortrait": 6916904,
-    "Priority": 101,
-    "PortraitFocus": {
-      "Upper": { "X": 0.5032, "Y": 0.3131, "Size": 0.5896, "Angle": "Level" },
-      "Lower": {
-        "X": 0.4678,
-        "Y": 0.6581,
-        "Size": 0.2923,
-        "Angle": "Level",
-        "Anchor": "Dynamic"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts"],
-        "Clothing": "Not clothed"
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": {
-          "X": 0.5,
-          "Y": 0.62,
-          "Size": 0.12,
-          "Frames": {
-            "1": { "X": 0.474, "Y": 0.7762, "Size": 0.0887 },
-            "2": { "X": 0.4775, "Y": 0.778, "Size": 0.0991 },
-            "3": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "4": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "5": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "6": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
-            "7": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
-            "8": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "9": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "10": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "11": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "12": { "X": 0.4784, "Y": 0.7754, "Size": 0.1043 },
-            "13": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "14": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "15": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "16": { "X": 0.481, "Y": 0.778, "Size": 0.0991 },
-            "17": { "X": 0.4776, "Y": 0.7763, "Size": 0.0991 },
-            "18": { "X": 0.4776, "Y": 0.7763, "Size": 0.0887 },
-            "19": { "X": 0.4793, "Y": 0.778, "Size": 0.0887 }
-          }
-        }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 101
   },
   {
     "Replacement": "182_50-0 - 69169_5-0",
@@ -463,32 +175,7 @@
     "Width": 0.72,
     "Height": 2.038,
     "FlatPortrait": 6916905,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.5111, "Y": 0.1813, "Size": 0.4019, "Angle": "Skew" },
-      "Lower": {
-        "X": 0.5255,
-        "Y": 0.3666,
-        "Size": 0.3481,
-        "Angle": "Level",
-        "Anchor": "Left"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts", "Crotch"],
-        "Clothing": "Not clothed"
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.472, "Y": 0.365, "Size": 0.0803, "Rotation": 13.2 },
-        "Happy": { "X": 0.4771, "Y": 0.3701, "Size": 0.1176, "Rotation": 13.2 },
-        "Angry": { "X": 0.4774, "Y": 0.385, "Size": 0.0803, "Rotation": -174.1 }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_31-0 - 69169_8-0",
@@ -510,17 +197,7 @@
     "Width": 1.235,
     "Height": 1.326,
     "FlatPortrait": 6916908,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.4206, "Y": 0.1734, "Size": 0.7067, "Angle": "Level" }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.4871, "Y": 0.5984, "Size": 0.1668, "Rotation": 178.6 }
-      }
-    },
-    "NpcTags": ["Adult", "Vampire"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_31-0 - 69169_9-0",
@@ -542,26 +219,7 @@
     "Width": 1.028,
     "Height": 1.749,
     "FlatPortrait": 6916909,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.5298, "Y": 0.208, "Size": 0.4612, "Angle": "Skew" },
-      "Lower": { "X": 0.5029, "Y": 0.2748, "Size": 0.2755, "Angle": "Level" }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts"],
-        "Clothing": { "Breasts": "Not clothed" }
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Happy": { "X": 0.4879, "Y": 0.3883, "Size": 0.0851, "Rotation": 12.8 },
-        "Neutral": { "X": 0.4845, "Y": 0.3839, "Size": 0.0715, "Rotation": 14.5 },
-        "Angry": { "X": 0.4845, "Y": 0.3927, "Size": 0.0539, "Rotation": -172.0 }
-      }
-    },
-    "NpcTags": ["Young", "Race:DaedraSeductress"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_32-0 - 69169_10-0",
@@ -583,30 +241,7 @@
     "Width": 1.131,
     "Height": 1.24,
     "FlatPortrait": 6916910,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": {
-        "X": 0.7293,
-        "Y": -0.4006,
-        "Size": 0.5596,
-        "Angle": "Level",
-        "SlideIn": true
-      },
-      "Lower": { "X": 0.6733, "Y": 0.2879, "Size": 0.5273, "Angle": "Level" }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Butt", "Crotch"],
-        "Clothing": { "Butt": "Not clothed", "Crotch": "Not clothed" }
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.3539, "Y": 0.4137, "Size": 0.0619, "Rotation": -179.2 }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_9-0 - 69169_12-0",
@@ -628,19 +263,7 @@
     "Width": 1.088,
     "Height": 2.002,
     "FlatPortrait": 6916912,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": {
-        "X": 0.5661,
-        "Y": 0.4891,
-        "Size": 0.3309,
-        "Angle": "Level",
-        "Anchor": "Right",
-        "Viewpoint": "Right"
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "181_4-0 - 69169_12-0",
@@ -662,37 +285,7 @@
     "Width": 1.099,
     "Height": 2.019,
     "FlatPortrait": 6916904,
-    "Priority": 69,
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": {
-          "X": 0.5,
-          "Y": 0.62,
-          "Size": 0.12,
-          "Frames": {
-            "1": { "X": 0.474, "Y": 0.7762, "Size": 0.0887 },
-            "2": { "X": 0.4775, "Y": 0.778, "Size": 0.0991 },
-            "3": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "4": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "5": { "X": 0.4784, "Y": 0.7754, "Size": 0.0835 },
-            "6": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
-            "7": { "X": 0.4758, "Y": 0.778, "Size": 0.0991 },
-            "8": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "9": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "10": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "11": { "X": 0.481, "Y": 0.778, "Size": 0.0887 },
-            "12": { "X": 0.4784, "Y": 0.7754, "Size": 0.1043 },
-            "13": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "14": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "15": { "X": 0.4784, "Y": 0.7754, "Size": 0.0939 },
-            "16": { "X": 0.481, "Y": 0.778, "Size": 0.0991 },
-            "17": { "X": 0.4776, "Y": 0.7763, "Size": 0.0991 },
-            "18": { "X": 0.4776, "Y": 0.7763, "Size": 0.0887 },
-            "19": { "X": 0.4793, "Y": 0.778, "Size": 0.0887 }
-          }
-        }
-      }
-    }
+    "Priority": 69
   },
   {
     "Replacement": "182_57-0 - 69169_12-0",
@@ -715,19 +308,7 @@
     "Width": 1.088,
     "Height": 2.002,
     "FlatPortrait": 6916912,
-    "Priority": 101,
-    "PortraitFocus": {
-      "Upper": {
-        "X": 0.5661,
-        "Y": 0.4891,
-        "Size": 0.3309,
-        "Angle": "Level",
-        "Anchor": "Right",
-        "Viewpoint": "Right"
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 101
   },
   {
     "Replacement": "182_45-0 - 69169_13-0",
@@ -749,46 +330,7 @@
     "Width": 0.846,
     "Height": 1.179,
     "FlatPortrait": 6916913,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.5011, "Y": 0.3577, "Size": 0.7016, "Angle": "Skew" },
-      "Lower": {
-        "X": 0.5547,
-        "Y": 0.8291,
-        "Size": 0.2844,
-        "Angle": "Skew",
-        "Anchor": "Dynamic"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Crotch"],
-        "Clothing": { "Crotch": "Exposed" }
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": {
-          "X": 0.5,
-          "Y": 0.62,
-          "Size": 0.12,
-          "Frames": {
-            "0": { "X": 0.5769, "Y": 0.344, "Size": 0.12, "Rotation": -15.0 },
-            "1": { "X": 0.5769, "Y": 0.353, "Size": 0.12, "Rotation": -15.0 },
-            "2": { "X": 0.5769, "Y": 0.3755, "Size": 0.12, "Rotation": -15.0 },
-            "3": { "X": 0.5769, "Y": 0.3995, "Size": 0.12, "Rotation": -15.0 },
-            "4": { "X": 0.5769, "Y": 0.422, "Size": 0.12, "Rotation": -15.0 },
-            "5": { "X": 0.5769, "Y": 0.398, "Size": 0.12, "Rotation": -15.0 },
-            "6": { "X": 0.5769, "Y": 0.3755, "Size": 0.12, "Rotation": -15.0 },
-            "7": { "X": 0.5784, "Y": 0.353, "Size": 0.12, "Rotation": -15.0 },
-            "8": { "X": 0.5784, "Y": 0.344, "Size": 0.12, "Rotation": -15.0 },
-            "9": { "X": 0.5784, "Y": 0.344, "Size": 0.12, "Rotation": -15.0 }
-          }
-        }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "182_46-0 - 69169_14-0",
@@ -810,17 +352,7 @@
     "Width": 1.075,
     "Height": 1.279,
     "FlatPortrait": 6916914,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.6894, "Y": 0.3365, "Size": 0.5342, "Angle": "Level" }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.6687, "Y": 0.407, "Size": 0.0906, "Rotation": 4.4 }
-      }
-    },
-    "NpcTags": ["Mature"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "182_48-0 - 69169_15-0",
@@ -842,38 +374,7 @@
     "Width": 1.042,
     "Height": 1.95,
     "FlatPortrait": 6916915,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.665, "Y": 0.1786, "Size": 0.3847, "Angle": "Skew" },
-      "Lower": { "X": 0.4739, "Y": 0.5335, "Size": 0.4797, "Angle": "Skew" }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts", "Butt", "Crotch"],
-        "Clothing": { "Breasts": "Not clothed", "Butt": "Not clothed", "Crotch": "Exposed" }
-      },
-      "Happy": {
-        "Show": ["Breasts", "Butt", "Crotch"],
-        "Clothing": { "Breasts": "Not clothed", "Butt": "Not clothed", "Crotch": "Exposed" }
-      },
-      "Angry": {
-        "Show": ["Breasts", "Butt", "Crotch"],
-        "Clothing": {
-          "Breasts": "Covering",
-          "Butt": "Not clothed",
-          "Crotch": "Not clothed"
-        }
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Happy": { "X": 0.4697, "Y": 0.4187, "Size": 0.0965, "Rotation": -22.5 },
-        "Angry": { "X": 0.4742, "Y": 0.4335, "Size": 0.0731, "Rotation": 163.5 },
-        "Neutral": { "X": 0.4661, "Y": 0.4333, "Size": 0.0657, "Rotation": 179.6 }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_12-0 - 69169_17-0",
@@ -895,23 +396,7 @@
     "Width": 1.382,
     "Height": 0.697,
     "FlatPortrait": 6916917,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": {
-        "X": 0.5235,
-        "Y": -0.5,
-        "Size": 1.051,
-        "Angle": "Level",
-        "SlideIn": true
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.5119, "Y": 0.452, "Size": 0.0895, "Rotation": 178.4 }
-      }
-    },
-    "NpcTags": ["Ohmes", "Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_32-0 - 69169_27-0",
@@ -933,24 +418,7 @@
     "Width": 0.782,
     "Height": 2.018,
     "FlatPortrait": 6916927,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.4959, "Y": 0.2041, "Size": 0.3929, "Angle": "Skew" },
-      "Lower": { "X": 0.471, "Y": 0.4105, "Size": 0.3481, "Angle": "Skew" }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts", "Crotch"],
-        "Clothing": "Not clothed"
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.6307, "Y": 0.4011, "Size": 0.103, "Rotation": -129.4 }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "182_45-0 - 69169_28-0",
@@ -973,46 +441,7 @@
     "Width": 1.923,
     "Height": 1.965,
     "FlatPortrait": 6916928,
-    "Priority": 69,
-    "PortraitFocus": {
-      "Upper": { "X": 0.518, "Y": 0.2464, "Size": 0.5033, "Angle": "Level" },
-      "Lower": {
-        "X": 0.5753,
-        "Y": 0.3568,
-        "Size": 0.4123,
-        "Angle": "Skew",
-        "Anchor": "Dynamic",
-        "Viewpoint": "Above"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts", "Crotch"],
-        "Clothing": { "Breasts": "Not clothed", "Crotch": "Exposed" }
-      },
-      "Happy": {
-        "Show": ["Breasts", "Crotch"],
-        "Clothing": { "Breasts": "Not clothed", "Crotch": "Exposed" }
-      },
-      "Angry": {
-        "Show": ["Breasts", "Crotch"],
-        "Clothing": { "Breasts": "Not clothed", "Crotch": "Covering" }
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Happy": { "X": 0.5674, "Y": 0.2481, "Size": 0.0907, "Rotation": 12.9 },
-        "Angry": { "X": 0.5637, "Y": 0.2537, "Size": 0.067, "Rotation": -170.4 },
-        "Neutral": { "X": 0.5754, "Y": 0.2532, "Size": 0.0502, "Rotation": 1.8 }
-      },
-      "Lower": {
-        "Happy": { "X": 0.418, "Y": 0.0048, "Size": 0.12 },
-        "Angry": { "X": 0.4355, "Y": 0.0165, "Size": 0.12, "Rotation": -5.3 },
-        "Neutral": { "X": 0.4004, "Y": -0.0187, "Size": 0.12 }
-      }
-    },
-    "NpcTags": ["Mature"],
-    "CensoredHide": true
+    "Priority": 69
   },
   {
     "Replacement": "184_3-0 - 69169_19-0",
@@ -1035,17 +464,7 @@
     "Width": 0.809,
     "Height": 5.352,
     "FlatPortrait": 6916919,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.4389, "Y": 0.758, "Size": 0.1323, "Angle": "Level" }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.5938, "Y": 0.5301, "Size": 0.0848, "Rotation": -24.1 }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_3-0 - 69169_20-0",
@@ -1067,30 +486,7 @@
     "Width": 0.648,
     "Height": 4.802,
     "FlatPortrait": 6916920,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.4982, "Y": 0.6755, "Size": 0.1394, "Angle": "Level" },
-      "Lower": {
-        "X": 0.4222,
-        "Y": 0.7088,
-        "Size": 0.0965,
-        "Angle": "Level",
-        "Anchor": "Right"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts"],
-        "Clothing": { "Breasts": "Exposed" }
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.4941, "Y": 0.3797, "Size": 0.0848, "Rotation": 16.2 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_3-0 - 69169_21-0",
@@ -1112,30 +508,7 @@
     "Width": 0.899,
     "Height": 4.425,
     "FlatPortrait": 6916921,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.5713, "Y": 0.8003, "Size": 0.173, "Angle": "Level" },
-      "Lower": {
-        "X": 0.4378,
-        "Y": 0.8871,
-        "Size": 0.1246,
-        "Angle": "Level",
-        "Anchor": "Dynamic"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts", "Butt"],
-        "Clothing": { "Breasts": "Skimpy", "Butt": "Exposed" }
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.6495, "Y": 0.5174, "Size": 0.079, "Rotation": 27.4 }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_3-0 - 69169_22-0",
@@ -1157,17 +530,7 @@
     "Width": 0.974,
     "Height": 3.981,
     "FlatPortrait": 6916922,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.6373, "Y": 0.7911, "Size": 0.1632, "Angle": "Level" }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.3711, "Y": 0.4467, "Size": 0.0614 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_3-0 - 69169_23-0",
@@ -1189,17 +552,7 @@
     "Width": 0.887,
     "Height": 4.672,
     "FlatPortrait": 6916923,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.3851, "Y": 0.7909, "Size": 0.1451, "Angle": "Level" }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.5997, "Y": 0.409, "Size": 0.1903, "Rotation": 19.2 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_3-0 - 69169_24-0",
@@ -1221,19 +574,7 @@
     "Width": 0.726,
     "Height": 5.74,
     "FlatPortrait": 6916924,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.504, "Y": 0.7737, "Size": 0.1266, "Angle": "Level" }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.4355, "Y": 0.2509, "Size": 0.12, "Rotation": -31.8 },
-        "Happy": { "X": 0.433, "Y": 0.2524, "Size": 0.1404, "Rotation": -36.0 },
-        "Angry": { "X": 0.4542, "Y": 0.2519, "Size": 0.0895, "Rotation": 142.1 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_3-0 - 69169_25-0",
@@ -1255,17 +596,7 @@
     "Width": 1.117,
     "Height": 4.758,
     "FlatPortrait": 6916925,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.5522, "Y": 0.9096, "Size": 0.1888, "Angle": "Skew" }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.4532, "Y": 0.6317, "Size": 0.12, "Rotation": -168.6 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_3-0 - 69169_26-0",
@@ -1287,35 +618,7 @@
     "Width": 1.088,
     "Height": 5.501,
     "FlatPortrait": 6916926,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.4856, "Y": 0.7004, "Size": 0.1868, "Angle": "Skew" },
-      "Lower": {
-        "X": 0.4538,
-        "Y": 0.7644,
-        "Size": 0.1274,
-        "Anchor": "Dynamic",
-        "Viewpoint": "Below"
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.5059, "Y": 0.4433, "Size": 0.1064, "Rotation": -3.2 },
-        "Happy": { "X": 0.5034, "Y": 0.4501, "Size": 0.12, "Rotation": -2.7 },
-        "Angry": { "X": 0.5034, "Y": 0.4628, "Size": 0.12, "Rotation": 178.9 }
-      },
-      "Lower": {
-        "Neutral": { "X": 0.5264, "Y": -0.0244, "Size": 0.1376 }
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts", "Crotch"],
-        "Clothing": { "Breasts": "Not clothed", "Crotch": "Not clothed" }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_3-0 - 69169_26-0",
@@ -1337,35 +640,7 @@
     "Width": 1.088,
     "Height": 5.501,
     "FlatPortrait": 6916926,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.4856, "Y": 0.7004, "Size": 0.1868, "Angle": "Skew" },
-      "Lower": {
-        "X": 0.4538,
-        "Y": 0.7644,
-        "Size": 0.1274,
-        "Anchor": "Dynamic",
-        "Viewpoint": "Below"
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.5059, "Y": 0.4433, "Size": 0.1064, "Rotation": -3.2 },
-        "Happy": { "X": 0.5034, "Y": 0.4501, "Size": 0.12, "Rotation": -2.7 },
-        "Angry": { "X": 0.5034, "Y": 0.4628, "Size": 0.12, "Rotation": 178.9 }
-      },
-      "Lower": {
-        "Neutral": { "X": 0.5264, "Y": -0.0244, "Size": 0.1376 }
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Breasts", "Crotch"],
-        "Clothing": { "Breasts": "Not clothed", "Crotch": "Not clothed" }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_11-0 - 69169_30-0",
@@ -1387,32 +662,7 @@
     "Width": 1.564,
     "Height": 1.461,
     "FlatPortrait": 6916930,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.6228, "Y": 0.2481, "Size": 0.468, "Angle": "Skew" },
-      "Lower": {
-        "X": 0.5681,
-        "Y": 0.6452,
-        "Size": 0.3254,
-        "Angle": "Level",
-        "Anchor": "Dynamic"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Crotch"],
-        "Clothing": "Not clothed"
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.541, "Y": 0.4344, "Size": 0.12 },
-        "Happy": { "X": 0.5469, "Y": 0.4258, "Size": 0.1551, "Rotation": -5.0 },
-        "Angry": { "X": 0.5394, "Y": 0.4528, "Size": 0.1147, "Rotation": 176.6 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_14-0 - 69169_30-0",
@@ -1435,32 +685,7 @@
     "Width": 1.627,
     "Height": 1.52,
     "FlatPortrait": 6916930,
-    "Priority": 100,
-    "PortraitFocus": {
-      "Upper": { "X": 0.6228, "Y": 0.2481, "Size": 0.468, "Angle": "Skew" },
-      "Lower": {
-        "X": 0.5681,
-        "Y": 0.6452,
-        "Size": 0.3254,
-        "Angle": "Level",
-        "Anchor": "Dynamic"
-      }
-    },
-    "PortraitTags": {
-      "Neutral": {
-        "Show": ["Crotch"],
-        "Clothing": "Not clothed"
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Neutral": { "X": 0.541, "Y": 0.4344, "Size": 0.12 },
-        "Happy": { "X": 0.5469, "Y": 0.4258, "Size": 0.1551, "Rotation": -5.0 },
-        "Angry": { "X": 0.5394, "Y": 0.4528, "Size": 0.1147, "Rotation": 176.6 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 100
   },
   {
     "Replacement": "184_11-0 - 69169_35-0",
@@ -1482,19 +707,7 @@
     "Width": 1.493,
     "Height": 1.577,
     "FlatPortrait": 6916935,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.349, "Y": 0.3269, "Size": 0.6552, "Angle": "Level" }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Angry": { "X": 0.3633, "Y": 0.288, "Size": 0.0535, "Rotation": 179.8 },
-        "Happy": { "X": 0.3676, "Y": 0.2912, "Size": 0.0496, "Rotation": -164.1 },
-        "Neutral": { "X": 0.3686, "Y": 0.2911, "Size": 0.0519, "Rotation": -178.4 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "182_57-0 - 69169_35-0",
@@ -1517,19 +730,7 @@
     "Width": 1.427,
     "Height": 1.507,
     "FlatPortrait": 6916935,
-    "Priority": 100,
-    "PortraitFocus": {
-      "Upper": { "X": 0.349, "Y": 0.3269, "Size": 0.6552, "Angle": "Level" }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Angry": { "X": 0.3633, "Y": 0.288, "Size": 0.0535, "Rotation": 179.8 },
-        "Happy": { "X": 0.3676, "Y": 0.2912, "Size": 0.0496, "Rotation": -164.1 },
-        "Neutral": { "X": 0.3686, "Y": 0.2911, "Size": 0.0519, "Rotation": -178.4 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 100
   },
   {
     "Replacement": "182_32-0 - 69169_36-0",
@@ -1551,19 +752,7 @@
     "Width": 1.32,
     "Height": 1.269,
     "FlatPortrait": 6916936,
-    "Priority": 10,
-    "PortraitFocus": {
-      "Upper": { "X": 0.5908, "Y": 0.3434, "Size": 0.7013, "Angle": "Skew" }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Happy": { "X": 0.3472, "Y": 0.3685, "Size": 0.079, "Rotation": 10.4 },
-        "Angry": { "X": 0.333, "Y": 0.373, "Size": 0.0555, "Rotation": -172.2 },
-        "Neutral": { "X": 0.3389, "Y": 0.365, "Size": 0.079, "Rotation": 10.4 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 10
   },
   {
     "Replacement": "184_14-0 - 69169_36-0",
@@ -1586,19 +775,7 @@
     "Width": 1.295,
     "Height": 1.245,
     "FlatPortrait": 6916936,
-    "Priority": 100,
-    "PortraitFocus": {
-      "Upper": { "X": 0.5908, "Y": 0.3434, "Size": 0.7013, "Angle": "Skew" }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Happy": { "X": 0.3472, "Y": 0.3685, "Size": 0.079, "Rotation": 10.4 },
-        "Angry": { "X": 0.333, "Y": 0.373, "Size": 0.0555, "Rotation": -172.2 },
-        "Neutral": { "X": 0.3389, "Y": 0.365, "Size": 0.079, "Rotation": 10.4 }
-      }
-    },
-    "NpcTags": ["Young"],
-    "CensoredHide": true
+    "Priority": 100
   },
   {
     "Replacement": "182_57-0 - 69169_38-0",
@@ -1621,41 +798,6 @@
     "Width": 1.224,
     "Height": 1.889,
     "FlatPortrait": 6916938,
-    "Priority": 100,
-    "PortraitFocus": {
-      "Upper": {
-        "X": 0.3263,
-        "Y": 0.2109,
-        "Size": 0.4224,
-        "Angle": "Level",
-        "Anchor": "Right"
-      },
-      "Lower": {
-        "X": 0.765,
-        "Y": 0.4768,
-        "Size": 0.3107,
-        "Anchor": "Left",
-        "Viewpoint": "Below"
-      }
-    },
-    "MouthOverlay": {
-      "Upper": {
-        "Happy": { "X": 0.623, "Y": 0.4384, "Size": 0.0849 },
-        "Angry": { "X": 0.6328, "Y": 0.4482, "Size": 0.0654, "Rotation": -178.1 },
-        "Neutral": { "X": 0.623, "Y": 0.4384, "Size": 0.0849 }
-      }
-    },
-    "PortraitTags": {
-      "Happy": {
-        "Show": ["Butt", "Crotch"],
-        "Clothing": { "Butt": "Exposed", "Crotch": "Exposed" }
-      },
-      "Neutral": {
-        "Show": ["Butt"],
-        "Clothing": { "Butt": "Not clothed" }
-      }
-    },
-    "NpcTags": ["Adult"],
-    "CensoredHide": true
+    "Priority": 100
   }
 ]

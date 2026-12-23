@@ -1,0 +1,121 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69142,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6914200,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4846,
+          "Y": 0.2543,
+          "Size": 0.5098,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.6168,
+          "Y": 0.3097,
+          "Size": 0.2141,
+          "Angle": "Level",
+          "Anchor": "Dynamic"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Skimpy"
+          }
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.6658,
+            "Y": 0.3541,
+            "Size": 0.0866,
+            "Rotation": 158.3
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69142,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6914201,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.3669,
+          "Y": 0.4147,
+          "Size": 1.1546,
+          "Angle": "Level",
+          "Viewpoint": "Left",
+          "ViewAngle": 25
+        },
+        "Lower": {
+          "X": 0.5792,
+          "Y": 0.3819,
+          "Size": 0.9436,
+          "Angle": "Level",
+          "Viewpoint": "Right",
+          "ViewAngle": 155
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Butt"
+          ],
+          "Clothing": {
+            "Butt": "Not clothed"
+          }
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5338,
+            "Y": 0.7626,
+            "Size": 0.0823,
+            "Rotation": 132.0
+          }
+        }
+      },
+      "NpcTags": [
+        "Young"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69142,
+      "ReplaceTextureRecord": 2,
+      "FlatPortrait": 6914202,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4967,
+          "Y": 0.226,
+          "Size": 0.4578
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5542,
+            "Y": 0.354,
+            "Size": 0.0682,
+            "Rotation": 177.6
+          }
+        }
+      },
+      "NpcTags": [
+        "Ohmes",
+        "Mature"
+      ]
+    }
+  ]
+}

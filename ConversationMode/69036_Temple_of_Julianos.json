@@ -1,0 +1,308 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69036,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6903600,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.3538,
+          "Y": 0.194,
+          "Size": 0.4085,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.3824,
+          "Y": 0.4152,
+          "Size": 0.3403,
+          "Angle": "Level",
+          "Anchor": "Right"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts",
+            "Butt"
+          ],
+          "Clothing": {
+            "Breasts": "Clothed",
+            "Butt": "Exposed"
+          }
+        },
+        "Happy": {
+          "Show": [
+            "Breasts",
+            "Butt"
+          ],
+          "Clothing": {
+            "Breasts": "Exposed",
+            "Butt": "Exposed"
+          }
+        },
+        "Angry": {
+          "Show": [
+            "Breasts",
+            "Butt"
+          ],
+          "Clothing": "Clothed"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69036,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6903601,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5052,
+          "Y": 0.1645,
+          "Size": 0.3793,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.5669,
+          "Y": 0.2934,
+          "Size": 0.2277,
+          "Angle": "Level",
+          "Anchor": "Left"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Clothed"
+        },
+        "Happy": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Exposed"
+        },
+        "Angry": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Clothed"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69036,
+      "ReplaceTextureRecord": 2,
+      "FlatPortrait": 6903602,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5285,
+          "Y": 0.2436,
+          "Size": 0.6039,
+          "Angle": "Level",
+          "Viewpoint": "Left",
+          "ViewAngle": 25
+        },
+        "Lower": {
+          "X": 0.5826,
+          "Y": 0.4561,
+          "Size": 0.3,
+          "Angle": "Level",
+          "Viewpoint": "Left",
+          "ViewAngle": 25
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Exposed"
+          }
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69036,
+      "ReplaceTextureRecord": 3,
+      "FlatPortrait": 6903603,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.2174,
+          "Y": 0.1695,
+          "Size": 0.3754,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.2439,
+          "Y": 0.3238,
+          "Size": 0.3844,
+          "Angle": "Level",
+          "Viewpoint": "Below"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts",
+            "Crotch"
+          ],
+          "Clothing": "Exposed"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69036,
+      "ReplaceTextureRecord": 4,
+      "FlatPortrait": 6903604,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4795,
+          "Y": 0.1814,
+          "Size": 0.3937,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.4307,
+          "Y": 0.2875,
+          "Size": 0.1666,
+          "Angle": "Level"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Exposed"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69036,
+      "ReplaceTextureRecord": 5,
+      "FlatPortrait": 6903605,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.6892,
+          "Y": 0.1919,
+          "Size": 0.4377,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.7582,
+          "Y": 0.2995,
+          "Size": 0.2281,
+          "Angle": "Level",
+          "Anchor": "Left"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Clothed"
+        },
+        "Happy": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Exposed"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69036,
+      "ReplaceTextureRecord": 6,
+      "FlatPortrait": 6903606,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.6045,
+          "Y": 0.2322,
+          "Size": 0.5258,
+          "Angle": "Level",
+          "Anchor": "Left"
+        },
+        "Lower": {
+          "X": 0.6118,
+          "Y": 0.3275,
+          "Size": 0.1786,
+          "Angle": "Level"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": "Clothed"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69036,
+      "ReplaceTextureRecord": 7,
+      "FlatPortrait": 6903607,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.7285,
+          "Y": -0.143,
+          "Size": 0.3838,
+          "Angle": "Level",
+          "SlideIn": true
+        },
+        "Lower": {
+          "X": 0.5289,
+          "Y": 0.5308,
+          "Size": 0.3331,
+          "Angle": "Level"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Crotch"
+          ],
+          "Clothing": "Clothed"
+        },
+        "Happy": {
+          "Show": [
+            "Crotch"
+          ],
+          "Clothing": "Exposed"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69036,
+      "ReplaceTextureRecord": 8,
+      "FlatPortrait": 6903608,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4558,
+          "Y": 0.1817,
+          "Size": 0.3106,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.5,
+          "Y": 0.3715,
+          "Size": 0.3071,
+          "Angle": "Level"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts",
+            "Crotch"
+          ],
+          "Clothing": "Clothed"
+        }
+      }
+    }
+  ]
+}

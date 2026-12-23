@@ -1,0 +1,190 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69134,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6913400,
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4988,
+            "Y": 0.4611,
+            "Size": 0.0894,
+            "Rotation": -179.6
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69134,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6913401,
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4647,
+            "Y": 0.3704,
+            "Size": 0.1012,
+            "Rotation": 173.0
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69134,
+      "ReplaceTextureRecord": 2,
+      "FlatPortrait": 6913402,
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4304,
+            "Y": 0.355,
+            "Size": 0.0941,
+            "Rotation": 173.5
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69134,
+      "ReplaceTextureRecord": 3,
+      "FlatPortrait": 6913403,
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4674,
+            "Y": 0.4235,
+            "Size": 0.0889,
+            "Rotation": 179.8
+          }
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69134,
+      "ReplaceTextureRecord": 4,
+      "FlatPortrait": 6913404,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4347,
+          "Y": 0.2015,
+          "Size": 0.5563,
+          "Angle": "Level"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.763,
+            "Y": 0.5804,
+            "Size": 0.0634,
+            "Rotation": 179.7
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69134,
+      "ReplaceTextureRecord": 5,
+      "FlatPortrait": 6913405,
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5296,
+            "Y": 0.4631,
+            "Size": 0.0719
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69134,
+      "ReplaceTextureRecord": 6,
+      "FlatPortrait": 6913406,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5337,
+          "Y": 0.2775,
+          "Size": 0.5712,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.554,
+          "Y": 0.3846,
+          "Size": 0.2662,
+          "Angle": "Level"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Breasts": "Skimpy",
+            "Crotch": "Clothed"
+          }
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4406,
+            "Y": 0.3146,
+            "Size": 0.0465,
+            "Rotation": -178.9
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69134,
+      "ReplaceTextureRecord": 7,
+      "FlatPortrait": 6913407,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5541,
+          "Y": 0.2325,
+          "Size": 0.4534,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5919,
+            "Y": 0.3556,
+            "Size": 0.0832
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    }
+  ]
+}

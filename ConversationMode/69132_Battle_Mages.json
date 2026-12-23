@@ -1,0 +1,32 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69132,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6913200,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5339,
+          "Y": 0.1727,
+          "Size": 0.3588,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5146,
+            "Y": 0.4245,
+            "Size": 0.0907
+          }
+        }
+      },
+      "NpcTags": [
+        "Ohmes",
+        "Adult"
+      ]
+    }
+  ]
+}

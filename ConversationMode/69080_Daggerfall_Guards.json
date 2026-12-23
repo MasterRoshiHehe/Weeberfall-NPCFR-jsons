@@ -1,0 +1,22 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69080,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6908000,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5062,
+          "Y": 0.2003,
+          "Size": 0.4168,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    }
+  ]
+}

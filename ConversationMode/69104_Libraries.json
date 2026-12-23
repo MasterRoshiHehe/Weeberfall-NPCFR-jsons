@@ -1,0 +1,32 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69104,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6910400,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4901,
+          "Y": 0.2558,
+          "Size": 0.5169,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5611,
+            "Y": 0.2976,
+            "Size": 0.12,
+            "Rotation": -180.0
+          }
+        }
+      },
+      "NpcTags": [
+        "Elderly"
+      ]
+    }
+  ]
+}

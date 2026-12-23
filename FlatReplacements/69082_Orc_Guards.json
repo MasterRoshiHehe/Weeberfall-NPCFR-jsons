@@ -20,15 +20,6 @@
 	"Width": 1.804,
 	"Height": 2.577,
 	"FlatPortrait": 6908200,
-	"Priority": 20,
-	"PortraitFocus": {
-		"Upper": { "X": 0.5875, "Y": 0.3914, "Size": 0.5672, "Angle": "Skew" }
-	},
-	"MouthOverlay": {
-		"Upper": {
-			"Neutral": { "X": 0.444, "Y": 0.2348, "Size": 0.1438, "Rotation": -179.9 }
-		}
-	},
-	"NpcTags": ["Young"]
+	"Priority": 20
 }
 ]

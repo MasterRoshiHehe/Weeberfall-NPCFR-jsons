@@ -1,0 +1,30 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 186,
+      "ReplaceTextureRecord": 35,
+      "FlatPortrait": 6918612,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.653,
+          "Y": 0.1953,
+          "Size": 0.3816
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5883,
+            "Y": 0.3588,
+            "Size": 0.0847
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    }
+  ]
+}

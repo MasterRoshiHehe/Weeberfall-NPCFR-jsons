@@ -1,0 +1,14 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 195,
+      "ReplaceTextureRecord": 24,
+      "FlatPortrait": 6919524,
+      "NpcTags": [
+        "Adult"
+      ]
+    }
+  ]
+}

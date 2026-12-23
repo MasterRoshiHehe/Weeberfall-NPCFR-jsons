@@ -19,16 +19,7 @@
 	"Width": 1.056,
 	"Height": 1.477,
 	"FlatPortrait": 6912800,
-	"Priority": 10,
-	"PortraitFocus": {
-		"Upper": { "X": 0.4963, "Y": 0.193, "Size": 0.3889, "Angle": "Level" }
-	},
-	"MouthOverlay": {
-		"Upper": {
-			"Neutral": { "X": 0.5, "Y": 0.5588, "Size": 0.12, "Rotation": 178.4 }
-		}
-	},
-	"NpcTags": ["Adult"]
+	"Priority": 10
 },
 {
 	"Replacement": "186_31-0 - 69128_1-0",
@@ -49,16 +40,7 @@
 	"Width": 1.051,
 	"Height": 1.542,
 	"FlatPortrait": 6912801,
-	"Priority": 10,
-	"PortraitFocus": {
-		"Upper": { "X": 0.4583, "Y": 0.3121, "Size": 0.6211 }
-	},
-	"MouthOverlay": {
-		"Upper": {
-			"Neutral": { "X": 0.5368, "Y": 0.4193, "Size": 0.0748, "Rotation": -179.1 }
-		}
-	},
-	"NpcTags": ["Adult"]
+	"Priority": 10
 },
 {
 	"Replacement": "182_31-0 - 69128_2-0",
@@ -80,15 +62,6 @@
 	"Width": 0.74,
 	"Height": 1.611,
 	"FlatPortrait": 6912802,
-	"Priority": 10,
-	"PortraitFocus": {
-		"Upper": { "X": 0.4456, "Y": 0.222, "Size": 0.3939 }
-	},
-	"MouthOverlay": {
-		"Upper": {
-			"Neutral": { "X": 0.5, "Y": 0.4277, "Size": 0.12, "Rotation": 176.8 }
-		}
-	},
-	"NpcTags": ["Adult"]
+	"Priority": 10
 }
 ]

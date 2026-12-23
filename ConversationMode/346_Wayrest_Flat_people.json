@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6934600,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4607,
+          "Y": 0.1452,
+          "Size": 0.3
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6934601,
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 2,
+      "FlatPortrait": 6934602,
+      "NpcTags": [
+        "Child"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 3,
+      "FlatPortrait": 6934603,
+      "NpcTags": [
+        "Young"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 4,
+      "FlatPortrait": 6934604,
+      "NpcTags": [
+        "Elderly"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 5,
+      "FlatPortrait": 6934605,
+      "NpcTags": [
+        "Elderly"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 6,
+      "FlatPortrait": 6934606,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4932,
+          "Y": 0.5058,
+          "Size": 1.0215
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 7,
+      "FlatPortrait": 6934607,
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 8,
+      "FlatPortrait": 6934608,
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 9,
+      "FlatPortrait": 6934609,
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 10,
+      "FlatPortrait": 6934610,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.3395,
+          "Y": 0.1601,
+          "Size": 0.3295,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.2892,
+          "Y": 0.2798,
+          "Size": 0.258,
+          "Angle": "Level"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Skimpy"
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 11,
+      "FlatPortrait": 6934611,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4045,
+          "Y": 0.1976,
+          "Size": 0.3963
+        }
+      },
+      "PortraitFocusCen": {
+        "Upper": {
+          "X": 0.4045,
+          "Y": 0.1976,
+          "Size": 0.3963
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5132,
+            "Y": 0.3721,
+            "Size": 0.0582,
+            "Rotation": -177.6
+          }
+        }
+      },
+      "MouthOverlayCen": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.526,
+            "Y": 0.3678,
+            "Size": 0.0582,
+            "Rotation": -177.6
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 12,
+      "FlatPortrait": 6934612,
+      "NpcTags": [
+        "Young"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 13,
+      "FlatPortrait": 6934613,
+      "NpcTags": [
+        "Elderly"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 14,
+      "FlatPortrait": 6934614,
+      "NpcTags": [
+        "Elderly"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 15,
+      "FlatPortrait": 6934615,
+      "NpcTags": [
+        "Child"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 16,
+      "FlatPortrait": 6934616,
+      "NpcTags": [
+        "Young"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 17,
+      "FlatPortrait": 6934617,
+      "NpcTags": [
+        "Young"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 18,
+      "FlatPortrait": 6934618,
+      "NpcTags": [
+        "Child"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 19,
+      "FlatPortrait": 6934619,
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 20,
+      "FlatPortrait": 6934620,
+      "NpcTags": [
+        "Young"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 21,
+      "FlatPortrait": 6934621,
+      "NpcTags": [
+        "Elderly"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 346,
+      "ReplaceTextureRecord": 22,
+      "FlatPortrait": 6934622,
+      "NpcTags": [
+        "Adult"
+      ]
+    }
+  ]
+}

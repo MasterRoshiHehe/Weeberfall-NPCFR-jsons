@@ -1,0 +1,203 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69034,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6903400,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4907,
+          "Y": 0.1777,
+          "Size": 0.3537,
+          "Angle": "Skew"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69034,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6903401,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5809,
+          "Y": 0.1089,
+          "Size": 0.431,
+          "Angle": "Level"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69034,
+      "ReplaceTextureRecord": 2,
+      "FlatPortrait": 6903402,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5779,
+          "Y": -0.2728,
+          "Size": 0.6153,
+          "Angle": "Level",
+          "SlideIn": true,
+          "SlideDelay": 1.5
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69034,
+      "ReplaceTextureRecord": 3,
+      "FlatPortrait": 6903403,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.6039,
+          "Y": 0.2299,
+          "Size": 0.4472,
+          "Angle": "Level"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69034,
+      "ReplaceTextureRecord": 4,
+      "FlatPortrait": 6903404,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.3269,
+          "Y": 0.1923,
+          "Size": 0.4243,
+          "Angle": "Level"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69034,
+      "ReplaceTextureRecord": 5,
+      "FlatPortrait": 6903405,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.3121,
+          "Y": 0.2012,
+          "Size": 0.3731,
+          "Angle": "Skew"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69034,
+      "ReplaceTextureRecord": 6,
+      "FlatPortrait": 6903406,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5,
+          "Y": 0.2253,
+          "Size": 0.451,
+          "Angle": "Skew"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69034,
+      "ReplaceTextureRecord": 7,
+      "FlatPortrait": 6903407,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.7262,
+          "Y": 0.2249,
+          "Size": 0.4498,
+          "Angle": "Level"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69034,
+      "ReplaceTextureRecord": 8,
+      "FlatPortrait": 6903408,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4147,
+          "Y": 0.258,
+          "Size": 0.5657,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.4762,
+          "Y": 0.5736,
+          "Size": 0.5008,
+          "Angle": "Skew",
+          "Viewpoint": "Above"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts",
+            "Crotch"
+          ],
+          "Clothing": "Exposed"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69034,
+      "ReplaceTextureRecord": 9,
+      "FlatPortrait": 6903409,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5718,
+          "Y": 0.1633,
+          "Size": 0.3836,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.6049,
+          "Y": 0.3536,
+          "Size": 0.3334,
+          "Angle": "Level"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts",
+            "Crotch"
+          ],
+          "Clothing": "Exposed"
+        }
+      }
+    },
+    {
+      "ReplaceTextureArchive": 69034,
+      "ReplaceTextureRecord": 10,
+      "FlatPortrait": 6903410,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.81,
+          "Y": 0.239,
+          "Size": 0.8862,
+          "Angle": "Level",
+          "Viewpoint": "Right",
+          "ViewAngle": 67
+        },
+        "Lower": {
+          "X": 0.3082,
+          "Y": 0.3561,
+          "Size": 0.481,
+          "Angle": "Level",
+          "Anchor": "Right"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Butt",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Butt": "Exposed",
+            "Crotch": "Exposed"
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,291 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6902400,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.6826,
+          "Y": 0.1818,
+          "Size": 0.3677,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Young"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6902401,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.3833,
+          "Y": 0.221,
+          "Size": 0.4547,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 2,
+      "FlatPortrait": 6902402,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.6155,
+          "Y": 0.2015,
+          "Size": 0.4135,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Young"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 3,
+      "FlatPortrait": 6902403,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.694,
+          "Y": 0.2006,
+          "Size": 0.3576,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 4,
+      "FlatPortrait": 6902404,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5003,
+          "Y": 0.1435,
+          "Size": 0.4225,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.5007,
+          "Y": 0.2768,
+          "Size": 0.1979,
+          "Angle": "Level"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Skimpy"
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 5,
+      "FlatPortrait": 6902405,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.614,
+          "Y": 0.1337,
+          "Size": 0.4448,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Elderly"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 6,
+      "FlatPortrait": 6902406,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4941,
+          "Y": 0.2541,
+          "Size": 0.6093,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Elderly"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 7,
+      "FlatPortrait": 6902407,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4335,
+          "Y": 0.2043,
+          "Size": 0.4079,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 8,
+      "FlatPortrait": 6902408,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.556,
+          "Y": 0.2266,
+          "Size": 0.4463,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 9,
+      "FlatPortrait": 6902409,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.2887,
+          "Y": 0.211,
+          "Size": 0.4672,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.3489,
+          "Y": 0.3828,
+          "Size": 0.2648,
+          "Angle": "Level",
+          "Viewpoint": "Right"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Skimpy"
+          }
+        },
+        "Happy": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Exposed"
+          }
+        },
+        "Angry": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Skimpy"
+          }
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4626,
+            "Y": 0.4808,
+            "Size": 0.0589,
+            "Rotation": 178.7
+          }
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 10,
+      "FlatPortrait": 6902410,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.318,
+          "Y": 0.1784,
+          "Size": 0.3654,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69024,
+      "ReplaceTextureRecord": 11,
+      "FlatPortrait": 6902411,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.6572,
+          "Y": 0.2089,
+          "Size": 0.4084,
+          "Angle": "Skew"
+        },
+        "Lower": {
+          "X": 0.651,
+          "Y": 0.2934,
+          "Size": 0.2349,
+          "Angle": "Level",
+          "Anchor": "Dynamic"
+        }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts"
+          ],
+          "Clothing": {
+            "Breasts": "Skimpy"
+          }
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4956,
+            "Y": 0.3437,
+            "Size": 0.12,
+            "Frames": {
+              "0": {
+                "X": 0.4978,
+                "Y": 0.2797,
+                "Size": 0.0803,
+                "Rotation": 13.6
+              }
+            }
+          }
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    }
+  ]
+}

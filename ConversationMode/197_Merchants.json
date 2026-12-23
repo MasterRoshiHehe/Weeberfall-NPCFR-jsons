@@ -1,0 +1,62 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 197,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6919700,
+      "NpcTags": [
+        "Elderly"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 197,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6919701,
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 197,
+      "ReplaceTextureRecord": 2,
+      "FlatPortrait": 6919702,
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 197,
+      "ReplaceTextureRecord": 3,
+      "FlatPortrait": 6919703,
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 197,
+      "ReplaceTextureRecord": 4,
+      "FlatPortrait": 6919704,
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 197,
+      "ReplaceTextureRecord": 5,
+      "FlatPortrait": 6919705,
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 197,
+      "ReplaceTextureRecord": 6,
+      "FlatPortrait": 6919706,
+      "NpcTags": [
+        "Mature"
+      ]
+    }
+  ]
+}

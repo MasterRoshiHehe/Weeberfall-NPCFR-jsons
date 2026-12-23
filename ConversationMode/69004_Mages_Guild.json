@@ -1,0 +1,204 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69004,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6900400,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4696,
+          "Y": 0.1993,
+          "Size": 0.3163,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5218,
+            "Y": 0.5964,
+            "Size": 0.051
+          }
+        }
+      },
+      "NpcTags": [
+        "Mature",
+        "Race:FlameAtronach"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69004,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6900401,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4902,
+          "Y": 0.1359,
+          "Size": 0.3206,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69004,
+      "ReplaceTextureRecord": 2,
+      "FlatPortrait": 6900402,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.31,
+          "Y": 0.2818,
+          "Size": 0.5591,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4645,
+            "Y": 0.308,
+            "Size": 0.0368
+          }
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69004,
+      "ReplaceTextureRecord": 3,
+      "FlatPortrait": 6900403,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.3724,
+          "Y": 0.2321,
+          "Size": 0.4685,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4972,
+            "Y": 0.3186,
+            "Size": 0.0335
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69004,
+      "ReplaceTextureRecord": 4,
+      "FlatPortrait": 6900404,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4711,
+          "Y": 0.1617,
+          "Size": 0.3292,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Young"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69004,
+      "ReplaceTextureRecord": 5,
+      "FlatPortrait": 6900405,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5045,
+          "Y": 0.1572,
+          "Size": 0.3877,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69004,
+      "ReplaceTextureRecord": 6,
+      "FlatPortrait": 6900406,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.6016,
+          "Y": 0.3555,
+          "Size": 0.2454,
+          "Angle": "Level"
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69004,
+      "ReplaceTextureRecord": 7,
+      "FlatPortrait": 6900407,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5036,
+          "Y": 0.2575,
+          "Size": 0.5539,
+          "Angle": "Skew"
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69004,
+      "ReplaceTextureRecord": 8,
+      "FlatPortrait": 6900408,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5736,
+          "Y": 0.2245,
+          "Size": 0.475
+        }
+      },
+      "PortraitFocusCen": {
+        "Upper": {
+          "X": 0.5736,
+          "Y": 0.2245,
+          "Size": 0.475
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4867,
+            "Y": 0.3882,
+            "Size": 0.0591,
+            "Rotation": -179.8
+          }
+        }
+      },
+      "MouthOverlayCen": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.4867,
+            "Y": 0.3882,
+            "Size": 0.0591,
+            "Rotation": -179.8
+          }
+        }
+      },
+      "NpcTags": [
+        "Mature"
+      ]
+    }
+  ]
+}

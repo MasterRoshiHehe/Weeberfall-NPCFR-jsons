@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "Default": {},
+  "Records": [
+    {
+      "ReplaceTextureArchive": 69136,
+      "ReplaceTextureRecord": 0,
+      "FlatPortrait": 6913600,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5369,
+          "Y": 0.2817,
+          "Size": 0.5635,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.3446,
+            "Y": 0.1985,
+            "Size": 0.12,
+            "Rotation": -177.6
+          }
+        }
+      },
+      "NpcTags": [
+        "Elderly"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69136,
+      "ReplaceTextureRecord": 1,
+      "FlatPortrait": 6913601,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4143,
+          "Y": 0.1426,
+          "Size": 0.3,
+          "Angle": "Level"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.467,
+            "Y": 0.4999,
+            "Size": 0.12
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69136,
+      "ReplaceTextureRecord": 2,
+      "FlatPortrait": 6913602,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5139,
+          "Y": 0.2196,
+          "Size": 0.4582,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5153,
+            "Y": 0.4021,
+            "Size": 0.08,
+            "Rotation": -179.7
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69136,
+      "ReplaceTextureRecord": 3,
+      "FlatPortrait": 6913603,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.5951,
+          "Y": 0.2643,
+          "Size": 0.537,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.6389,
+            "Y": 0.2503,
+            "Size": 0.0635,
+            "Rotation": -177.0
+          }
+        }
+      },
+      "NpcTags": [
+        "Young"
+      ]
+    },
+    {
+      "ReplaceTextureArchive": 69136,
+      "ReplaceTextureRecord": 4,
+      "FlatPortrait": 6913604,
+      "PortraitFocus": {
+        "Upper": {
+          "X": 0.4999,
+          "Y": 0.1903,
+          "Size": 0.4164,
+          "Angle": "Skew"
+        }
+      },
+      "MouthOverlay": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.5223,
+            "Y": 0.4399,
+            "Size": 0.0705,
+            "Rotation": -179.6
+          }
+        }
+      },
+      "NpcTags": [
+        "Adult"
+      ]
+    }
+  ]
+}
