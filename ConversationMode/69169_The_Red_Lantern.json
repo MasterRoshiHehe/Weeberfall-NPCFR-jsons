@@ -29,6 +29,9 @@
       },
       "NpcTags": [
         "Elderly"
+      ],
+      "Activity": [
+        "Standing"
       ]
     },
     {
@@ -633,7 +636,10 @@
             ""
           ]
         }
-      }
+      },
+      "Activity": [
+        "Standing"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -8170,7 +8176,11 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Sitting",
+        "PleasuringSelf"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -11045,7 +11055,11 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Sitting",
+        "PleasuringSelf"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -11534,7 +11548,10 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Standing"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -12024,7 +12041,11 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Standing",
+        "Sitting"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -13985,7 +14006,21 @@
             ""
           ]
         }
-      }
+      },
+      "Outfit": {
+        "Type": "None",
+        "Exposed": [
+          "Breasts:Both",
+          "Butt",
+          "Crotch"
+        ]
+      },
+      "Activity": [
+        "Sitting",
+        "BentOver",
+        "Intercourse"
+      ],
+      "SecondPerson": "Male"
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -15194,13 +15229,24 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Standing"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
       "ReplaceTextureRecord": 6,
       "FlatPortrait": 6916906,
       "PortraitFocus": {
+        "Upper": {
+          "X": 0.6494,
+          "Y": 0.5241,
+          "Size": 0.3759,
+          "Angle": "Skew"
+        }
+      },
+      "PortraitFocusCen": {
         "Upper": {
           "X": 0.6494,
           "Y": 0.5241,
@@ -15218,13 +15264,28 @@
           }
         }
       },
+      "MouthOverlayCen": {
+        "Upper": {
+          "Neutral": {
+            "X": 0.548,
+            "Y": 0.4605,
+            "Size": 0.1886,
+            "Rotation": -179.3
+          }
+        }
+      },
       "NpcTags": [
         "Adult",
         "Race:Giant",
         "Breasts:Large",
         "Butt:Normal"
       ],
-      "CensoredHide": true,
+      "Look": {
+        "Role": "Prisoner"
+      },
+      "LookCen": {
+        "Role": "Prisoner"
+      },
       "BodyMask": {
         "Sprite": {
           "W": 95,
@@ -15838,6 +15899,271 @@
           ]
         }
       },
+      "BodyMaskCen": {
+        "Upper": {
+          "W": 256,
+          "H": 256,
+          "By": "hand",
+          "Rows": [
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "153.14B89.",
+            "91.10B48.26B81.",
+            "89.14B43.32B78.",
+            "87.18B3.15B21.37B75.",
+            "85.40B17.43B71.",
+            "84.45B11.47B69.",
+            "83.48B8.50B67.",
+            "81.52B5.54B64.",
+            "79.56B2.57B62.",
+            "78.118B60.",
+            "77.121B58.",
+            "76.123B57.",
+            "75.125B56.",
+            "74.127B55.",
+            "73.129B54.",
+            "72.131B53.",
+            "71.133B52.",
+            "71.134B51.",
+            "70.136B50.",
+            "70.136B50.",
+            "69.138B49.",
+            "69.138B49.",
+            "68.140B48.",
+            "68.140B48.",
+            "68.141B47.",
+            "68.142B46.",
+            "68.142B46.",
+            "68.143B45.",
+            "68.143B45.",
+            "68.144B44.",
+            "68.144B44.",
+            "68.145B43.",
+            "68.145B43.",
+            "68.145B43.",
+            "68.145B43.",
+            "68.145B43.",
+            "68.145B43.",
+            "69.144B43.",
+            "69.144B43.",
+            "69.144B43.",
+            "69.144B43.",
+            "69.144B43.",
+            "70.143B43.",
+            "70.143B43.",
+            "70.142B44.",
+            "70.142B44.",
+            "71.140B45.",
+            "71.140B45.",
+            "71.139B46.",
+            "71.139B46.",
+            "72.137B47.",
+            "72.137B47.",
+            "73.136B47.",
+            "73.135B48.",
+            "74.134B48.",
+            "74.133B49.",
+            "75.132B49.",
+            "76.131B49.",
+            "77.129B50.",
+            "78.128B50.",
+            "78.127B51.",
+            "79.126B51.",
+            "79.125B52.",
+            "80.124B52.",
+            "81.122B53.",
+            "81.121B54.",
+            "82.119B55.",
+            "83.117B56.",
+            "84.115B57.",
+            "85.113B58.",
+            "86.110B60.",
+            "87.107B62.",
+            "88.104B64.",
+            "89.101B66.",
+            "90.96B70.",
+            "92.85B79.",
+            "94.77B85.",
+            "96.73B87.",
+            "98.62B96.",
+            "100.23B4.28B101.",
+            "130.21B105.",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            "",
+            ""
+          ]
+        }
+      },
       "Outfit": {
         "Type": "None",
         "Exposed": [
@@ -15845,7 +16171,16 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "OutfitCen": {
+        "Type": "Clothing",
+        "Exposure": "Bikini",
+        "Quality": "Ragged",
+        "Garment": "Shirt+Trousers"
+      },
+      "Activity": [
+        "Sitting"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -15876,6 +16211,9 @@
         "Race:Centaur"
       ],
       "CensoredHide": true,
+      "Look": {
+        "Role": "Prisoner"
+      },
       "BodyMask": {
         "Sprite": {
           "W": 80,
@@ -16322,7 +16660,10 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Sitting"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -16353,6 +16694,9 @@
         "Butt:Normal"
       ],
       "CensoredHide": true,
+      "Look": {
+        "Role": "Prisoner"
+      },
       "BodyMask": {
         "Upper": {
           "W": 256,
@@ -16625,7 +16969,10 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "BentOver"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -16684,6 +17031,9 @@
         "Butt:Normal"
       ],
       "CensoredHide": true,
+      "Look": {
+        "Role": "Prisoner"
+      },
       "BodyMask": {
         "Upper_Hap": {
           "W": 256,
@@ -19659,7 +20009,10 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Standing"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -19946,7 +20299,11 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Standing",
+        "BentOver"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -27346,7 +27703,12 @@
             "39.17B8."
           ]
         }
-      }
+      },
+      "Activity": [
+        "Sitting",
+        "PleasureOral"
+      ],
+      "SecondPerson": "Male"
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -28993,7 +29355,11 @@
           "Breasts:Both",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Sitting",
+        "PleasuringSelf"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -29382,7 +29748,11 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Standing",
+        "BentOver"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -29990,7 +30360,12 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Standing",
+        "Intercourse"
+      ],
+      "SecondPerson": "Female"
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -30051,6 +30426,9 @@
         "Breasts:Large"
       ],
       "CensoredHide": true,
+      "Look": {
+        "Role": "Prisoner"
+      },
       "BodyMask": {
         "Upper": {
           "W": 256,
@@ -31199,7 +31577,11 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Sitting",
+        "PleasuringSelf"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -31923,7 +32305,12 @@
         "Exposure": "Partial",
         "Quality": "Common",
         "Garment": "Tunic"
-      }
+      },
+      "Activity": [
+        "Sitting",
+        "BentOver",
+        "PleasuringSelf"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -32290,7 +32677,10 @@
         "Exposed": [
           "Breasts:Both"
         ]
-      }
+      },
+      "Activity": [
+        "Standing"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -35186,7 +35576,10 @@
         "Exposed": [
           "Breasts:Both"
         ]
-      }
+      },
+      "Activity": [
+        "Standing"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -35601,7 +35994,11 @@
         "Type": "Clothing",
         "Exposure": "Bikini",
         "Quality": "Fine"
-      }
+      },
+      "Activity": [
+        "Standing",
+        "BentOver"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -35992,7 +36389,10 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Sitting"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -37515,7 +37915,11 @@
         "Exposure": "Partial",
         "Quality": "Common",
         "Garment": "Wrap"
-      }
+      },
+      "Activity": [
+        "Sitting",
+        "PleasuringSelf"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -38061,7 +38465,10 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Standing"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -38453,7 +38860,10 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "BentOver"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -39025,7 +39435,10 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Standing"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -39395,7 +39808,12 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Standing",
+        "PleasureHands"
+      ],
+      "SecondPerson": "Female"
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -46251,7 +46669,10 @@
         "Garment": "Robe",
         "Quality": "Fine",
         "Exposure": "Partial"
-      }
+      },
+      "Activity": [
+        "Standing"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -47138,7 +47559,12 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Sitting",
+        "Intercourse"
+      ],
+      "SecondPerson": "Male"
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -48248,7 +48674,11 @@
         "Exposure": "Full",
         "Quality": "Fine",
         "Garment": "Robe"
-      }
+      },
+      "Activity": [
+        "Standing"
+      ],
+      "SecondPerson": "Female"
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -48506,7 +48936,11 @@
           "Crotch"
         ],
         "Type": "None"
-      }
+      },
+      "Activity": [
+        "Sitting"
+      ],
+      "SecondPerson": "Female"
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -48838,7 +49272,12 @@
           "Crotch"
         ],
         "Type": "None"
-      }
+      },
+      "Activity": [
+        "Sitting",
+        "Intercourse"
+      ],
+      "SecondPerson": "Female"
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -49021,7 +49460,12 @@
           "Crotch"
         ],
         "Type": "None"
-      }
+      },
+      "Activity": [
+        "Sitting",
+        "PleasuringSelf",
+        "PleasureOral"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -49431,7 +49875,11 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Sitting",
+        "PleasuringSelf"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -49764,7 +50212,10 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Sitting"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -50449,7 +50900,12 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "Standing",
+        "BentOver",
+        "PleasuringSelf"
+      ]
     },
     {
       "ReplaceTextureArchive": 69169,
@@ -50964,7 +51420,10 @@
           "Butt",
           "Crotch"
         ]
-      }
+      },
+      "Activity": [
+        "BentOver"
+      ]
     }
   ]
 }
