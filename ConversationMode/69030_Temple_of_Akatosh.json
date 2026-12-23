@@ -47,6 +47,16 @@
           ],
           "Clothing": "Covering"
         }
+      },
+      "NpcTags": [
+        "Adult",
+        "Breasts:Large"
+      ],
+      "Outfit": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Fine",
+        "Garment": "Robe"
       }
     },
     {
