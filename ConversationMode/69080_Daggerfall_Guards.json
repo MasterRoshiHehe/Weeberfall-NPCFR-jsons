@@ -11,12 +11,32 @@
           "X": 0.5062,
           "Y": 0.2003,
           "Size": 0.4168,
-          "Angle": "Skew"
+          "Angle": "Level"
+        }
+      },
+      "PortraitFocusCen": {
+        "Upper": {
+          "X": 0.5062,
+          "Y": 0.2003,
+          "Size": 0.4168,
+          "Angle": "Level"
         }
       },
       "NpcTags": [
-        "Adult"
-      ]
+        "Adult",
+        "Breasts:Large",
+        "Butt:Normal"
+      ],
+      "Outfit": {
+        "Type": "Armour",
+        "Exposure": "Partial",
+        "Quality": "Fine"
+      },
+      "OutfitCen": {
+        "Type": "Armour",
+        "Exposure": "Partial",
+        "Quality": "Fine"
+      }
     }
   ]
 }
