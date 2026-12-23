@@ -523,6 +523,9 @@
       },
       "NpcTags": [
         "Elderly"
+      ],
+      "Activity": [
+        "Standing"
       ]
     },
     {
