@@ -327,20 +327,112 @@
       "FlatPortrait": 6903004,
       "PortraitFocus": {
         "Upper": {
-          "X": 0.5,
-          "Y": 0.2231,
-          "Size": 0.5055,
-          "Angle": "Skew"
+          "X": 0.4266,
+          "Y": 0.1516,
+          "Size": 0.4669,
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.5927,
+          "Y": 0.4135,
+          "Size": 0.4077,
+          "Angle": "Level"
         }
       },
       "PortraitFocusCen": {
         "Upper": {
-          "X": 0.5,
-          "Y": 0.2231,
-          "Size": 0.5055,
-          "Angle": "Skew"
+          "X": 0.4266,
+          "Y": 0.1516,
+          "Size": 0.4669,
+          "Angle": "Level"
+        },
+        "Lower": {
+          "X": 0.5927,
+          "Y": 0.4135,
+          "Size": 0.4077,
+          "Angle": "Level"
         }
-      }
+      },
+      "PortraitTags": {
+        "Neutral": {
+          "Show": [
+            "Breasts",
+            "Butt",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Breasts": "Not clothed",
+            "Butt": "Not clothed",
+            "Crotch": "Not clothed"
+          }
+        },
+        "Happy": {
+          "Show": [
+            "Breasts",
+            "Butt",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Breasts": "Not clothed",
+            "Butt": "Not clothed",
+            "Crotch": "Exposed"
+          }
+        }
+      },
+      "PortraitTagsCen": {
+        "Neutral": {
+          "Show": [
+            "Breasts",
+            "Butt",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Breasts": "Not clothed",
+            "Butt": "Not clothed",
+            "Crotch": "Not clothed"
+          }
+        },
+        "Happy": {
+          "Show": [
+            "Breasts",
+            "Butt",
+            "Crotch"
+          ],
+          "Clothing": {
+            "Breasts": "Not clothed",
+            "Butt": "Not clothed",
+            "Crotch": "Exposed"
+          }
+        }
+      },
+      "NpcTags": [
+        "Young",
+        "Breasts:Medium",
+        "Butt:Big"
+      ],
+      "Outfit": {
+        "Type": "Clothing",
+        "Exposure": "Partial",
+        "Quality": "Common",
+        "Garment": "Robe",
+        "Exposed": [
+          "Breasts:Both",
+          "Butt",
+          "Crotch"
+        ]
+      },
+      "OutfitCen": {
+        "Type": "Clothing",
+        "Exposure": "Full",
+        "Quality": "Common",
+        "Garment": "Robe"
+      },
+      "Activity": [
+        "BentOver"
+      ],
+      "ActivityCen": [
+        "BentOver"
+      ]
     },
     {
       "ReplaceTextureArchive": 69030,
