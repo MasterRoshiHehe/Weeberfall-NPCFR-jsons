@@ -1,2 +1,24 @@
 [
+{
+	"Replacement": "182_16-0 - 69062_0-0",
+	"Category": "Knights",
+	"Description": "Quester",
+	"Regions": [-1],
+	"FactionId": 368,
+	"BuildingType": 11,
+	"QualityMin": 1,
+	"QualityMax": 20,
+	"NameBank": 0,
+	"Gender": 1,
+	"TextureArchive": 182,
+	"TextureRecord": 16,
+	"ReplaceTextureArchive": 69062,
+	"ReplaceTextureRecord": 0,
+	"FlatTextureName": "-1",
+	"UseExactDimensions": false,
+	"Width": 1.051,
+	"Height": 2.04,
+	"FlatPortrait": 6906200,
+	"Priority": 10
+}
 ]
